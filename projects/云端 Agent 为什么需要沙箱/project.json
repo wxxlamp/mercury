@@ -1,0 +1,29 @@
+{
+  "title": "云端 Agent 为什么需要沙箱",
+  "stage": "manuscript",
+  "files": {
+    "original": "manuscript/original.md",
+    "script": "manuscript/script-v2.md",
+    "storyboard": null,
+    "narration": null,
+    "subtitles": null,
+    "preview": null,
+    "final": null,
+    "silent": null
+  },
+  "approvals": {
+    "manuscript": null,
+    "storyboard": null,
+    "preview": null
+  },
+  "candidates": {
+    "manuscript": {
+      "file": "manuscript/script-v2.md",
+      "inputs": {
+        "manuscript/script-v2.md": "e819a2d7374a60e3ac1162b21a92f506528f69adc0e84ea76d3fb926b5e24ba2",
+        "manuscript/notes-v2.md": "20019618d5757b6bb768951ec04785f12dbce779228bf8bf049f3e0fb83f0c61"
+      },
+      "media": {}
+    }
+  }
+}
