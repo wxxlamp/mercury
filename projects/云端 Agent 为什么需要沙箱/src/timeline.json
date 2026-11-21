@@ -1,0 +1,90 @@
+{
+  "size": [
+    960,
+    540
+  ],
+  "fps": 12,
+  "shots": [
+    {
+      "video": "src/shots/M01.mp4",
+      "frames": 281
+    },
+    {
+      "video": "src/shots/M02.mp4",
+      "frames": 306
+    },
+    {
+      "video": "src/shots/M03.mp4",
+      "frames": 235
+    },
+    {
+      "video": "src/shots/M04.mp4",
+      "frames": 239
+    },
+    {
+      "video": "src/shots/M05.mp4",
+      "frames": 211
+    },
+    {
+      "video": "src/shots/M06.mp4",
+      "frames": 158
+    },
+    {
+      "video": "src/shots/M07.mp4",
+      "frames": 243
+    },
+    {
+      "video": "src/shots/M08.mp4",
+      "frames": 230
+    },
+    {
+      "video": "src/shots/M09.mp4",
+      "frames": 247
+    },
+    {
+      "video": "src/shots/M10.mp4",
+      "frames": 285
+    },
+    {
+      "video": "src/shots/M11.mp4",
+      "frames": 345
+    },
+    {
+      "video": "src/shots/M12.mp4",
+      "frames": 371
+    },
+    {
+      "video": "src/shots/M13.mp4",
+      "frames": 144
+    },
+    {
+      "video": "src/shots/M14.mp4",
+      "frames": 237
+    },
+    {
+      "video": "src/shots/M15.mp4",
+      "frames": 268
+    },
+    {
+      "video": "src/shots/M16.mp4",
+      "frames": 179
+    },
+    {
+      "video": "src/shots/M17.mp4",
+      "frames": 140
+    },
+    {
+      "video": "src/shots/M18.mp4",
+      "frames": 204
+    },
+    {
+      "video": "src/shots/M19.mp4",
+      "frames": 268
+    },
+    {
+      "video": "src/shots/M20.mp4",
+      "frames": 255
+    }
+  ],
+  "subtitles": "storyboard/估时字幕.srt"
+}

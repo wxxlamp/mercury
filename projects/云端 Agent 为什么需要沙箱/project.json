@@ -4,12 +4,12 @@
   "files": {
     "original": "manuscript/original.md",
     "script": "manuscript/script.md",
-    "storyboard": null,
+    "storyboard": "storyboard/board.md",
     "narration": null,
     "subtitles": null,
     "preview": null,
     "final": null,
-    "silent": null
+    "silent": "review/分镜初审/silent.mp4"
   },
   "approvals": {
     "manuscript": {
@@ -30,6 +30,64 @@
         "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3"
       },
       "media": {}
+    },
+    "storyboard": {
+      "file": "storyboard/board.md",
+      "inputs": {
+        "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3",
+        "storyboard/board.md": "57d7aca153eca6f68bc5e7f0bdc3a8fbbc386634ff6ab037689edbedd54cb617",
+        "src/animatic.py": "6e2f8fce15d4ef6964af0b12eee53e5cf732e0257fd51ff61121e6c41f2704d0",
+        "src/timeline.json": "c66d7d63c0c118e524804e5cf4e40b49a9dcee2f1dac95cb5cb2dc5a61c7662e",
+        "src/shots/M01.mp4": "6c9b437547d668ff9d392f770467b952091c12a7ff688f86b166247b90e2836c",
+        "src/shots/M02.mp4": "1f335eb531053eb73067977a426c6377c235541163bea11f39377cd51cc24c92",
+        "src/shots/M03.mp4": "bfe08a75f2a5c598318e0212f985065d1330fa32240a31e7d8ca81d2d8683795",
+        "src/shots/M04.mp4": "c69ff1d30e7aef4eae84027d08cce2e5d448cc74a792b8e73a1510565e411c60",
+        "src/shots/M05.mp4": "4560db69ba09704de6bb76e23229db053763034ad666c8851530585d91239030",
+        "src/shots/M06.mp4": "c93b493d9ef98f6fb4ec84302d0bbeacee87b25852cfcce19c758d07416e4751",
+        "src/shots/M07.mp4": "2f9a41e5c4f487dcd1c5eebfff8818e40ae1334aa9e846183915f00cdebae7b6",
+        "src/shots/M08.mp4": "9d6f5575ca4dee83170f14affbad2544e3cc9b6688cc5ffb7bf1c3e13c54ae4c",
+        "src/shots/M09.mp4": "428e0ed7006229fdeee52eeefb61ef6de3ca461638a964a1e26d6d9d93f841b0",
+        "src/shots/M10.mp4": "bc815e61970721e7cdb529c585fa6921e47ca26dc6369097f402dcd45a5ffab1",
+        "src/shots/M11.mp4": "4594e215a40591f4af04ef7926512a7433ff40108ea6f2732d69ec8f9b0627d9",
+        "src/shots/M12.mp4": "f0d6433c04afda60a50bff68e4b5b078943c3ccf0c4e1701d64366fd84a115b6",
+        "src/shots/M13.mp4": "5f3f049d7ce7fda840e66ed8f0728cc00f77e147af9b7415e6e96b883046ce7b",
+        "src/shots/M14.mp4": "4fc50bbcc77cb6c368040a657b1677503480cf1c73eda5a66ddcd763c5aa3379",
+        "src/shots/M15.mp4": "b0d5e6643de6a7c4591c7f2327c5e273cef456ac23482ff5c2ab4cdcd4388ebd",
+        "src/shots/M16.mp4": "ddad649be2574c9f1c4c61aebae9f422e669c7af972b9990a8dca61353dfbfbd",
+        "src/shots/M17.mp4": "e66192e93072eb4500155bcc00435819f33878ff2aa8e2fb6c6bae6a59b2133a",
+        "src/shots/M18.mp4": "d73f18a6a28de8f90fa9cce96c8e5b73bfc5534d876f0468012904b72a0a3c3f",
+        "src/shots/M19.mp4": "eb416d5bc029c0723411fb3a7601e2d69c3fb09e5742107937794b407a23f0bf",
+        "src/shots/M20.mp4": "2ef4b6ff2d3620be025d3ed833750b7d1898abbacf674b2e60dd43844006ab39",
+        "storyboard/估时字幕.srt": "c73ec096526e02839d001ae1e0123e545c49ae985448d819b154937f7598e6cf",
+        "storyboard/总览.jpg": "5f7c399457753511dc379c490e3436d8f51898f829bf37512c47541a1a051575",
+        "storyboard/frames/M01.jpg": "dd5bfb2b8ad46ebe4c61b7006ae59188a2df7f713f6f6b44bca1cbf801ee2dcf",
+        "storyboard/frames/M02.jpg": "504d503c6379cdc52ee4fb675b23cdae187a2733a4c39ba074c30a46def2dd87",
+        "storyboard/frames/M03.jpg": "936bb09183361fb78003de54dfa0ba04e836c6835ac802db437119df4a33ac63",
+        "storyboard/frames/M04.jpg": "512c1b48d430eb7db5e42eb75513de8e9aa1c62dc06022adafc8abc82be94124",
+        "storyboard/frames/M05.jpg": "1db8cd77015399ff6f75e6695281f68efd90012dc567bc9c1be0b15f3fd6eb77",
+        "storyboard/frames/M06.jpg": "f3c76c6964a9fbf85b0aab81ef01318d35e0f87dbdcf257aba5114334b7c181c",
+        "storyboard/frames/M07.jpg": "6db17685bf3b131f75c823d3a13c8202f19123a0d8ea65920348572223f00859",
+        "storyboard/frames/M08.jpg": "1c51352334c439ce0c785314004ad9dc066f0c30090428c6e5ec3f5bdde6ca8e",
+        "storyboard/frames/M09.jpg": "db07ee3f3513e3c0af324d7a34345299ce444ac85b45e00b4d29aadcbaf5937d",
+        "storyboard/frames/M10.jpg": "f90ba8c412dbd1a3dd59374e6b21125c1a17c435bf94699aa49ac26d843dd919",
+        "storyboard/frames/M11.jpg": "015e52a0f90d1210fd13b200247243c48e9e844a1669eba4fb53e65c0376b851",
+        "storyboard/frames/M12.jpg": "8b6527f75741d280f3f7c8875cefd59db0c43bde7eaf0bbc01821fdd901d3e45",
+        "storyboard/frames/M13.jpg": "7a5be500ee1bc3a8a42863d11cc1a59e20d9475b2b651eb081e0988c2fe842d6",
+        "storyboard/frames/M14.jpg": "de3e217729a7bc9f3c35bb753bcfb3c2a5285802459767a40147375a257db49b",
+        "storyboard/frames/M15.jpg": "4093593afff3f57b04517405dec38920ecfd3c4d2ba7379ca59feed50475345d",
+        "storyboard/frames/M16.jpg": "ae9e83e07add671db79a3731a4238e37c368e806464a51d7794e29cc7d11b00d",
+        "storyboard/frames/M17.jpg": "428415617825552579cf5f51e4fa7cd3c2c477e9a0570d021cebf806538a17ed",
+        "storyboard/frames/M18.jpg": "6438eb1faa53d6cc3e466a3446003ecec99c86f29e333bf75a25b5828973c5cf",
+        "storyboard/frames/M19.jpg": "d9a75f7e78be550e9bc8b4709855cd6818efd8c042428802469ceda7bdb5d66c",
+        "storyboard/frames/M20.jpg": "23dc10a44984735ca7c21232b89e5f421723615e1a0f02e849268366bd0c0567",
+        "reference/交接-10.jpg": "54925529b1916f58a1a48441e10c43f66f28c052c0142efd7c270ec9ea8c9270",
+        "reference/交接-12.jpg": "608b47db690ca7872a625532137edfab051c6f8235206914d72902afa6816079",
+        "reference/交接对照.jpg": "ca69486bfdb8cc11261c4d74b450f4a7d3975dbb326191826e20cc2a988778c8",
+        "review/分镜初审/silent.mp4": "a172c2eaf3590a65efb03d7ecc55ca2d313a4622c54ea5378bd625cffcd5bcfd"
+      },
+      "media": {
+        "silent": "review/分镜初审/silent.mp4"
+      }
     }
   },
   "reviewHistory": [
