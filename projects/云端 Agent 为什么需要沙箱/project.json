@@ -1,6 +1,6 @@
 {
   "title": "云端 Agent 为什么需要沙箱",
-  "stage": "manuscript",
+  "stage": "storyboard",
   "files": {
     "original": "manuscript/original.md",
     "script": "manuscript/script.md",
@@ -12,7 +12,14 @@
     "silent": null
   },
   "approvals": {
-    "manuscript": null,
+    "manuscript": {
+      "file": "manuscript/script.md",
+      "inputs": {
+        "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3"
+      },
+      "media": {},
+      "note": "我重新修改了一般,你不用改了,直接提交,然后沉淀经验.接着进行第二步把"
+    },
     "storyboard": null,
     "preview": null
   },
@@ -20,9 +27,20 @@
     "manuscript": {
       "file": "manuscript/script.md",
       "inputs": {
-        "manuscript/script.md": "0e83d95d7b7f9f87372b32c577fa56426310304f3fc3cfe0179de9613f4bd29c"
+        "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3"
       },
       "media": {}
     }
-  }
+  },
+  "reviewHistory": [
+    {
+      "step": "manuscript",
+      "file": "manuscript/script.md",
+      "inputs": {
+        "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3"
+      },
+      "media": {},
+      "note": "我重新修改了一般,你不用改了,直接提交,然后沉淀经验.接着进行第二步把"
+    }
+  ]
 }
