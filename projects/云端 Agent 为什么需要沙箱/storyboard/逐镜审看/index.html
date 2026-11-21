@@ -1,31 +1,46 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云端 Agent 为什么需要沙箱 · 分镜审看</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f8f5ee;color:#172030;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1140px;margin:auto;padding:48px 24px 64px}h1{font-size:clamp(28px,5vw,52px);margin:0 0 12px;letter-spacing:-.05em}h2{font-size:clamp(21px,3vw,32px);margin:6px 0}p,blockquote,footer{line-height:1.65}article{border-top:2px solid #202838;padding:25px 0 32px}small{font:600 14px monospace;color:#314fa4}blockquote{margin:8px 0 16px;color:#4b565b}img{display:block;width:100%;height:auto}a{color:#243fa9}button,nav a{background:#1b2533;color:white;border:0;border-radius:5px;padding:9px 13px;text-decoration:none;cursor:pointer;font:inherit}.play{margin:12px 0 0}.motion img{max-width:720px;margin:10px 0}.motion[hidden]{display:none}footer{font-size:14px;color:#58605c}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}summary{cursor:pointer}details{margin:16px 0}details img{max-width:900px;margin:10px 0}</style>
-<main><h1>云端 Agent 为什么需要沙箱</h1><p>逐镜审看。每条图带从左到右为起始、触发、落点，可点开放大。三段动作样例可单独播放。</p><nav><a href="#m02">筛选失效</a><a href="#m04">同名覆盖</a><a href="#m08">回收与挂载</a></nav><article id="m01"><header><small>镜 01　/　开场 / S01</small><h2>手机发出，电脑合上</h2></header>
-<blockquote>“假如指令刚发出，你就把电脑关了。”</blockquote><a href="镜01.jpg"><img loading="lazy" src="镜01.jpg" alt="手机发出，电脑合上的起始、触发和落点"></a>
-<p>先在屏内让一份月报从数据表切到看板，镜头退到手机和笔记本同框。合盖时把电脑压成一条窄缝，手机仍亮；在「还能做完吗」留住这一明一暗。</p><footer>摄影式桌面示意　·　观众知道任务已经发出，但尚不知道谁接手。手机留作结尾同机位。</footer></article><article id="m02"><header><small>镜 02　/　S02</small><h2>点了华东，为什么还是 90？</h2></header>
-<blockquote>“假设点完以后，图上还是全国的销量，那就有问题了。”</blockquote><a href="镜02.jpg"><img loading="lazy" src="镜02.jpg" alt="点了华东，为什么还是 90？的起始、触发和落点"></a>
-<button class="play" data-src="镜02.webp" aria-expanded="false">播放本镜动作 · 5.2 秒</button><div class="motion" hidden></div><p>从表头推近三行数据，再匹配切到筛选控件。光标按下「华东」后停一拍，选中态已经改变，总数却仍是 90。工具把差异交回，修正后复测为 42。镜尾拉回一次读表、观察、重试的循环。</p><footer>本地演示数据＋操作重演　·　华东单行 42，三行合计 90。故障是编排的示例，两个值从片内演示数据计算。</footer></article><article id="m03"><header><small>镜 03　/　S03</small><h2>同一条关机线，两种结果</h2></header>
-<blockquote>“只要销售表已经上传，服务端也接下了任务，你再关电脑，服务端上的 Agent Loop 还能接着运行。”</blockquote><a href="镜03.jpg"><img loading="lazy" src="镜03.jpg" alt="同一条关机线，两种结果的起始、触发和落点"></a>
-<p>用两次假设执行作匹配切。同一竖线表示关机，本机的活动轨迹在此截止，已接手的服务端一行继续检查网页。</p><footer>执行轨迹示意　·　保留关机时刻和云端继续的轨迹；下一段追问还有谁在同一台服务上。</footer></article><article id="m04"><header><small>镜 04　/　S04 前半</small><h2>第二次保存覆盖了谁？</h2></header>
-<blockquote>“如果两个任务能写同一个目录，后保存的网页就可能盖掉前一个。”</blockquote><a href="镜04.jpg"><img loading="lazy" src="镜04.jpg" alt="第二次保存覆盖了谁？的起始、触发和落点"></a>
-<button class="play" data-src="镜04.webp" aria-expanded="false">播放本镜动作 · 4.2 秒</button><div class="motion" hidden></div><p>共享路径先停稳，A 的看板 90 在槽内。B 的 73 压到同一位置，路径始终可见，文件指纹在落下时更换。停住给观众读数。</p><footer>本地文件写入与读回　·　同名、同路径，两次写入后读回 B。下一镜保留这两份报告。</footer></article><article id="m05"><header><small>镜 05　/　S04 后半</small><h2>同名文件各归各位</h2></header>
-<blockquote>“你和同事各自在自己的目录里保存“销售看板”。”</blockquote><a href="镜05.jpg"><img loading="lazy" src="镜05.jpg" alt="同名文件各归各位的起始、触发和落点"></a>
-<p>同一条路径分出 A、B 两个可读前缀；同名报告各就各位。再次更新 A 后，B 的值和内容指纹留在原位。</p><footer>分目录写入演示　·　观众能从路径和内容指出为何第二次保存只影响 A。</footer></article><article id="m06"><header><small>镜 06　/　S001</small><h2>写错路径，边界生效</h2></header>
-<blockquote>“要是路径写错，指向另一个没授权的客户目录，沙箱就会拦下这次写入。”</blockquote><a href="镜06.jpg"><img loading="lazy" src="镜06.jpg" alt="写错路径，边界生效的起始、触发和落点"></a>
-<p>沿 A 的获准路径写入，镜头下移到 B。写入标记触碰权限边界就停，目标目录仍在原位。文件边界出现后依次揭示网络和内存限制。</p><footer>权限机制示意　·　分目录存放的实验证明落点不同；权限拦截作为机制示意单独呈现。</footer></article><article id="m07"><header><small>镜 07　/　S05</small><h2>Loop 在边界哪一侧？</h2></header>
-<blockquote>“其实都可以。”</blockquote><a href="镜07.jpg"><img loading="lazy" src="镜07.jpg" alt="Loop 在边界哪一侧？的起始、触发和落点"></a>
-<p>先跟服务端的一次请求进沙箱，点击华东的结果返回。固定点击工具和回路，把 Loop 移入扩大后的沙箱边框，再走一轮。</p><footer>双布局匹配转场　·　两种部署共用同一工具落点。第二种布局中，外部服务仍负责环境生命周期。</footer></article><article id="m08"><header><small>镜 08　/　S06 前半</small><h2>沙箱消失，文件留下</h2></header>
-<blockquote>“如果网页和代码已经写进独立保存的工作目录，新沙箱接上这个目录，就能打开昨天的看板，再加一个区域。”</blockquote><a href="镜08.jpg"><img loading="lazy" src="镜08.jpg" alt="沙箱消失，文件留下的起始、触发和落点"></a>
-<button class="play" data-src="镜08.webp" aria-expanded="false">播放本镜动作 · 5.0 秒</button><div class="motion" hidden></div><p>锁住右边存储架和纸带 42。左侧旧环境缩回，空位留出一拍，随后新环境接上。镜头最后才沿连接线返回右侧看板。</p><footer>环境回收示意　·　消失的是运行环境；右侧的文件从未随它移走。</footer></article><article id="m09"><header><small>镜 09　/　S06 后半</small><h2>昨天测到了哪一步？</h2></header>
-<blockquote>“恢复时，程序读出这个检查点，重新打开网页，就知道从哪一步接着做。”</blockquote><a href="镜09.jpg"><img loading="lazy" src="镜09.jpg" alt="昨天测到了哪一步？的起始、触发和落点"></a>
-<p>从已找回的看板切进进度记录。停在两项已完成上，再将读头落到第三行，恢复后只点亮华南。</p><footer>检查点示意　·　文件内容和下一项工作有各自的保存位置。</footer></article><article id="m10"><header><small>镜 10　/　S07</small><h2>认证信息在哪儿加入？</h2></header>
-<blockquote>“网关核对身份和目标服务，再给请求带上密钥，发给业务系统。”</blockquote><a href="镜10.jpg"><img loading="lazy" src="镜10.jpg" alt="认证信息在哪儿加入？的起始、触发和落点"></a>
-<p>先在销售看板上用短时只读凭证取表，到期时收走通行证。换到网关方案时盯住同一请求：越过网关前读销量，越过之后才带认证。</p><footer>凭证两种方案；关键帧取网关　·　一次请求传递到底，密钥留在网关一侧。</footer></article><article id="m11"><header><small>镜 11　/　S08</small><h2>浏览器什么时候准备好？</h2></header>
-<blockquote>“平台可以提前把浏览器和常用依赖装进镜像，还可以让几台干净的实例先启动，等任务来了直接分配。”</blockquote><a href="镜11.jpg"><img loading="lazy" src="镜11.jpg" alt="浏览器什么时候准备好？的起始、触发和落点"></a>
-<p>把同一任务的到达点对齐。上行从准备浏览器开始，下行立即分配已经预热的实例。随后从下行拉远看未被分配的实例仍占资源，落到休眠决定。</p><footer>启动顺序示意　·　比较准备发生在任务前还是任务后。进度条只表示顺序。</footer></article><article id="m12"><header><small>镜 12　/　S09</small><h2>关机后，谁送回看板？</h2></header>
-<blockquote>“回到开头。关上电脑以后，谁来把销售报表的网页做完？”</blockquote><a href="镜12.jpg"><img loading="lazy" src="镜12.jpg" alt="关机后，谁送回看板？的起始、触发和落点"></a>
-<p>回开场同一桌面，合上的电脑停在原位。沿已接手的服务端送回销售看板，让手机出现完成回执，最终只留这份报告和当初发出任务的人。</p><footer>首尾匹配构图　·　开场的关机问题得到一个可见结果。</footer></article>
-<details><summary>本片参考与演示依据</summary><p>Nginx 网关原片约 00:39–00:51 先在同一场景积累负担，07:42–07:54 从配置视图切进实验等待。镜 02 先让错误值停住，再用同源数据确认。镜 04 固定路径，让第二份文件抵达后才显示覆盖结果。</p>
-<img src="../../reference/分镜返修/Nginx-0039.jpg" alt="Nginx 原片工作负担先后出现"><img src="../../reference/分镜返修/Nginx-0742.jpg" alt="Nginx 原片从配置到终端等待"><p>Table-video 00:10–00:12 用任务块越界交代归属。镜 08 反过来固定持久目录，用环境退出和重新接入表现什么留在原处。Vibe Motion 的预期与揭示用于镜 02 点按后的停顿。OpenFilm 的镜号与局部重看用于本页审看方式。</p>
-<p>销售表为本片示例。筛选值取自本地求和。覆盖和独立目录分别实际写入、读回文件。<a href="演示读回.json">查看输入行和内容指纹</a>。人物设备、权限、调度和网关为机制示意。</p></details></main>
-<script>document.querySelectorAll('.play').forEach(b=>{const label=b.textContent;b.onclick=()=>{const slot=b.nextElementSibling;const open=slot.hidden;slot.hidden=!open;slot.replaceChildren();if(open){const img=new Image();img.src=b.dataset.src;img.alt=label;slot.append(img)}b.setAttribute('aria-expanded',String(open));b.textContent=open?'收起动作':label}})</script></html>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云端 Agent 为什么需要沙箱 · 逐镜审看</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#21362f;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1120px;margin:auto;padding:40px 22px 60px}h1{font-size:clamp(26px,4vw,46px);margin:0 0 12px}h2{font-size:clamp(21px,3vw,30px);margin:6px 0}header p,aside,blockquote,footer{line-height:1.7}nav{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 22px}a{color:#175349}nav a,button{background:#ecf0e4;border:1px solid #a2b0a4;border-radius:5px;color:#203c34;text-decoration:none;cursor:pointer;padding:7px 12px;font:inherit}.play{background:#1c4d42;color:white;margin:12px 0}article{border-top:2px solid #617364;padding:24px 0}img{display:block;width:100%;height:auto}blockquote{margin:9px 0 16px;color:#43574e}small,footer{font-size:14px}p{line-height:1.7}details{margin:8px 0 22px}summary{cursor:pointer;font-weight:600}.motion img{max-width:780px}details img{max-width:720px}.motion[hidden]{display:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e49834}footer{color:#4b6154}@media(max-width:650px){.strip{overflow:auto}.strip img{min-width:850px}main{padding:24px 14px}}
+</style></head><body><main>
+<header><h1>云端 Agent 为什么需要沙箱</h1><p>每镜先看关键帧，再点按钮单独播放动作。写实 Mac 画面为生成示意，权限、网关与调度用同一套沙盘道具演示。</p></header>
+<details><summary>设计依据与参考原片</summary><p><a href="../导演设计.md">Astra 逐条导演设计</a> · <a href="../review.md">作者原始意见</a></p><p>Mercury 剪辑索引按观众遇到的问题选择方法。这里借 Nginx 的固定入口和逐项查验，Table-video 的任务物件跨区交接，以及动作技能中“先接触，再受力，再落定”的顺序。用前两种方法追踪 T-017 和销售查询，用后一种安排预热池夹具。</p><img src="../../reference/分镜返修/Nginx-0308-0320.jpg" alt="参考原片 03:08–03:18，先验身份再逐项揭示检查"><p>参考取帧来自 Nginx 原片 03:08–03:18。对照镜 10 可看门前、查验、凭据加到请求、业务回执四拍。<a href="演示读回.json">销售表与原始文件读回</a>供镜 02、04 核对。</p></details>
+<nav aria-label="镜头目录"><a href="#m01">01　开场 / S01</a><a href="#m02">02　S02</a><a href="#m03">03　S03</a><a href="#m04">04　S04 前半</a><a href="#m05">05　S04 后半</a><a href="#m06">06　S001</a><a href="#m07">07　S05</a><a href="#m08">08　S06 前半</a><a href="#m09">09　S06 后半</a><a href="#m10">10　S07</a><a href="#m11">11　S08</a><a href="#m12">12　S09</a></nav><article id="m01"><small>镜01　/　开场 / S01</small><h2>合盖之前，任务已经发出</h2>
+<blockquote>“假如指令刚发出，你就把电脑关了。”</blockquote><div class="strip"><a href="镜01.jpg"><img loading="lazy" src="镜01.jpg" alt="合盖之前，任务已经发出的关键帧"></a></div>
+<button class="play" data-src="镜01.webp" aria-expanded="false">播放本镜 · 4.4 秒</button><div class="motion" hidden></div>
+<p>手机先发出销售表。切同一桌面上 Mac 展开、半合、关机后三个状态，手机仍亮。合盖前先给出关机动作，后续的云端执行要等到镜 03 才揭示。</p><footer>AI 写实摄影示意　·　半合位置仍能看清转轴、键盘、金属底座；电脑合上后，手机留在原处。</footer></article><article id="m02"><small>镜02　/　S02</small><h2>点了华东，为什么还是 90？</h2>
+<blockquote>“假设点完以后，图上还是全国的销量，那就有问题了。”</blockquote><div class="strip"><a href="镜02.jpg"><img loading="lazy" src="镜02.jpg" alt="点了华东，为什么还是 90？的关键帧"></a></div>
+<button class="play" data-src="镜02.webp" aria-expanded="false">播放本镜 · 5.2 秒</button><div class="motion" hidden></div>
+<p>看一眼三行输入，再点「华东」。选中状态已变，返回值仍是 90；停一拍，复测到 42。</p><footer>演示表求和与操作重演　·　华东一行 42，全国三行合计 90。</footer></article><article id="m03"><small>镜03　/　S03</small><h2>电脑断线后，看云端再跑两轮</h2>
+<blockquote>“服务端上的 Agent Loop 还能接着运行。”</blockquote><div class="strip"><a href="镜03.jpg"><img loading="lazy" src="镜03.jpg" alt="电脑断线后，看云端再跑两轮的关键帧"></a></div>
+<button class="play" data-src="镜03.webp" aria-expanded="false">播放本镜 · 7.8 秒</button><div class="motion" hidden></div>
+<p>先看本地任务随 Mac 关机停止。重演时，从左侧 Mac 沿箭头提交 T-017，云端收到后保留任务号。电脑关机、连接箭头撤掉，右侧继续检查：第一轮仍是全国 90，第二轮修正后复测为 42。</p><footer>生成设备照片＋任务调度示意　·　箭头消失后，把视线留在右侧，两轮工作都有结果。</footer></article><article id="m04"><small>镜04　/　S04 前半</small><h2>第二次保存覆盖了谁？</h2>
+<blockquote>“后保存的网页就可能盖掉前一个。”</blockquote><div class="strip"><a href="镜04.jpg"><img loading="lazy" src="镜04.jpg" alt="第二次保存覆盖了谁？的关键帧"></a></div>
+<button class="play" data-src="镜04.webp" aria-expanded="false">播放本镜 · 4.2 秒</button><div class="motion" hidden></div>
+<p>保持共享路径在原位。B 的 73 落到 A 的 90 原来所在的位置，内容指纹更换。</p><footer>本地文件写入与读回重演　·　观众能读出哪位客户的文件被覆盖。</footer></article><article id="m05"><small>镜05　/　S04 后半</small><h2>两份同名看板落进各自的沙盘</h2>
+<blockquote>“平台可以给两个任务各分一个沙箱”</blockquote><div class="strip"><a href="镜05.jpg"><img loading="lazy" src="镜05.jpg" alt="两份同名看板落进各自的沙盘的关键帧"></a></div>
+<button class="play" data-src="镜05.webp" aria-expanded="false">播放本镜 · 5.0 秒</button><div class="motion" hidden></div>
+<p>拿出两个有厚木沿、细砂和铭牌的实体沙盘。同名网页分别立在各自的砂面上。A 再保存一次，B 的页面保留 73。</p><footer>实体沙盘示意；数值来自演示数据　·　遮住说明仍能根据文件位置辨认归属。</footer></article><article id="m06"><small>镜06　/　S001</small><h2>同一支工具，盘内能写、盘外被拦</h2>
+<blockquote>“沙箱就会拦下这次写入。”</blockquote><div class="strip"><a href="镜06.jpg"><img loading="lazy" src="镜06.jpg" alt="同一支工具，盘内能写、盘外被拦的关键帧"></a></div>
+<button class="play" data-src="镜06.webp" aria-expanded="false">播放本镜 · 5.4 秒</button><div class="motion" hidden></div>
+<p>文件 A 立在砂面上，B 留在盘外。笔尖对 A 落笔把 90 改成 42；再向 B 移动，在木沿停下，B 的 73 仍可读。</p><footer>权限机制示意　·　只画一次写入权限的后果，盘内外位置和文件内容可以同时核对。</footer></article><article id="m07"><small>镜07　/　S05</small><h2>模型决定，程序响应，工具执行</h2>
+<blockquote>“一种是服务端负责 Loop。”</blockquote><div class="strip"><a href="镜07.jpg"><img loading="lazy" src="镜07.jpg" alt="模型决定，程序响应，工具执行的关键帧"></a></div>
+<button class="play" data-src="镜07.webp" aria-expanded="false">播放本镜 · 8.2 秒</button><div class="motion" hidden></div>
+<p>从模型提出「点华东」跟到程序发出指令，再跟光标实际点击沙盘里的浏览器。结果经程序交回模型，下一轮才开始。第二种部署把组织循环的程序移进沙盘，远端模型继续参与。</p><footer>三节点工具调用示意　·　逐拍指出谁提出下一步、谁调工具、谁返回读数。</footer></article><article id="m08"><small>镜08　/　S06 前半</small><h2>沙盘换掉，目录留在桌上</h2>
+<blockquote>“新沙箱接上这个目录，就能打开昨天的看板”</blockquote><div class="strip"><a href="镜08.jpg"><img loading="lazy" src="镜08.jpg" alt="沙盘换掉，目录留在桌上的关键帧"></a></div>
+<button class="play" data-src="镜08.webp" aria-expanded="false">播放本镜 · 5.3 秒</button><div class="motion" hidden></div>
+<p>固定右侧带页签的持久目录。左侧旧沙盘拔出，目录独自留一拍。新沙盘就位，接口重新接合，昨天的看板从目录打开。</p><footer>沙盘、目录与挂载示意　·　实体文件夹在回收动作前后保持原位。</footer></article><article id="m09"><small>镜09　/　S06 后半</small><h2>点击目录，读出下一步</h2>
+<blockquote>“程序读出这个检查点”</blockquote><div class="strip"><a href="镜09.jpg"><img loading="lazy" src="镜09.jpg" alt="点击目录，读出下一步的关键帧"></a></div>
+<button class="play" data-src="镜09.webp" aria-expanded="false">播放本镜 · 6.1 秒</button><div class="motion" hidden></div>
+<p>沿上一镜已接好的目录移动鼠标。先点文件夹展开文件列表，再点 checkpoint.json，停下阅读华东已测、华南待测；点击继续后，程序从华南开始。</p><footer>目录与检查点操作示意　·　恢复动作有两次不同的点击和两次可见反馈。</footer></article><article id="m10"><small>镜10　/　S07</small><h2>一封销售查询，过哪道门？</h2>
+<blockquote>“网关核对身份和目标服务”</blockquote><div class="strip"><a href="镜10.jpg"><img loading="lazy" src="镜10.jpg" alt="一封销售查询，过哪道门？的关键帧"></a></div>
+<button class="play" data-src="镜10.webp" aria-expanded="false">播放本镜 · 7.4 秒</button><div class="motion" hidden></div>
+<p>先交代一张限表、限时的临时凭证。换到网关方案时，沙盘、绿色门禁和服务群保持左中右布局。查询信到门前停住，依次核身份和目标，门后加认证，再放行取数。</p><footer>Nginx 原片构图迁移；网关机制示意　·　对照原片 03:11 的绿门与服务群，检查凭据在哪里、何时附到请求。</footer></article><article id="m11"><small>镜11　/　S08</small><h2>冷启动在等，预热池已经少了一只</h2>
+<blockquote>“等任务来了直接分配”</blockquote><div class="strip"><a href="镜11.jpg"><img loading="lazy" src="镜11.jpg" alt="冷启动在等，预热池已经少了一只的关键帧"></a></div>
+<button class="play" data-src="镜11.webp" aria-expanded="false">播放本镜 · 6.0 秒</button><div class="motion" hidden></div>
+<p>让同一个任务同时抵达。左侧现装浏览器，进度缓慢推进。右侧夹具抓住池里的一个就绪沙盘，先提起、露出空槽，再放到任务位开始运行。</p><footer>相对时序示意　·　右侧三个槽位能数清；开始测华南时，左侧仍在准备。</footer></article><article id="m12"><small>镜12　/　S09</small><h2>回到同一张桌子</h2>
+<blockquote>“关上电脑以后，谁来把销售报表的网页做完？”</blockquote><div class="strip"><a href="镜12.jpg"><img loading="lazy" src="镜12.jpg" alt="回到同一张桌子的关键帧"></a></div>
+<button class="play" data-src="镜12.webp" aria-expanded="false">播放本镜 · 3.8 秒</button><div class="motion" hidden></div>
+<p>回到开头合上的 Mac。手机收到 T-017 的完成通知，打开地区结果为华东 42。</p><footer>生成设备照片＋结果回执示意　·　沿用开场的设备位置和服务端已接手的前提。</footer></article></main>
+<script>document.querySelectorAll('.play').forEach(b=>{const title=b.textContent; b.onclick=()=>{const box=b.nextElementSibling,open=box.hidden;box.replaceChildren();box.hidden=!open;if(open){const img=new Image();img.src=b.dataset.src;img.alt=title;box.append(img)}b.setAttribute('aria-expanded',String(open));b.textContent=open?'收起本镜动画':title}})</script>
+</body></html>

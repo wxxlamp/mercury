@@ -1,4 +1,8 @@
-"""Build the local shot review, illustrations and three isolated motion studies."""
+"""Build the Astra-directed keyframes and locally replayable motion studies."""
+from concurrent.futures import ProcessPoolExecutor
+import mac_shots
+import sand_shots
+import logic_shots
 import csv
 import hashlib
 import html
@@ -116,15 +120,6 @@ def top(d,number,name,dark):
     d.line((36,52,925,52),fill="#828b8b" if dark else "#88877d",width=1)
 
 
-def bezel(im,xy):
-    d=ImageDraw.Draw(im)
-    x,y,r,b=xy
-    rect(d,(x+5,y+9,r+5,b+9),"#5c5f60",r=26)
-    rect(d,xy,"#151d24","#626969",26,3)
-    rect(d,(x+10,y+10,r-10,b-10),"#27323b",r=18)
-    d.ellipse((int((x+r)/2)-2,y+5,int((x+r)/2)+2,y+9),fill="#a7b2ba")
-
-
 def demo():
     """Measure values, an overwrite and independent writes using ordinary files."""
     rows="地区,月份,销量\n华东,06,42\n华南,06,31\n华北,06,17\n"
@@ -149,44 +144,6 @@ def demo():
         assert hashlib.sha256((root/"B/销售看板.html").read_bytes()).hexdigest()[:8]==other
     return dict(rows=values,all=a,east=e,b=btotal,before=before,after=after,
                 isolated_a=first,isolated_b=other)
-
-
-def phone(im,x,y,done=False):
-    obj=Image.new("RGBA",(215,347));d=ImageDraw.Draw(obj)
-    rect(d,(2,1,211,344),"#111923","#848982",30,3)
-    rect(d,(10,9,203,337),PAPER,r=23)
-    rect(d,(80,15,134,26),INK,r=8)
-    txt(d,(25,62),"任务收件箱",20,INK,"bold")
-    d.line((25,84,183,84),fill=INK)
-    txt(d,(25,115),"销售月报",29)
-    txt(d,(25,153),"06  /  XLS",15,BLUE,"mono")
-    for i,v in enumerate((56,86,47,74)):
-        d.rectangle((27+38*i,255-v,51+38*i,255),fill=BLUE if i==1 else "#b2bedc")
-    rect(d,(22,277,190,317),LIME if done else INK,r=18)
-    txt(d,(106,297),"看板已送达" if done else "任务已发送",17,INK if done else WHITE,"bold","mm")
-    layer(im,obj,x,y,angle=-8)
-
-
-def device_scene(im,t,k,proof):
-    d=ImageDraw.Draw(im)
-    done=k==11 and t>.55
-    rect(d,(216,323,866,353),"#565c62",r=13)
-    d.polygon([(223,313),(813,313),(886,343),(182,343)],fill="#aeb3b3",outline="#606365")
-    shut=ease(t,.29,.77) if k==1 else 1
-    high=round(mix(211,12,shut))
-    rect(d,(231,309-high,809,314),"#323b44","#929891",9,3)
-    if high>85:
-        rect(d,(244,317-high,795,300),"#263d54",r=3)
-        txt(d,(520,305-high*.55),"销售看板",32,WHITE,"bold","mm")
-    if k==1:
-        phone(im,171+28*t,273)
-        if t>.80:
-            txt(d,(624,427),"关机之后呢？",40,INK,"bold","mm")
-    else:
-        phone(im,184,273,done)
-        layer(im,receipt("华东",proof["east"]),mix(755,554,ease(t,.12,.74)),227,5,.70)
-        txt(d,(565,430),"服务端已接手",30,INK,"bold","mm")
-    txt(d,(925,508),"销售月报   /   06",16,MUTED,"cn","rm")
 
 
 def filter_scene(im,t,proof):
@@ -228,199 +185,87 @@ def collision(im,t,proof):
     txt(d,(507,435),"SHA256   "+(proof["after"] if slot>.95 else proof["before"]),19,LIME,"mono")
     if slot>.96: stamp(im,295,310,"A 已被覆盖",RED, -9)
     txt(d,(45,485),"同一路径，第二次保存",25,INK,"bold")
-
-
-def isolated(im,t,proof):
-    d=ImageDraw.Draw(im)
-    for j,(owner,x,bg) in enumerate((("A",37,"#c1cee5"),("B",494,"#e6c2b1"))):
-        rect(d,(x,98,x+425,468),bg,INK,14,2)
-        txt(d,(x+21,127),f"/{owner}/销售看板.html",20)
-        active=t>.48 and j==0
-        layer(im,receipt("华东" if active else "全国",
-                         proof["east"] if active else (proof["all"] if j==0 else proof["b"]),owner),
-              x+204,296,-3 if not j else 3,.66)
-        if j: txt(d,(x+22,442),"内容指纹   "+proof["isolated_b"],16,INK)
-    if t>.62:
-        stamp(im,316,375,"已更新",BLUE)
-        txt(d,(748,493),"B 的文件保持原值",18,INK,anchor="mm")
-
-def trace(d,y,t,hue):
-    d.line((300,y,900,y),fill="#566070",width=2)
-    for x in range(308,901,22): d.line((x,y-5,x,y+5),fill="#536071")
-    end=int(320+t*550)
-    pts=[(305,y)]
-    for x in range(306,end,4):
-        pts.append((x,y-(23 if x%85<12 else 0)))
-    d.line(pts,fill=hue,width=4)
-    d.ellipse((end-6,y-6,end+6,y+6),fill=hue)
-
-
-def runner(im,t):
-    d=ImageDraw.Draw(im)
-    txt(d,(39,111),"关机",42,WHITE,"bold")
-    x=555
-    for y in range(145,449,16): d.line((x,y,x,y+8),fill="#aeb5b8",width=2)
-    txt(d,(x,107),"电脑电源断开",18,LIME,anchor="mm")
-    for y,label,s,hue in [(243,"本地执行",min(t,.427),WHITE),(385,"云端已接手",t,LIME)]:
-        txt(d,(39,y-8),label,28,WHITE,"bold")
-        trace(d,y,s,hue)
-    if t>.48: txt(d,(579,224),"已停止",20,"#edaa9a")
-    if t>.86: txt(d,(892,343),"网页检查完成",21,LIME,anchor="rm")
-
-
-def fence(im,t):
-    d=ImageDraw.Draw(im)
-    txt(d,(47,103),"项目的写权限",32,WHITE,"bold")
-    for i,path in enumerate(("/work/A/销售看板.html","/work/B/销售看板.html")):
-        y=206+147*i
-        txt(d,(61,y),path,25,WHITE)
-        d.line((62,y+30,897,y+30),fill="#506174",width=2)
-    x=round(mix(349,645,ease(t,.12,.67)))
-    rect(d,(x-25,316,x+26,361),BLUE,r=6)
-    txt(d,(x,339),"写",20,WHITE,"bold","mm")
-    for j in range(9):
-        yy=296+j*11
-        d.line((680,yy,690,yy-8),fill=LIME,width=3)
-    txt(d,(723,206),"允许写入",22,LIME)
-    if t>.68: txt(d,(724,342),"写入被拦",22,"#ffae95","bold")
-    txt(d,(61,460),"边界示意  ·  当前任务仅获准写入 A",18,GRAY)
-
-
-def loop_scene(im,t):
-    d=ImageDraw.Draw(im)
-    bound=round(mix(565,328,ease(t,.38,.76)))
-    rect(d,(bound,147,903,423),"#bdd0ef",BLUE,17,3)
-    txt(d,(bound+20,180),"沙箱",22,BLUE,"bold")
-    txt(d,(61,174),"服务端",22,INK,"bold")
-    for y in (250,350):
-        d.line((180,y,775,y),fill="#5f6571",width=3)
-    d.arc((145,250,215,350),90,270,fill=INK,width=3)
-    d.arc((745,250,805,350),270,90,fill=INK,width=3)
-    q=(t*1.6)%1
-    x=mix(195,762,q*2) if q<.5 else mix(762,195,(q-.5)*2)
-    yy=250 if q<.5 else 350
-    d.ellipse((x-8,yy-8,x+8,yy+8),fill=BLUE,outline=WHITE,width=2)
-    lx=round(mix(238,494,ease(t,.38,.76)))
-    rect(d,(lx-74,267,lx+74,331),INK,r=30)
-    txt(d,(lx,299),"Agent Loop",19,LIME,"mono","mm")
-    rect(d,(669,269,839,330),PAPER,INK,7,2)
-    txt(d,(754,300),"点击「华东」",19,INK,"bold","mm")
-    txt(d,(52,472),"外部服务启动、授权、回收" if t>.75 else "执行请求送入沙箱，点击结果返回",24)
-
-
-def storage(im,t,proof):
-    d=ImageDraw.Draw(im)
-    alive=1-ease(t,.17,.4)+ease(t,.60,.81)
-    # Draw the temporary shell on a separate layer. The durable shelf never moves.
-    env=Image.new("RGBA",(411,303));ed=ImageDraw.Draw(env)
-    rect(ed,(2,2,406,298),"#d8dddf",INK,15,3)
-    txt(ed,(21,36),"旧沙箱" if t<.5 else "新沙箱",23,BLUE,"bold")
-    txt(ed,(205,140),"浏览器",34,INK,"bold","mm")
-    if alive>.02:
-        layer(im,env,246,283,scale=max(.04,alive))
-    rect(d,(498,450,912,461),INK,r=4)
-    layer(im,receipt("华东",proof["east"]),700,279,3,.84)
-    txt(d,(705,490),"持久目录   /reports",21,INK,"bold","mm")
-    if t>.81:
-        d.line((397,310,512,310,512,379,570,379),fill=BLUE,width=4)
-        txt(d,(113,363),"重新挂载",19,BLUE,"bold")
-
-
-def checkpoint(im,t):
-    d=ImageDraw.Draw(im)
-    txt(d,(50,116),"任务记录",48,WHITE,"bold")
-    for i,(a,b) in enumerate((("01","保存销售看板"),("02","测试华东"),("03","测试华南"))):
-        y=213+93*i
-        d.line((52,y+39,903,y+39),fill="#536473")
-        txt(d,(57,y),a,27,GRAY,"mono")
-        txt(d,(145,y),b,34,WHITE,"bold")
-        if i<2: txt(d,(884,y),"已完成",21,LIME,anchor="rm")
-        else: txt(d,(884,y),"开始测试" if t>.63 else "待执行",21,LIME if t>.63 else GRAY,anchor="rm")
-    x=mix(699,585,ease(t,.12,.6))
-    if t>.18:
-        rect(d,(x-82,377,x+80,415),BLUE,r=18)
-        txt(d,(x,395),"checkpoint",17,WHITE,"mono","mm")
-    txt(d,(56,492),"恢复到上一次保存的进度",20,GRAY)
-
-
-def credential(im,t):
-    d=ImageDraw.Draw(im)
-    for x,lab in ((68,"沙箱"),(441,"网关"),(752,"业务系统")):
-        txt(d,(x,145),lab,32,WHITE,"bold")
-    d.line((89,324,867,324),fill="#81919c",width=3)
-    d.line((482,171,482,369),fill=LIME,width=3)
-    x=mix(115,819,ease(t,.12,.83))
-    signed=x>486
-    rect(d,(x-58,294,x+58,354),LIME if signed else PAPER,r=8)
-    txt(d,(x,324),"已认证" if signed else "读销量",20,INK,"bold","mm")
-    rect(d,(503,196,667,237),"#384658",r=5)
-    txt(d,(585,218),"KEY  ••••",19,LIME,"mono","mm")
-    if .42<t<.76:
-        d.line((550,238,550,271,512,291),fill=LIME,width=3)
-    txt(d,(62,464),"真实密钥保存在网关侧",23,WHITE)
-
-
-def startup(im,t):
-    d=ImageDraw.Draw(im)
-    txt(d,(41,107),"同一个任务抵达",31,INK,"bold")
-    for j,(label,y) in enumerate((("冷启动",220),("预热池",363))):
-        txt(d,(47,y),label,31,INK,"bold")
-        rect(d,(241,y-33,897,y+35),"#d1cdbf",r=4)
-        ready=ease(t,0,.22 if j else .78)
-        end=244+int(646*ready)
-        if end>247: rect(d,(243,y-31,end,y+32),BLUE if j else "#6b7583",r=3)
-        if ready>.65: txt(d,(258,y),"分配已就绪的实例" if j else "准备浏览器和解释器",23,WHITE,"bold")
-    txt(d,(245,461),"相对次序示意，未测量耗时",18,MUTED)
-
-
-SPEC=[
-("开场 / S01","手机发出，电脑合上","假如指令刚发出，你就把电脑关了。","先在屏内让一份月报从数据表切到看板，镜头退到手机和笔记本同框。合盖时把电脑压成一条窄缝，手机仍亮；在「还能做完吗」留住这一明一暗。","观众知道任务已经发出，但尚不知道谁接手。手机留作结尾同机位。","摄影式桌面示意"),
-("S02","点了华东，为什么还是 90？","假设点完以后，图上还是全国的销量，那就有问题了。","从表头推近三行数据，再匹配切到筛选控件。光标按下「华东」后停一拍，选中态已经改变，总数却仍是 90。工具把差异交回，修正后复测为 42。镜尾拉回一次读表、观察、重试的循环。","华东单行 42，三行合计 90。故障是编排的示例，两个值从片内演示数据计算。","本地演示数据＋操作重演"),
-("S03","同一条关机线，两种结果","只要销售表已经上传，服务端也接下了任务，你再关电脑，服务端上的 Agent Loop 还能接着运行。","用两次假设执行作匹配切。同一竖线表示关机，本机的活动轨迹在此截止，已接手的服务端一行继续检查网页。","保留关机时刻和云端继续的轨迹；下一段追问还有谁在同一台服务上。","执行轨迹示意"),
-("S04 前半","第二次保存覆盖了谁？","如果两个任务能写同一个目录，后保存的网页就可能盖掉前一个。","共享路径先停稳，A 的看板 90 在槽内。B 的 73 压到同一位置，路径始终可见，文件指纹在落下时更换。停住给观众读数。","同名、同路径，两次写入后读回 B。下一镜保留这两份报告。","本地文件写入与读回"),
-("S04 后半","同名文件各归各位","你和同事各自在自己的目录里保存“销售看板”。","同一条路径分出 A、B 两个可读前缀；同名报告各就各位。再次更新 A 后，B 的值和内容指纹留在原位。","观众能从路径和内容指出为何第二次保存只影响 A。","分目录写入演示"),
-("S001","写错路径，边界生效","要是路径写错，指向另一个没授权的客户目录，沙箱就会拦下这次写入。","沿 A 的获准路径写入，镜头下移到 B。写入标记触碰权限边界就停，目标目录仍在原位。文件边界出现后依次揭示网络和内存限制。","分目录存放的实验证明落点不同；权限拦截作为机制示意单独呈现。","权限机制示意"),
-("S05","Loop 在边界哪一侧？","其实都可以。","先跟服务端的一次请求进沙箱，点击华东的结果返回。固定点击工具和回路，把 Loop 移入扩大后的沙箱边框，再走一轮。","两种部署共用同一工具落点。第二种布局中，外部服务仍负责环境生命周期。","双布局匹配转场"),
-("S06 前半","沙箱消失，文件留下","如果网页和代码已经写进独立保存的工作目录，新沙箱接上这个目录，就能打开昨天的看板，再加一个区域。","锁住右边存储架和纸带 42。左侧旧环境缩回，空位留出一拍，随后新环境接上。镜头最后才沿连接线返回右侧看板。","消失的是运行环境；右侧的文件从未随它移走。","环境回收示意"),
-("S06 后半","昨天测到了哪一步？","恢复时，程序读出这个检查点，重新打开网页，就知道从哪一步接着做。","从已找回的看板切进进度记录。停在两项已完成上，再将读头落到第三行，恢复后只点亮华南。","文件内容和下一项工作有各自的保存位置。","检查点示意"),
-("S07","认证信息在哪儿加入？","网关核对身份和目标服务，再给请求带上密钥，发给业务系统。","先在销售看板上用短时只读凭证取表，到期时收走通行证。换到网关方案时盯住同一请求：越过网关前读销量，越过之后才带认证。","一次请求传递到底，密钥留在网关一侧。","凭证两种方案；关键帧取网关"),
-("S08","浏览器什么时候准备好？","平台可以提前把浏览器和常用依赖装进镜像，还可以让几台干净的实例先启动，等任务来了直接分配。","把同一任务的到达点对齐。上行从准备浏览器开始，下行立即分配已经预热的实例。随后从下行拉远看未被分配的实例仍占资源，落到休眠决定。","比较准备发生在任务前还是任务后。进度条只表示顺序。","启动顺序示意"),
-("S09","关机后，谁送回看板？","回到开头。关上电脑以后，谁来把销售报表的网页做完？","回开场同一桌面，合上的电脑停在原位。沿已接手的服务端送回销售看板，让手机出现完成回执，最终只留这份报告和当初发出任务的人。","开场的关机问题得到一个可见结果。","首尾匹配构图"),
+# Each time is a normalized moment in this local action test, independent of narration.
+# Fields: section, title, spoken anchor, choreography, check, illustration source, seconds, poses.
+SHOTS=[
+ ("开场 / S01","合盖之前，任务已经发出","假如指令刚发出，你就把电脑关了。",
+  "手机先发出销售表。切同一桌面上 Mac 展开、半合、关机后三个状态，手机仍亮。合盖前先给出关机动作，后续的云端执行要等到镜 03 才揭示。",
+  "半合位置仍能看清转轴、键盘、金属底座；电脑合上后，手机留在原处。","AI 写实摄影示意",4.4,
+  [(.10,"手机已派发"),(.54,"Mac 关机合盖"),(.94,"手机仍亮")]),
+ ("S02","点了华东，为什么还是 90？","假设点完以后，图上还是全国的销量，那就有问题了。",
+  "看一眼三行输入，再点「华东」。选中状态已变，返回值仍是 90；停一拍，复测到 42。",
+  "华东一行 42，全国三行合计 90。","演示表求和与操作重演",5.2,
+  [(.03,"三行合计 90"),(.50,"筛选已变，数值未变"),(.94,"复测得到 42")]),
+ ("S03","电脑断线后，看云端再跑两轮","服务端上的 Agent Loop 还能接着运行。",
+  "先看本地任务随 Mac 关机停止。重演时，从左侧 Mac 沿箭头提交 T-017，云端收到后保留任务号。电脑关机、连接箭头撤掉，右侧继续检查：第一轮仍是全国 90，第二轮修正后复测为 42。",
+  "箭头消失后，把视线留在右侧，两轮工作都有结果。","生成设备照片＋任务调度示意",7.8,
+  [(.30,"箭头携带 T-017"),(.68,"连线消失，返回 90"),(.98,"同一任务复测为 42")]),
+ ("S04 前半","第二次保存覆盖了谁？","后保存的网页就可能盖掉前一个。",
+  "保持共享路径在原位。B 的 73 落到 A 的 90 原来所在的位置，内容指纹更换。",
+  "观众能读出哪位客户的文件被覆盖。","本地文件写入与读回重演",4.2,
+  [(.04,"共享目录里是 A"),(.5,"B 写入相同位置"),(.96,"同一路径读回 B")]),
+ ("S04 后半","两份同名看板落进各自的沙盘","平台可以给两个任务各分一个沙箱",
+  "拿出两个有厚木沿、细砂和铭牌的实体沙盘。同名网页分别立在各自的砂面上。A 再保存一次，B 的页面保留 73。",
+  "遮住说明仍能根据文件位置辨认归属。","实体沙盘示意；数值来自演示数据",5.0,
+  [(.08,"两盘就位"),(.50,"两份同名文件各归其位"),(.92,"A 更新，B 仍是 73")]),
+ ("S001","同一支工具，盘内能写、盘外被拦","沙箱就会拦下这次写入。",
+  "文件 A 立在砂面上，B 留在盘外。笔尖对 A 落笔把 90 改成 42；再向 B 移动，在木沿停下，B 的 73 仍可读。",
+  "只画一次写入权限的后果，盘内外位置和文件内容可以同时核对。","权限机制示意",5.4,
+  [(.10,"盘内 A 和盘外 B"),(.34,"A 已写入 42"),(.91,"笔尖止于木沿")]),
+ ("S05","模型决定，程序响应，工具执行","一种是服务端负责 Loop。",
+  "从模型提出「点华东」跟到程序发出指令，再跟光标实际点击沙盘里的浏览器。结果经程序交回模型，下一轮才开始。第二种部署把组织循环的程序移进沙盘，远端模型继续参与。",
+  "逐拍指出谁提出下一步、谁调工具、谁返回读数。","三节点工具调用示意",8.2,
+  [(.08,"模型推理"),(.23,"程序响应并调工具"),(.49,"点击结果回传"),(.94,"换部署，再执行一轮")]),
+ ("S06 前半","沙盘换掉，目录留在桌上","新沙箱接上这个目录，就能打开昨天的看板",
+  "固定右侧带页签的持久目录。左侧旧沙盘拔出，目录独自留一拍。新沙盘就位，接口重新接合，昨天的看板从目录打开。",
+  "实体文件夹在回收动作前后保持原位。","沙盘、目录与挂载示意",5.3,
+  [(.08,"旧沙盘已挂载"),(.44,"旧盘退出，目录留存"),(.97,"新盘重新打开看板")]),
+ ("S06 后半","点击目录，读出下一步","程序读出这个检查点",
+  "沿上一镜已接好的目录移动鼠标。先点文件夹展开文件列表，再点 checkpoint.json，停下阅读华东已测、华南待测；点击继续后，程序从华南开始。",
+  "恢复动作有两次不同的点击和两次可见反馈。","目录与检查点操作示意",6.1,
+  [(.18,"点击持久目录"),(.39,"展开文件列表"),(.55,"打开 checkpoint"),(.95,"开始测试华南")]),
+ ("S07","一封销售查询，过哪道门？","网关核对身份和目标服务",
+  "先交代一张限表、限时的临时凭证。换到网关方案时，沙盘、绿色门禁和服务群保持左中右布局。查询信到门前停住，依次核身份和目标，门后加认证，再放行取数。",
+  "对照原片 03:11 的绿门与服务群，检查凭据在哪里、何时附到请求。","Nginx 原片构图迁移；网关机制示意",7.4,
+  [(.12,"临时只读凭证"),(.48,"信件到门前"),(.70,"门后附认证"),(.98,"业务系统响应")]),
+ ("S08","冷启动在等，预热池已经少了一只","等任务来了直接分配",
+  "让同一个任务同时抵达。左侧现装浏览器，进度缓慢推进。右侧夹具抓住池里的一个就绪沙盘，先提起、露出空槽，再放到任务位开始运行。",
+  "右侧三个槽位能数清；开始测华南时，左侧仍在准备。","相对时序示意",6.0,
+  [(.06,"三槽就绪，同时接单"),(.52,"夹具取出一个沙盘"),(.96,"右侧已运行，左侧仍准备")]),
+ ("S09","回到同一张桌子","关上电脑以后，谁来把销售报表的网页做完？",
+  "回到开头合上的 Mac。手机收到 T-017 的完成通知，打开地区结果为华东 42。",
+  "沿用开场的设备位置和服务端已接手的前提。","生成设备照片＋结果回执示意",3.8,
+  [(.08,"Mac 保持关机"),(.55,"任务送达手机"),(.90,"看板打开")]),
 ]
-
 
 def frame(k,t,proof):
-    dark=k in (2,3,6,9,10)
-    im=backdrop(dark).copy()
-    top(ImageDraw.Draw(im),k,SPEC[k-1][0],dark)
-    if k in (1,12): device_scene(im,t,1 if k==1 else 11,proof)
-    elif k==2: filter_scene(im,t,proof)
-    elif k==3: runner(im,t)
-    elif k==4: collision(im,t,proof)
-    elif k==5: isolated(im,t,proof)
-    elif k==6: fence(im,t)
-    elif k==7: loop_scene(im,t)
-    elif k==8: storage(im,t,proof)
-    elif k==9: checkpoint(im,t)
-    elif k==10: credential(im,t)
-    elif k==11: startup(im,t)
+    if k in (1,3,12): return mac_shots.scene(k,t,proof)
+    if k in (5,6,8,9,11): return sand_shots.scene(k,t,proof)
+    if k in (7,10): return logic_shots.scene(k,t,proof)
+    im=backdrop(k==2).copy()
+    top(ImageDraw.Draw(im),k,SHOTS[k-1][0],k==2)
+    if k==2: filter_scene(im,t,proof)
+    else: collision(im,t,proof)
     return im
 
-MOTION={2:5.2,4:4.2,8:5.0}
-CAPTIONS=[
-("任务从手机发出","屏幕随合盖变窄","电脑合上，手机仍亮"),
-("全国三行合计 90","选中华东，仍显示 90","复测后为 42"),
-("两个任务开始","本地轨迹停止","云端继续完成"),
-("A 的报告已在共享路径","B 移向相同保存位置","同一路径读回 B"),
-("A、B 各有工作目录","A 重新计算华东","B 指纹未变"),
-("可写项目 A","写标记向 B 移动","在授权边界停止"),
-("Loop 留在服务端","边界与 Loop 改变位置","Loop 与工具同处沙箱"),
-("旧环境仍存在","旧环境退出，报告留在原处","新环境重新挂载"),
-("华东已经测过","读取检查点","从华南继续测试"),
-("请求由沙箱发出","在网关核对","带认证抵达业务系统"),
-("两路收到同一任务","预热实例已可分配","冷启动完成准备"),
-("电脑依然关机","云端结果返回","手机收到看板"),
-]
+
+def render_shot(k,proof):
+    section,title,quote,action,check,source,seconds,poses=SHOTS[k-1]
+    name=f"镜{k:02d}"
+    width=480
+    strip=Image.new("RGB",(width*len(poses),313),PAPER)
+    cd=ImageDraw.Draw(strip)
+    for i,(at,label) in enumerate(poses):
+        shot=frame(k,at,proof).resize((width,270),Image.Resampling.LANCZOS)
+        strip.paste(shot,(i*width,0))
+        txt(cd,(12+i*width,291),label,18)
+    strip.save(OUT/f"{name}.jpg",quality=92)
+    fps=12
+    n=round(seconds*fps)
+    seq=[frame(k,i/(n-1),proof).resize((768,432),Image.Resampling.LANCZOS) for i in range(n)]
+    seq[0].save(OUT/f"{name}.webp",save_all=True,append_images=seq[1:],
+                duration=[round((i+1)*1000/fps)-round(i*1000/fps) for i in range(n)],
+                loop=0,quality=80,method=2)
 
 
 def build():
@@ -428,53 +273,35 @@ def build():
     proof=demo()
     (OUT/"演示读回.json").write_text(json.dumps(proof,ensure_ascii=False,indent=2)+"\n")
     script=(ROOT/"manuscript/script.md").read_text()
-    cards=[]
-    board=["# 云端 Agent 为什么需要沙箱 · 逐镜分镜","",
-           "采用定稿 47ee940。横屏 16∶9，先在 [逐镜审看页](逐镜审看/index.html) 看构图、原句落点和三个局部动作，待作者审阅。",
-           "","以销售看板贯穿全片。业务数据用可读的月报纸带表现，屏幕内的点击、目录里的文件和持久存储架上的报告沿用相同版式。深色镜头看操作，浅色镜头看归属。动作时长仅供审看。"]
-    overview=Image.new("RGB",(1080,4*229),"#f0e9d9")
+    assert all(shot[2] in script for shot in SHOTS)
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        jobs=[pool.submit(render_shot,k,proof) for k in range(1,len(SHOTS)+1)]
+        for job in jobs:
+            job.result()
+    overview=Image.new("RGB",(1200,1032),PAPER)
     od=ImageDraw.Draw(overview)
-    for k,(section,title,quote,action,link,material) in enumerate(SPEC,1):
-        assert quote in script,quote
-        contact=Image.new("RGB",(1440,306),PAPER)
-        cd=ImageDraw.Draw(contact)
-        for j,t in enumerate((.03,.50,.98)):
-            img=frame(k,t,proof)
-            contact.paste(img.resize((480,270),Image.Resampling.LANCZOS),(480*j,0))
-            txt(cd,(480*j+14,288),CAPTIONS[k-1][j],17,INK)
-            if j==1:
-                col,row=(k-1)%3,(k-1)//3
-                overview.paste(img.resize((352,198),Image.Resampling.LANCZOS),(col*360+4,row*229))
-                txt(od,(col*360+7,row*229+212),f"{k:02}   {title}",17)
+    board=["# 云端 Agent 为什么需要沙箱 · 逐镜审看","",
+           "定稿 47ee940。采用 [Astra 导演设计](导演设计.md)；[审看页](逐镜审看/index.html) 提供本轮关键帧和独立动画。时长仅表示本镜动作研究。"]
+    cards=[]
+    nav=[]
+    for k,(section,title,quote,action,check,source,seconds,poses) in enumerate(SHOTS,1):
         name=f"镜{k:02d}"
-        contact.save(OUT/f"{name}.jpg",quality=93)
-        play=""
-        if k in MOTION:
-            fps=15
-            n=round(MOTION[k]*fps)
-            images=[frame(k,i/(n-1),proof).resize((720,405),Image.Resampling.LANCZOS) for i in range(n)]
-            images[0].save(OUT/f"{name}.webp",save_all=True,append_images=images[1:],
-                           duration=[round((i+1)*1000/fps)-round(i*1000/fps) for i in range(n)],
-                           loop=0,quality=81,method=3)
-            play=f'<button class="play" data-src="{name}.webp" aria-expanded="false">播放本镜动作 · {MOTION[k]:.1f} 秒</button><div class="motion" hidden></div>'
-        board.extend(["",f"## {name}　{title}","",f"{section}　“{quote}”","",action,
-                      "",f"![{' → '.join(CAPTIONS[k-1])}](逐镜审看/{name}.jpg)","",
-                      f"{material}。{link}"])
-        if k in MOTION:
-            board.append(f"[本镜动作 · {MOTION[k]:.1f} 秒](逐镜审看/{name}.webp)")
-        cards.append(f"""<article id="m{k:02d}"><header><small>镜 {k:02d}　/　{section}</small><h2>{title}</h2></header>
-<blockquote>“{html.escape(quote)}”</blockquote><a href="{name}.jpg"><img loading="lazy" src="{name}.jpg" alt="{title}的起始、触发和落点"></a>
-{play}<p>{action}</p><footer>{material}　·　{link}</footer></article>""")
-    overview.save(OUT/"镜头总览.jpg",quality=89)
-    page="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>云端 Agent 为什么需要沙箱 · 分镜审看</title><style>
-*{box-sizing:border-box}body{margin:0;background:#f8f5ee;color:#172030;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}main{max-width:1140px;margin:auto;padding:48px 24px 64px}h1{font-size:clamp(28px,5vw,52px);margin:0 0 12px;letter-spacing:-.05em}h2{font-size:clamp(21px,3vw,32px);margin:6px 0}p,blockquote,footer{line-height:1.65}article{border-top:2px solid #202838;padding:25px 0 32px}small{font:600 14px monospace;color:#314fa4}blockquote{margin:8px 0 16px;color:#4b565b}img{display:block;width:100%;height:auto}a{color:#243fa9}button,nav a{background:#1b2533;color:white;border:0;border-radius:5px;padding:9px 13px;text-decoration:none;cursor:pointer;font:inherit}.play{margin:12px 0 0}.motion img{max-width:720px;margin:10px 0}.motion[hidden]{display:none}footer{font-size:14px;color:#58605c}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}summary{cursor:pointer}details{margin:16px 0}details img{max-width:900px;margin:10px 0}</style>
-<main><h1>云端 Agent 为什么需要沙箱</h1><p>逐镜审看。每条图带从左到右为起始、触发、落点，可点开放大。三段动作样例可单独播放。</p><nav><a href="#m02">筛选失效</a><a href="#m04">同名覆盖</a><a href="#m08">回收与挂载</a></nav>"""+''.join(cards)+"""
-<details><summary>本片参考与演示依据</summary><p>Nginx 网关原片约 00:39–00:51 先在同一场景积累负担，07:42–07:54 从配置视图切进实验等待。镜 02 先让错误值停住，再用同源数据确认。镜 04 固定路径，让第二份文件抵达后才显示覆盖结果。</p>
-<img src="../../reference/分镜返修/Nginx-0039.jpg" alt="Nginx 原片工作负担先后出现"><img src="../../reference/分镜返修/Nginx-0742.jpg" alt="Nginx 原片从配置到终端等待"><p>Table-video 00:10–00:12 用任务块越界交代归属。镜 08 反过来固定持久目录，用环境退出和重新接入表现什么留在原处。Vibe Motion 的预期与揭示用于镜 02 点按后的停顿。OpenFilm 的镜号与局部重看用于本页审看方式。</p>
-<p>销售表为本片示例。筛选值取自本地求和。覆盖和独立目录分别实际写入、读回文件。<a href="演示读回.json">查看输入行和内容指纹</a>。人物设备、权限、调度和网关为机制示意。</p></details></main>
-<script>document.querySelectorAll('.play').forEach(b=>{const label=b.textContent;b.onclick=()=>{const slot=b.nextElementSibling;const open=slot.hidden;slot.hidden=!open;slot.replaceChildren();if(open){const img=new Image();img.src=b.dataset.src;img.alt=label;slot.append(img)}b.setAttribute('aria-expanded',String(open));b.textContent=open?'收起动作':label}})</script></html>"""
-    (OUT/"index.html").write_text(page)
+        img=frame(k,poses[len(poses)//2][0],proof)
+        x,y=((k-1)%3)*400,((k-1)//3)*258
+        overview.paste(img.resize((396,223),Image.Resampling.LANCZOS),(x+2,y))
+        txt(od,(x+6,y+240),f"{k:02}  {title}",17)
+        board.extend(["",f"## {name}　{section}　{title}","",f"“{quote}”","",action,"",check,
+                      "",f"![{' → '.join(label for _,label in poses)}](逐镜审看/{name}.jpg)",
+                      "",f"[单镜动作 · {seconds:.1f} 秒](逐镜审看/{name}.webp)　{source}"])
+        nav.append(f'<a href="#m{k:02}">{k:02}　{section}</a>')
+        cards.append(f"""<article id="m{k:02d}"><small>{name}　/　{section}</small><h2>{title}</h2>
+<blockquote>“{html.escape(quote)}”</blockquote><div class="strip"><a href="{name}.jpg"><img loading="lazy" src="{name}.jpg" alt="{title}的关键帧"></a></div>
+<button class="play" data-src="{name}.webp" aria-expanded="false">播放本镜 · {seconds:.1f} 秒</button><div class="motion" hidden></div>
+<p>{action}</p><footer>{source}　·　{check}</footer></article>""")
+    overview.save(OUT/"镜头总览.jpg",quality=90)
     (OUT.parent/"board.md").write_text("\n".join(board)+"\n")
+    template=(ROOT/"src/shot_review.html").read_text()
+    (OUT/"index.html").write_text(template.replace("NAVIGATION","".join(nav)).replace("ARTICLES","".join(cards)))
 
 
 if __name__=="__main__":
