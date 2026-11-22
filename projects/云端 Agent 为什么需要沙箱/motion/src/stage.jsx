@@ -16,14 +16,46 @@ export function Label({x, y, size = 26, fill = ink, weight = 500, align = 'start
 export function Icon({name, x, y, size = 36}) {
   return <image href={staticFile('icons/' + name + '.svg')} x={x} y={y} width={size} height={size}/>;
 }
-export function Stage({title, note, children}) {
+// Framing is expressed in the scene's original 1280 × 720 coordinates.
+// Each pose has an arrival frame and a hold; the next move starts after that hold.
+export const wide = {x: 640, y: 357, zoom: 1};
+
+function poseAt(frame, poses) {
+  let previous = poses[0];
+  for (const next of poses.slice(1)) {
+    if (frame <= previous.hold) return previous;
+    if (frame < next.at) {
+      const p = ease(frame, previous.hold, next.at);
+      return {
+        x: mix(previous.x, next.x, p),
+        y: mix(previous.y, next.y, p),
+        zoom: previous.zoom * (next.zoom / previous.zoom) ** p,
+      };
+    }
+    previous = next;
+  }
+  return previous;
+}
+
+export function Stage({title, note, frame, poses, caption, captionColor = ink, children}) {
+  const camera = poseAt(frame, poses);
+  // Keep picture motion independent from the subtitle baseline.
+  const viewHeight = 623;
+  const view = [
+    camera.x - 640 / camera.zoom, camera.y - viewHeight / (2 * camera.zoom),
+    1280 / camera.zoom, viewHeight / camera.zoom,
+  ].join(' ');
   return <AbsoluteFill style={{background: '#f3f1ea'}}>
     <svg viewBox="0 0 1280 720" style={{fontFamily: '"PingFang SC","Heiti SC","Noto Sans CJK SC",sans-serif'}}>
       <rect width="1280" height="720" fill="#f3f1ea"/>
-      <Label x={64} y={83} size={42} weight={650}>{title}</Label>
-      <Label x={1216} y={80} align="end" size={23} fill="#536966">{note}</Label>
-      <path d="M64 116 H1216" stroke="#bcc5bc" strokeWidth="2"/>
-      {children}
+      <svg x="0" y="0" width="1280" height={viewHeight} viewBox={view} overflow="hidden">
+        <g opacity={1 - ease(frame, poses[0].hold, poses[1].at)}>
+          <Label x={64} y={124} size={38} weight={650}>{title}</Label>
+          <Label x={1216} y={121} align="end" size={22} fill="#536966">{note}</Label>
+        </g>
+        {children}
+      </svg>
+      <Label x={640} y={674} size={26} align="middle" fill={captionColor}>{caption}</Label>
     </svg>
   </AbsoluteFill>;
 }

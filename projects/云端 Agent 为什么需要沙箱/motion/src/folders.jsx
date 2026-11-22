@@ -1,6 +1,6 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
-import {Stage, Label, Icon, Cue, Music, mix, ease, ink, orange, teal} from './stage';
+import {Stage, Label, Icon, Cue, Music, mix, ease, ink, orange, teal, wide} from './stage';
 
 const owners = {
   mine: {name:'我', color:teal},
@@ -15,6 +15,12 @@ const saves = [
   {start:260, end:287, owner:'mine', target:386, revision:2},
 ];
 export const foldersLength = 327;
+const poses = [
+  {...wide, at: 0, hold: saves[1].start - 5},
+  {x: 640, y: 479, zoom: 1.9, at: saves[1].end, hold: splitAt - 18},
+  {...wide, at: splitAt + 22, hold: saves[4].start - 12},
+  {x: 640, y: 382, zoom: 1.34, at: saves[4].end - 4, hold: foldersLength - 1},
+];
 
 function Mark({x,y,owner}) {
   return owner === 'mine'
@@ -59,7 +65,8 @@ export function IsolatedSaves() {
     frame < 260 ? '原来的两次保存再演一遍，这次各自写入自己的目录。' :
     frame < 287 ? '在我的目录再保存一次。' : '我又保存了 v2，同事的目录里仍是 v1。';
   return <>
-    <Stage title="两个文件都叫「销售看板」" note="目录写入 · 流程示意">
+    <Stage title="两个文件都叫「销售看板」" note="目录写入 · 流程示意" frame={frame} poses={poses}
+      caption={explain} captionColor={frame>=90 && frame<splitAt ? orange : ink}>
       {Object.entries(owners).map(([key,{name}],i) => {
         const x=i===0?386:894;
         return <g key={key}>
@@ -73,7 +80,6 @@ export function IsolatedSaves() {
       {split > 0.7 && <Folder x={mix(640,894,split)} name="同事的目录" entry={theirs}
         opacity={ease(frame,splitAt+16,splitAt+24)}/>}
       {saves.map(event=><Write key={event.start} event={event} frame={frame}/>)}
-      <Label x={640} y={654} align="middle" size={26} fill={frame>=90 && frame<splitAt ? orange : ink}>{explain}</Label>
     </Stage>
     <Music duration={foldersLength} pulseAt={f=>ease(f,204,225)}/>
     {saves.map(s=><Cue key={s.end} frame={s.end} file="confirmation_001.ogg" gain={0.15}/>)}
