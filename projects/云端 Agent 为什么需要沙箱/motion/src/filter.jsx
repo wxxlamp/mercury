@@ -139,8 +139,9 @@ function SalesChart({frame}) {
   </g>;
 }
 
-export function FilterRetry() {
-  const frame = useCurrentFrame();
+export function FilterRetry({pictureFrame, withAudio = true} = {}) {
+  const localFrame = useCurrentFrame();
+  const frame = pictureFrame ?? localFrame;
   const seconds = frame / fps;
   const camera = poseAt(frame, poses);
   const width = 1280 / camera.zoom;
@@ -184,6 +185,7 @@ export function FilterRetry() {
         <Label x={640} y={678} size={29} weight={550} align="middle" fill="white">{caption}</Label>
       </svg>
     </AbsoluteFill>
+    {withAudio && <>
     {[0,600,1200].map(start => <Sequence key={start} from={start} durationInFrames={Math.min(600,filterLength-start)}>
       <Music duration={filterLength-start} pulseAt={f => {
         const t = f + start;
@@ -191,5 +193,6 @@ export function FilterRetry() {
       }}/>
     </Sequence>)}
     <Cue frame={firstClick}/><Cue frame={secondClick}/>
+    </>}
   </>;
 }

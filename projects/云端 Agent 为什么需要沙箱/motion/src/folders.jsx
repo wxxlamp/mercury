@@ -53,8 +53,9 @@ function Write({frame,event}) {
     owner={event.owner} revision={event.revision} scale={0.82+0.18*p}/>;
 }
 
-export function IsolatedSaves() {
-  const frame = useCurrentFrame();
+export function IsolatedSaves({pictureFrame, withAudio = true} = {}) {
+  const localFrame = useCurrentFrame();
+  const frame = pictureFrame ?? localFrame;
   const split = ease(frame,splitAt,splitAt+24);
   const completed = saves.filter(s => frame >= s.end);
   const shared = completed.filter(s=>s.start < splitAt).at(-1);
@@ -81,7 +82,9 @@ export function IsolatedSaves() {
         opacity={ease(frame,splitAt+16,splitAt+24)}/>}
       {saves.map(event=><Write key={event.start} event={event} frame={frame}/>)}
     </Stage>
+    {withAudio && <>
     <Music duration={foldersLength} pulseAt={f=>ease(f,204,225)}/>
     {saves.map(s=><Cue key={s.end} frame={s.end} file="confirmation_001.ogg" gain={0.15}/>)}
+    </>}
   </>;
 }
