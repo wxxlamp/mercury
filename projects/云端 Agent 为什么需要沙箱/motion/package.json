@@ -1,0 +1,16 @@
+{
+  "name": "mercury-sandbox-shots",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "filter": "remotion render src/index.jsx FilterRetry ../storyboard/预演/S02-筛选重试.mp4",
+    "folders": "remotion render src/index.jsx IsolatedSaves ../storyboard/预演/S04-同名保存.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545"
+  }
+}
