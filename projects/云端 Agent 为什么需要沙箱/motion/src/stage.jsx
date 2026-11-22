@@ -20,7 +20,7 @@ export function Icon({name, x, y, size = 36}) {
 // Each pose has an arrival frame and a hold; the next move starts after that hold.
 export const wide = {x: 640, y: 357, zoom: 1};
 
-function poseAt(frame, poses) {
+export function poseAt(frame, poses) {
   let previous = poses[0];
   for (const next of poses.slice(1)) {
     if (frame <= previous.hold) return previous;

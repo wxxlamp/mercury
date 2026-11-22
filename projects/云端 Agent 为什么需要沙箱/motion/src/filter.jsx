@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
-import {Cue, Icon, Label, Music, ease, ink, mix, teal} from './stage';
+import {Cue, Icon, Label, Music, ease, ink, mix, poseAt, teal} from './stage';
 
 const fps = 30;
 const at = seconds => Math.round(seconds * fps);
@@ -15,6 +15,20 @@ const rounds = [
     request: '打开写好的网页，点「华东」', result: '选了华东，还看得到华北'},
   {start: 27.5, send: 29, sent: 31, back: 36, received: 38, title: '改好再试',
     request: '换上改好的网页，再点「华东」', result: '只剩华东，销量是 12'},
+];
+// The moving viewport lies between the fixed title and caption. Each return
+// to the model begins only after the camera has settled on the whole circuit.
+const wide = {x: 640, y: 357, zoom: 1};
+const tableShot = {x: 900, y: 350, zoom: 1.62};
+const chartShot = {x: 910, y: 350, zoom: 1.80};
+const poses = [
+  {...wide, at: 0, hold: at(6)},
+  {...tableShot, at: at(7), hold: at(8)},
+  {...wide, at: at(rounds[0].back), hold: at(rounds[1].sent)},
+  {...chartShot, at: firstClick-8, hold: at(21.8)},
+  {...wide, at: at(rounds[1].back), hold: at(rounds[2].sent)},
+  {...chartShot, at: secondClick-8, hold: at(34.8)},
+  {...wide, at: at(rounds[2].back), hold: filterLength},
 ];
 const narration = [
   [0, '拿到一张销售表，要把它做成能按地区筛选的网页。'],
@@ -128,6 +142,11 @@ function SalesChart({frame}) {
 export function FilterRetry() {
   const frame = useCurrentFrame();
   const seconds = frame / fps;
+  const camera = poseAt(frame, poses);
+  const width = 1280 / camera.zoom;
+  const height = 508 / camera.zoom;
+  const view = [camera.x-width/2, camera.y-height/2, width, height].join(' ');
+  const contextOpacity = 1 - ease(camera.zoom, 1, 1.23);
   const round = rounds.findLast(item => seconds >= item.start);
   const done = seconds >= 38;
   const recap = seconds >= 41;
@@ -140,23 +159,27 @@ export function FilterRetry() {
       <svg viewBox="0 0 1280 720" style={{fontFamily:'"PingFang SC","Heiti SC",sans-serif'}}>
         <Label x={60} y={77} size={42} weight={700}>把销售表做成能按地区筛选的网页</Label>
         <path d="M60 102 H1220" stroke="#c5cfc6" strokeWidth="2"/>
-        <Lane direction="send" seconds={seconds} start={round.send} end={round.sent} color={teal}
-          text={recap ? '模型决定下一步，交给程序去做' : round.request} recap={recap}/>
-        <Lane direction="back" seconds={seconds} start={round.back} end={round.received} color={problem ? '#9c402c' : teal}
-          text={recap ? '程序把结果带回来，模型据此决定' : round.result} recap={recap}/>
-        <Role x={60} title="模型" subtitle="想下一步" active={seconds < round.send || seconds >= round.received}>
-          <Label x={91} y={360} size={31} weight={620}>{first}</Label>
-          <Label x={91} y={415} size={31}>{second}</Label>
-        </Role>
-        <Role x={796} title="Agent 程序" subtitle="动手做" active={working}>
-          {seconds < 18 ? <SalesTable opened={seconds >= 7}/> : <SalesChart frame={frame}/>}
-        </Role>
-        <Label x={640} y={345} size={24} align="middle" fill={muted}>
-          {recap ? '这样的一来一回' : ['第一轮','第二轮','第三轮'][rounds.indexOf(round)]}
-        </Label>
-        <Label x={640} y={403} size={recap ? 41 : 35} align="middle" weight={700} fill={teal}>
-          {recap ? 'Agent Loop' : done ? '任务完成' : round.title}
-        </Label>
+        <svg y="103" width="1280" height="508" viewBox={view} overflow="hidden">
+          <g opacity={contextOpacity}>
+            <Lane direction="send" seconds={seconds} start={round.send} end={round.sent} color={teal}
+              text={recap ? '模型决定下一步，交给程序去做' : round.request} recap={recap}/>
+            <Lane direction="back" seconds={seconds} start={round.back} end={round.received} color={problem ? '#9c402c' : teal}
+              text={recap ? '程序把结果带回来，模型据此决定' : round.result} recap={recap}/>
+            <Role x={60} title="模型" subtitle="想下一步" active={seconds < round.send || seconds >= round.received}>
+              <Label x={91} y={360} size={31} weight={620}>{first}</Label>
+              <Label x={91} y={415} size={31}>{second}</Label>
+            </Role>
+          </g>
+          <Role x={796} title="Agent 程序" subtitle="动手做" active={working}>
+            {seconds < 18 ? <SalesTable opened={seconds >= 7}/> : <SalesChart frame={frame}/>}
+          </Role>
+          <Label x={640} y={345} size={24} align="middle" fill={muted}>
+            {recap ? '这样的一来一回' : ['第一轮','第二轮','第三轮'][rounds.indexOf(round)]}
+          </Label>
+          <Label x={640} y={403} size={recap ? 41 : 35} align="middle" weight={700} fill={teal}>
+            {recap ? 'Agent Loop' : done ? '任务完成' : round.title}
+          </Label>
+        </svg>
         <rect y="611" width="1280" height="109" fill="#1e3837"/>
         <Label x={640} y={678} size={29} weight={550} align="middle" fill="white">{caption}</Label>
       </svg>
