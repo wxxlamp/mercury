@@ -4,12 +4,12 @@
   "files": {
     "original": "manuscript/original.md",
     "script": "manuscript/script.md",
-    "storyboard": null,
+    "storyboard": "storyboard/桌面动画.md",
     "narration": null,
     "subtitles": null,
     "preview": null,
     "final": null,
-    "silent": null
+    "silent": "review/桌面动画/云端 Agent 为什么需要沙箱.mp4"
   },
   "approvals": {
     "manuscript": {
@@ -30,6 +30,28 @@
         "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3"
       },
       "media": {}
+    },
+    "storyboard": {
+      "file": "storyboard/桌面动画.md",
+      "inputs": {
+        "manuscript/script.md": "994c925a5525203f215fc60ffe8d2990c37e7d07af44e93b0b3a2639cde51ee3",
+        "storyboard/桌面动画.md": "7701ea751ba28711c81f44a6fa9aea65fdb3f51415c67da6375084866f508190",
+        "review/桌面动画/关键帧.jpg": "9aab12ca4cc800484302fa82651a4a10bed6caa9a47a2aa34903fad4d973f273",
+        "review/桌面动画/字幕.srt": "e43e5576adb8fecc88f681c9784053533aea7f1616b48b93d860a213bd19c663",
+        "review/桌面动画/运动检查/stillness.json": "bf55287f6701308be55c9b28a3e5f5bc07328a1262860063f62154360fefd62e",
+        "src/table_film.py": "d54d14e8a0297f1f3bd4bd606ce44f8c61a33a9f602a8dafe12eca0d72790dee",
+        "src/table_check.py": "41c5a6722e2224c5a15b7817fa5c1c4166c1ed72e500e9d2a442dcac825ec263",
+        "src/table_devices.py": "e5e7c07a755267b171b99f67b3be122a73b81fd3fc7174698eeb342b62b322c0",
+        "src/table_logic.py": "bcb54c71431cd24e49074ee068d7025ff378fced9d3a4aae5c224a00d3d97375",
+        "src/table_workshop.py": "f18349fd8c194f906d3301a79a548c95cb0ebb3780cf2c92f3c75ba5a5f83a7b",
+        "src/table_motion/motion-kit.cjs": "1ca282cf393162585944dd13a49e553a1986eb3f9d3fae0474824df62ffe1fd8",
+        "src/table_motion/timing.cjs": "f3a779610115759808fa61f66430b297c62b118e5035ba10048c0a208f1927e1",
+        "src/table_motion/MIT.txt": "4032207d9de37f60ab72fb0d6999d62131a13dcc0e7d84f51224e090c1680069",
+        "review/桌面动画/云端 Agent 为什么需要沙箱.mp4": "cbc3b241cf504c8b33e988d62ba8addfb792effcb002c00315212b8d69fd217f"
+      },
+      "media": {
+        "silent": "review/桌面动画/云端 Agent 为什么需要沙箱.mp4"
+      }
     }
   },
   "reviewHistory": [
