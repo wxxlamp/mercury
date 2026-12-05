@@ -264,8 +264,18 @@ coverage/
 
 /reference/
 
-# Keep reference videos, previews and final MP4 exports on the local machine.
+# Keep MP4s, narration, stems, mixes and sound effects on the local machine.
 *.[mM][pP]4
+*.[wW][aA][vV]
+*.[oO][gG][gG]
+*.[mM]4[aA]
+*.[mM][pP]3
+*.[fF][lL][aA][cC]
+*.[aA][aA][cC]
+*.[oO][pP][uU][sS]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+/projects/小帅用Workbuddy做网页/assets/任务单跟拍版/声音素材/casino.zip
 
 # Downloaded project references. Record the upstream in the film's reference README.
 /projects/*/reference/upstream/
