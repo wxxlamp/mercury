@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.xiaoshuai-case",
+  "destinations": {
+    "cap.xiaoshuai-case.follow-the-person": {
+      "served_by": "xiaoshuai-case-explainer"
+    },
+    "cap.xiaoshuai-case.bridge-the-frame": {
+      "served_by": "xiaoshuai-case-explainer"
+    },
+    "cap.xiaoshuai-case.stage-the-mechanism": {
+      "served_by": "xiaoshuai-case-explainer"
+    },
+    "cap.xiaoshuai-case.score-the-sequence": {
+      "served_by": "xiaoshuai-case-explainer"
+    }
+  }
+}

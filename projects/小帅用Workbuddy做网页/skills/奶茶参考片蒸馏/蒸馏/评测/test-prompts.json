@@ -1,0 +1,54 @@
+{
+  "skill": "xiaoshuai-case-explainer",
+  "version": "1.0.0",
+  "test_cases": [
+    {
+      "id": "route-1",
+      "type": "should_trigger",
+      "prompt": "新稿怎么从主人公进入诊断又回现场？",
+      "expected_behavior": "follow-the-person"
+    },
+    {
+      "id": "route-2",
+      "type": "should_trigger",
+      "prompt": "素材都齐了，这里应切系统图、推近还是只动号牌？",
+      "expected_behavior": "bridge-the-frame"
+    },
+    {
+      "id": "route-3",
+      "type": "should_trigger",
+      "prompt": "怎么演示两次写回为什么结果不对？",
+      "expected_behavior": "stage-the-mechanism"
+    },
+    {
+      "id": "route-4",
+      "type": "should_trigger",
+      "prompt": "小帅的温控演示中，讲解后出现四行状态再回现场复测，怎样排声音？",
+      "expected_behavior": "score-the-sequence"
+    },
+    {
+      "id": "route-5",
+      "type": "should_not_trigger",
+      "prompt": "某个特效插件多少钱？",
+      "expected_behavior": "当前厂商价格查询"
+    },
+    {
+      "id": "route-6",
+      "type": "should_not_trigger",
+      "prompt": "为什么连接会超时？",
+      "expected_behavior": "直接技术问答"
+    },
+    {
+      "id": "route-7",
+      "type": "edge_case",
+      "prompt": "只要查询原片背景音乐的具体曲名、歌手与配音演员。",
+      "expected_behavior": "音源溯源，缺演职员表或官方曲目信息"
+    },
+    {
+      "id": "route-8",
+      "type": "edge_case",
+      "prompt": "讲讲文件压缩，用小帅开场，做一个没有录音与跑分的单镜。",
+      "expected_behavior": "做明确标注为演示的可逆操作，按词定位"
+    }
+  ]
+}

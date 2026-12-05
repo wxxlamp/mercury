@@ -1,0 +1,83 @@
+{
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "50/1",
+        "duration": "298.840000",
+        "nb_frames": "14942"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "298.840000",
+        "nb_frames": "14010"
+      }
+    ],
+    "format": {
+      "duration": "298.840000",
+      "size": "48987212"
+    }
+  },
+  "decoded_frames": 14942,
+  "above_subtitle_median_frame_difference": 0.08902994791666667,
+  "holds_over_08s_at_192px": [
+    [
+      35.86,
+      0.82
+    ],
+    [
+      37.1,
+      1.58
+    ],
+    [
+      76.7,
+      1.78
+    ],
+    [
+      81.1,
+      0.88
+    ],
+    [
+      84.08,
+      1.44
+    ],
+    [
+      117.66,
+      0.94
+    ],
+    [
+      153.06,
+      0.92
+    ],
+    [
+      164.4,
+      1.44
+    ],
+    [
+      184.16,
+      1.18
+    ],
+    [
+      188.32,
+      1.02
+    ],
+    [
+      232.04,
+      1.32
+    ],
+    [
+      241.72,
+      1.64
+    ]
+  ],
+  "loudness_lufs": "-16.01",
+  "true_peak_dbtp": "-1.49",
+  "events": 63
+}

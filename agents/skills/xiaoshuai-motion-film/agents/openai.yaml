@@ -1,0 +1,4 @@
+interface:
+  display_name: "小帅技术讲解动画"
+  short_description: "把中文技术口播稿拍成小帅带路、镜头跟着物件走的有声讲解动画"
+  default_prompt: "用 $xiaoshuai-motion-film 把下面的口播稿做成小帅系列的完整动画，保留我的技术表述。"

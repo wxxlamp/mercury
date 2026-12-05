@@ -1,0 +1,2591 @@
+{
+ "checked": "2026-12-05T03:53:21+00:00",
+ "sources": {
+  "vibe-shots": {
+   "source": {
+    "id": "vibe-shots",
+    "name": "Vibe Motion · 技术讲解镜头",
+    "topics": [
+     "镜头",
+     "动效",
+     "运镜",
+     "跟随"
+    ],
+    "url": "https://raw.githubusercontent.com/vibe-motion/remotion-code-motion-explainer/main/assets/shot-library/shot-library.json",
+    "home": "https://github.com/vibe-motion/remotion-code-motion-explainer/tree/main/assets/shot-library",
+    "format": "vibe-shots"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": "\"ee352f5951763a4f28de7fef46a9ffcd75629a6954eaaee3921d80b90bd8c77d\"",
+   "modified": null,
+   "added": [],
+   "updated": [],
+   "items": {
+    "talking-head-callout": {
+     "item": {
+      "title": "口播侧边要点",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "talking-head-callout",
+      "tags": [
+       "适合口播展示",
+       "真人出镜",
+       "观点强化",
+       "竖屏"
+      ],
+      "revision": "28f68d0915040cc5f41f15f91dc8b3b853693e6acff7a7c2cd12e3dd6b2645b3"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "data-counter": {
+     "item": {
+      "title": "数据大字与柱状图",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "data-counter",
+      "tags": [
+       "适合数据展示",
+       "数字动画",
+       "图表",
+       "转化对比"
+      ],
+      "revision": "8e9486a3aefd4aa758df2bb4ee5a42265ff2b2ae3a15f0be9fe4e95ba7956c3b"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "kinetic-statement": {
+     "item": {
+      "title": "巨型观点文字",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "kinetic-statement",
+      "tags": [
+       "适合文字动画",
+       "开头钩子",
+       "观点冲突",
+       "巨型文字"
+      ],
+      "revision": "c0e45a8f05e3927efcc577683297de6450438a61eaa64ab30cdfbcd953cdd5c8"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "reference-card-stack": {
+     "item": {
+      "title": "参考案例卡片堆叠",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "reference-card-stack",
+      "tags": [
+       "适合案例展示",
+       "参考视频",
+       "卡片堆叠",
+       "错峰入场"
+      ],
+      "revision": "27997d7edb430c1644debf42ddda0c95b73d3890b72f35ac87939ca8a1f47e99"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "split-comparison": {
+     "item": {
+      "title": "上下反差对比",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "split-comparison",
+      "tags": [
+       "适合观点对比",
+       "前后对比",
+       "数据展示",
+       "转化"
+      ],
+      "revision": "77caf6415d8d47d0767611091f1ce86c16cd22981de4c1dce7addfd7b03c70ca"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "story-timeline": {
+     "item": {
+      "title": "纵向叙事时间线",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/Shots.tsx",
+      "example": "story-timeline",
+      "tags": [
+       "适合流程展示",
+       "时间线",
+       "方法论",
+       "叙事"
+      ],
+      "revision": "1f6962aeed70b67b4d71e4162811c315d973a4c2c98905dd7a6c926db8ffd8b6"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "masked-media-reveal": {
+     "item": {
+      "title": "圆形蒙版媒体揭示",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "masked-media-reveal",
+      "tags": [
+       "适合素材展示",
+       "蒙版转场",
+       "人物亮相",
+       "产品展示",
+       "独立图层"
+      ],
+      "revision": "74fcfb9e960f940ea80ce4307dd553ee20f16fa97a55dbcd263eca076e8b5401"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "karaoke-caption": {
+     "item": {
+      "title": "逐词高亮字幕",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "karaoke-caption",
+      "tags": [
+       "适合字幕展示",
+       "逐词字幕",
+       "口播视频",
+       "字幕同步",
+       "高亮文字"
+      ],
+      "revision": "bbc5846702afd3c973615b8d488bd2e143e59b4d65dd4b1c3c3e6a2d1c4027e3"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "before-after-wipe": {
+     "item": {
+      "title": "前后对比滑杆",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "before-after-wipe",
+      "tags": [
+       "适合对比展示",
+       "前后对比",
+       "案例复盘",
+       "数据展示",
+       "滑杆揭示"
+      ],
+      "revision": "7a73ab6e17200cfd4a339e73f6e9d25ad0271f088f26c2d04d5bbc4c833a4680"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "whip-pan-transition": {
+     "item": {
+      "title": "甩镜模糊转场",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "whip-pan-transition",
+      "tags": [
+       "适合镜头转场",
+       "甩镜转场",
+       "快速切换",
+       "运动模糊",
+       "节奏增强"
+      ],
+      "revision": "7430c7da8ae3f27a7a9acf2572b020270554182fef753d54aba579827421384c"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "audio-pulse": {
+     "item": {
+      "title": "音频脉冲波形",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "audio-pulse",
+      "tags": [
+       "适合音频展示",
+       "波形动画",
+       "BGM",
+       "播客",
+       "声音可视化"
+      ],
+      "revision": "3a0b8fa99f0d61db1369889b9a48f64d01c3d4d1cf5e4a946092fb88d6b43b21"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "metric-recap": {
+     "item": {
+      "title": "商业指标回顾",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "metric-recap",
+      "tags": [
+       "适合数据展示",
+       "商业周报",
+       "指标回顾",
+       "数字递增",
+       "成果展示"
+      ],
+      "revision": "b2c730d39ce735343d84736b3bed00fe7c969be34616a27dc2231e100926a6a7"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "notification-stack": {
+     "item": {
+      "title": "任务通知堆叠",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "notification-stack",
+      "tags": [
+       "适合产品展示",
+       "通知动画",
+       "AI Agent",
+       "任务完成",
+       "卡片堆叠"
+      ],
+      "revision": "5f1f522e3f1739e43e0c5dc77da13b95721d8743f451318a7af9a9f7e21ea298"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "lower-third": {
+     "item": {
+      "title": "真人口播身份条",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "lower-third",
+      "tags": [
+       "适合口播展示",
+       "真人出镜",
+       "身份介绍",
+       "下三分之一标题",
+       "个人IP"
+      ],
+      "revision": "78d6c91acab729409c1f9ae018f16125dd73dffc6a72971c3cfdb26b5b939dcc"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "brand-hold-end-card": {
+     "item": {
+      "title": "品牌定格落版",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/GithubInspiredShots.tsx",
+      "example": "brand-hold-end-card",
+      "tags": [
+       "适合结尾落版",
+       "品牌展示",
+       "关注引导",
+       "定格结尾",
+       "个人IP"
+      ],
+      "revision": "900581fd5c58b474099e03cc7acf299746dcdeb7b1e5ea39dee425eaddd5d423"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-word-cascade": {
+     "item": {
+      "title": "官方模板·关键词级联",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-word-cascade",
+      "tags": [
+       "Remotion官方模板",
+       "适合文字动画",
+       "错峰入场",
+       "开头钩子",
+       "独立复刻"
+      ],
+      "revision": "1033ba58fac12cc831fda54905bd80faa692816da1d2ffe943a3b27a72d1e643"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-audiogram-card": {
+     "item": {
+      "title": "官方模板·播客字幕波形",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-audiogram-card",
+      "tags": [
+       "Remotion官方模板",
+       "适合音频展示",
+       "播客",
+       "逐词字幕",
+       "波形动画",
+       "独立复刻"
+      ],
+      "revision": "c8509966b7a773479380ef116f483b0f66611f905a4bc5aafdcd43df1ef5e647"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-music-visualizer": {
+     "item": {
+      "title": "官方模板·音乐频谱封面",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-music-visualizer",
+      "tags": [
+       "Remotion官方模板",
+       "适合音频展示",
+       "音乐可视化",
+       "频谱",
+       "节拍动画",
+       "独立复刻"
+      ],
+      "revision": "a42fa2554e7ff339e7791e1ec19d1d014b6ffd238603581bb90c1299957724d2"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-overlay-sticker": {
+     "item": {
+      "title": "官方模板·透明重点贴纸",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-overlay-sticker",
+      "tags": [
+       "Remotion官方模板",
+       "适合口播展示",
+       "透明叠加层",
+       "重点提示",
+       "后期包装",
+       "独立复刻"
+      ],
+      "revision": "a2202a759b3688704f13465316e5528f8b416827363461331cc44324117ac9d1"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-code-walkthrough": {
+     "item": {
+      "title": "官方模板·代码逐行讲解",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-code-walkthrough",
+      "tags": [
+       "Remotion官方模板",
+       "适合教程展示",
+       "代码动画",
+       "行高亮",
+       "AI培训",
+       "独立复刻"
+      ],
+      "revision": "7a6922d9c1ab2a7d40eba520218abd4820890d62f9228379d3e409c35dab7ed5"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-milestone-stream": {
+     "item": {
+      "title": "官方模板·里程碑名单流",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-milestone-stream",
+      "tags": [
+       "Remotion官方模板",
+       "适合数据展示",
+       "里程碑",
+       "名单滚动",
+       "成果展示",
+       "独立复刻"
+      ],
+      "revision": "31940a28e24205a3be29100f51d8b38cf1602d6a978ebcf8e5cc3aaf49ba282e"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-caption-focus": {
+     "item": {
+      "title": "官方模板·大字逐词字幕",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-caption-focus",
+      "tags": [
+       "Remotion官方模板",
+       "适合字幕展示",
+       "口播视频",
+       "逐词字幕",
+       "观点强化",
+       "独立复刻"
+      ],
+      "revision": "414491851951f5b0adbf3b61a53d59130d145498420be980d7ded2089c67a700"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-prompt-story": {
+     "item": {
+      "title": "官方模板·提示词故事分镜",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-prompt-story",
+      "tags": [
+       "Remotion官方模板",
+       "适合故事展示",
+       "AI视频",
+       "图片叙事",
+       "分镜推进",
+       "独立复刻"
+      ],
+      "revision": "81f276cd3d704c290157a5558cb8f7f355f8d1c56dee7a266c1597d0f29da1ef"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "official-device-showcase": {
+     "item": {
+      "title": "官方模板·3D设备展示",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/OfficialTemplateShots.tsx",
+      "example": "official-device-showcase",
+      "tags": [
+       "Remotion官方模板",
+       "适合产品展示",
+       "3D设备",
+       "App演示",
+       "产品亮相",
+       "独立复刻"
+      ],
+      "revision": "2ce9a8e9d927ecea0f6ada91270ad0232eac3a4de207123b68d448bb44bf8484"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-aroll-clean": {
+     "item": {
+      "title": "横屏·A-roll 干净主镜头",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-aroll-clean",
+      "tags": [
+       "横屏",
+       "适合口播展示",
+       "A-roll",
+       "真人出镜",
+       "身份介绍",
+       "字幕安全区",
+       "可直接调用"
+      ],
+      "revision": "06b490b99caf3ed8430075e660b226f0252dd273cf6d5d01e35c14c6d283f2e0"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-aroll-punch-in": {
+     "item": {
+      "title": "横屏·A-roll 丝滑推近",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-aroll-punch-in",
+      "tags": [
+       "横屏",
+       "适合口播展示",
+       "A-roll",
+       "镜头推近",
+       "观点强化",
+       "节奏变化",
+       "可直接调用"
+      ],
+      "revision": "3f9ffd20af2968c53a46aee230b9e95740574d4bf1f7a32765a5844f9b04e603"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-broll-full-cover": {
+     "item": {
+      "title": "横屏·B-roll 全屏证据覆盖",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-broll-full-cover",
+      "tags": [
+       "横屏",
+       "适合B-roll",
+       "全屏素材",
+       "真实画面",
+       "蒙版转场",
+       "解说不中断",
+       "可直接调用"
+      ],
+      "revision": "2c777888b5ff0c5fce0ed614930403c6bef7c632c6553f7f5f40e890f5876c69"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-broll-picture-in-picture": {
+     "item": {
+      "title": "横屏·人物+B-roll 画中画",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-broll-picture-in-picture",
+      "tags": [
+       "横屏",
+       "适合B-roll",
+       "画中画",
+       "人物常驻",
+       "案例展示",
+       "证据展示",
+       "可直接调用"
+      ],
+      "revision": "55e1f7c8d2a5b6b5ddda6a9becd3e19065cc30eafad38b6e73b27f0aeb9da84c"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-evidence-stack": {
+     "item": {
+      "title": "横屏·证据截图堆叠",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-evidence-stack",
+      "tags": [
+       "横屏",
+       "适合案例展示",
+       "截图堆叠",
+       "用户证言",
+       "错峰入场",
+       "人物安全区",
+       "可直接调用"
+      ],
+      "revision": "122c66a05d685aa00dcddfed0ddf8923ac4caa75f11d63ed23f28f9aef6da079"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-screen-demo": {
+     "item": {
+      "title": "横屏·网站屏幕演示",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-screen-demo",
+      "tags": [
+       "横屏",
+       "适合教程展示",
+       "屏幕录制",
+       "网站演示",
+       "产品教程",
+       "人物小窗",
+       "可直接调用"
+      ],
+      "revision": "c42579de4ff0a0bdbf612bf62a515cf74973748bc02c4e9e881476f343ff5bd4"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-data-sidebar": {
+     "item": {
+      "title": "横屏·人物数据侧栏",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-data-sidebar",
+      "tags": [
+       "横屏",
+       "适合数据展示",
+       "人物口播",
+       "数据侧栏",
+       "数字动画",
+       "错峰入场",
+       "可直接调用"
+      ],
+      "revision": "d6d5749af41f5d579453cff4c0575d3ba19d38d65305e70542461d777017f44f"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-chapter-transition": {
+     "item": {
+      "title": "横屏·章节蒙版转场",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-chapter-transition",
+      "tags": [
+       "横屏",
+       "适合镜头转场",
+       "章节切换",
+       "蒙版转场",
+       "前景遮挡",
+       "节奏加速",
+       "可直接调用"
+      ],
+      "revision": "8b226cc131a6e66692f69f55df6397bfbf36be9a01ef5429a6401903edf717a7"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-company-orbit": {
+     "item": {
+      "title": "拆解复刻·人物中心卡片环绕",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-company-orbit",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合口播展示",
+       "公司盘点",
+       "卡片环绕",
+       "人物中心",
+       "错峰入场",
+       "独立复刻"
+      ],
+      "revision": "003344cd23b55762ef81295a806779aa68cb0bf59a74924efcd71d889d789fcb"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-industry-map": {
+     "item": {
+      "title": "拆解复刻·三层产业关系墙",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-industry-map",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合关系图",
+       "产业链",
+       "组织架构",
+       "摄影机漫游",
+       "主持人小窗",
+       "独立复刻"
+      ],
+      "revision": "3097528e807d4b75e7d7029b08720f7481120a1a7f91ad43ad68e25cac4846dc"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-relationship-focus": {
+     "item": {
+      "title": "拆解复刻·关系节点聚焦",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-relationship-focus",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合关系图",
+       "节点聚焦",
+       "资金流向",
+       "竞争合作",
+       "连线动画",
+       "独立复刻"
+      ],
+      "revision": "2f4a603dd452530dc4ed362bf03cdfa3ed09acd4618dc420b5640f3620e96f2f"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-source-document": {
+     "item": {
+      "title": "拆解复刻·原始文档数据证据",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-source-document",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合证据展示",
+       "原始文档",
+       "研报",
+       "财报",
+       "新闻截图",
+       "大数字",
+       "独立复刻"
+      ],
+      "revision": "f0dd0c3c2da5d5fef3b4170e5fb0ba0c13d3c37a2a0473306309d26eb95ecb93"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-evidence-bridge": {
+     "item": {
+      "title": "拆解复刻·多来源证据链快切",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-evidence-bridge",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合B-roll",
+       "证据链",
+       "多来源素材",
+       "事件介绍",
+       "快切",
+       "独立复刻"
+      ],
+      "revision": "dbb1f275ab1899e508c079e3cf9e13ce0cabc5ea5bcbc82b25f1a28c4f79c637"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-presenter-pip-evidence": {
+     "item": {
+      "title": "拆解复刻·全屏证据+主持人小窗",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ArollBrollShots.tsx",
+      "example": "wide-presenter-pip-evidence",
+      "tags": [
+       "横屏",
+       "小Lin说参考",
+       "适合B-roll",
+       "主持人小窗",
+       "真实视频",
+       "采访画面",
+       "故事重演",
+       "独立复刻"
+      ],
+      "revision": "b3473f70a3c768757ec6b351d978edd73c62a6525a5468df44421287a32d6b8b"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-knowledge-world": {
+     "item": {
+      "title": "生产系统·持续知识画布",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ProductionSystem.tsx",
+      "example": "wide-knowledge-world",
+      "tags": [
+       "横屏",
+       "生产级镜头",
+       "适合关系图",
+       "持续画布",
+       "摄影机连续性",
+       "产业链",
+       "资本关系",
+       "数据驱动",
+       "SRT驱动",
+       "可直接调用"
+      ],
+      "revision": "5a65f8be6eb44ab7b09c5f6e3c9dfc8809ee4eb33fe85c76240de0d05f6102d3"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "srt-driven-video": {
+     "item": {
+      "title": "生产系统·SRT 智能编排总时间线",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/ProductionSystem.tsx",
+      "example": "srt-driven-video",
+      "tags": [
+       "横屏",
+       "生产级镜头",
+       "SRT驱动",
+       "字幕同步",
+       "B-roll匹配",
+       "动画匹配",
+       "BGM情绪",
+       "音效同步",
+       "自动转场",
+       "Studio可编辑",
+       "可直接调用"
+      ],
+      "revision": "2465fca2f210377083302f89cbc05c426555b41e5400c19b109152b6b70ffaf6"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-elastic-key-point": {
+     "item": {
+      "title": "Vibe Motion·弹性重点卡",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeMotionShots.tsx",
+      "example": "wide-elastic-key-point",
+      "tags": [
+       "横屏",
+       "适合口播展示",
+       "重点强调",
+       "弹性动效",
+       "错峰入场",
+       "人物安全区",
+       "可直接调用"
+      ],
+      "revision": "fae9f223fb570f9eb872976233a4d683a819888d31c0ac6226158882e119fd1f"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-ruler-chapter-progress": {
+     "item": {
+      "title": "Vibe Motion·章节尺进度",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeMotionShots.tsx",
+      "example": "wide-ruler-chapter-progress",
+      "tags": [
+       "横屏",
+       "适合章节展示",
+       "进度条",
+       "课程视频",
+       "访谈剪辑",
+       "持续状态",
+       "可直接调用"
+      ],
+      "revision": "b83a6df99f9ef8201dae41e7a6c9fb84ac70c50f136b48723b301ee8862c093a"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-evidence-ticker": {
+     "item": {
+      "title": "Vibe Motion·证据素材滚动墙",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeMotionShots.tsx",
+      "example": "wide-evidence-ticker",
+      "tags": [
+       "横屏",
+       "适合B-roll",
+       "证据墙",
+       "素材滚动",
+       "摄影机纵深",
+       "主持人安全区",
+       "可直接调用"
+      ],
+      "revision": "d7d8c8337a23442fca5a0f4c35f24368c143a722371eb5ac86e741c60d6d5ff3"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-spotlight-reveal": {
+     "item": {
+      "title": "Vibe Motion·聚光巨字揭示",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeMotionShots.tsx",
+      "example": "wide-spotlight-reveal",
+      "tags": [
+       "横屏",
+       "适合文字动画",
+       "开头钩子",
+       "金句",
+       "聚光揭示",
+       "蒙版动画",
+       "可直接调用"
+      ],
+      "revision": "53d74a38351c04287d6e32f73515175e2c4d45fe83f60239047bde910ab37f42"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-timeline-preview-compare": {
+     "item": {
+      "title": "Vibe Cut拆解·时间线与成片对照",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-timeline-preview-compare",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合教程展示",
+       "时间线",
+       "前后对照",
+       "剪辑流程",
+       "人物小窗",
+       "可直接调用"
+      ],
+      "revision": "6f4650ba09632b2def8409784310ed6db3f26af4e911d2fdee00570984af80a4"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-process-pill-builder": {
+     "item": {
+      "title": "Vibe Cut拆解·流程胶囊逐步建立",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-process-pill-builder",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合流程展示",
+       "方法论",
+       "步骤动画",
+       "错峰入场",
+       "AI工作流",
+       "可直接调用"
+      ],
+      "revision": "c9c20f6d4c08f8b408e26e8850412963823c2be748060e6eed3e594331b00053"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-hud-chapter-title": {
+     "item": {
+      "title": "Vibe Cut拆解·HUD数字章节标题",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-hud-chapter-title",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合章节展示",
+       "HUD",
+       "数字动画",
+       "科技标题",
+       "章节转场",
+       "可直接调用"
+      ],
+      "revision": "5a19bbba60fc9eee39fbb8d044a719a82aabdff880e62607965fe9c184fb7ef4"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-exploded-workflow-board": {
+     "item": {
+      "title": "Vibe Cut拆解·工作流爆炸图",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-exploded-workflow-board",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合流程展示",
+       "工作流",
+       "多素材",
+       "错峰入场",
+       "摄影机推近",
+       "人物小窗",
+       "可直接调用"
+      ],
+      "revision": "67068d5ef4f2cfc4d3a871cc60357f56bb987447aa00fdfb51d1025fe8be74b6"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-tutorial-spotlight": {
+     "item": {
+      "title": "Vibe Cut拆解·界面聚光标注",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-tutorial-spotlight",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合教程展示",
+       "屏幕录制",
+       "界面聚光",
+       "操作标注",
+       "人物安全区",
+       "可直接调用"
+      ],
+      "revision": "4006b66c15a9a4549f8f27005788265ad2f8c31dbe3bba36c050db3a7f14b0ea"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-presenter-media-cards": {
+     "item": {
+      "title": "Vibe Cut拆解·人物周围媒体卡",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-presenter-media-cards",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合口播展示",
+       "B-roll卡片",
+       "人物中心",
+       "案例展示",
+       "错峰入场",
+       "可直接调用"
+      ],
+      "revision": "90c4c71be651c387aa02350fce454dc65cb9593d97d21c0cdd0fc493910e10ee"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-causal-tag-map": {
+     "item": {
+      "title": "Vibe Cut拆解·人物因果标签图",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-causal-tag-map",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合关系图",
+       "方法论",
+       "因果关系",
+       "人物口播",
+       "标签动画",
+       "可直接调用"
+      ],
+      "revision": "39d2d06ce2724f7546a78143ec8dd10b4e9e3e366ceeeeb2a26a9d82a01a9355"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "wide-giant-keyword-backdrop": {
+     "item": {
+      "title": "Vibe Cut拆解·巨型文字在人后",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/VibeCutReferenceShots.tsx",
+      "example": "wide-giant-keyword-backdrop",
+      "tags": [
+       "横屏",
+       "Vibe Cut参考",
+       "适合文字动画",
+       "巨型文字",
+       "人物抠像",
+       "界面背景",
+       "前后遮挡",
+       "可直接调用"
+      ],
+      "revision": "02558647a1405a9fe41695086970dae2cf9cd048ba16340846e5177866283baa"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-neon-path-system": {
+     "item": {
+      "title": "AE参考复刻·霓虹路径语义系统",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-neon-path-system",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "霓虹路径",
+       "曲线跟随",
+       "语义接力",
+       "竖屏",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "7e9955f758ccc37c93736296dd0db030d5534fa241c3eb4618321da903268339"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-neon-path-reconstruction-v8": {
+     "item": {
+      "title": "AE参考高拟真研究·霓虹路径V8",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeNeonPathReplicaV3.tsx",
+      "example": "ui-ae-neon-path-reconstruction-v8",
+      "tags": [
+       "AE参考",
+       "UI动画研究",
+       "霓虹路径",
+       "四点形变",
+       "WebGL",
+       "多采样运动模糊",
+       "逐帧锚点",
+       "竖屏",
+       "高拟真复刻"
+      ],
+      "revision": "8eb8fb1175cb0733560cb6d9ef55f97cf074e346073d547fdbb1a67c01eb84d7"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-neon-message-journey": {
+     "item": {
+      "title": "AE参考复刻·霓虹消息到聚焦旅程",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-neon-message-journey",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "霓虹描边",
+       "消息输入",
+       "眼形蒙版",
+       "光束",
+       "响应式画幅",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "7231e707790f46d0d01218864fc6a39f1120ec7a555bf7f32136a2780ac3b3fe"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-prompt-agent-flow": {
+     "item": {
+      "title": "AE参考复刻·提示词生成产品工作流",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-prompt-agent-flow",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "AI产品",
+       "提示词",
+       "文档生成",
+       "界面演示",
+       "光标",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "fbab3c756afb0cde2794199d202649e25f666601432987b44f04191bfb1bad20"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-card-swarm-timeline": {
+     "item": {
+      "title": "AE参考复刻·卡片群聚到时间线",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-card-swarm-timeline",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "卡片群聚",
+       "景深",
+       "摄影机推近",
+       "时间线",
+       "关键帧",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "0a2853c76bf1ab7a8e7388037275727d8efe4affd0e0a2ad496c19ea91e56e7a"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-product-grid-world": {
+     "item": {
+      "title": "AE参考复刻·AI产品网格世界",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-product-grid-world",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "AI产品",
+       "卡片堆叠",
+       "模块网格",
+       "粒子场",
+       "界面宏观推近",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "c481ccbffc6ebc7f25f04b5d426ff9a7b152f2500b11cb9230d58701a45aa8d0"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ui-ae-voice-persona-flow": {
+     "item": {
+      "title": "AE参考复刻·声纹人格到产品库",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/UiAeReferenceShots.tsx",
+      "example": "ui-ae-voice-persona-flow",
+      "tags": [
+       "AE参考",
+       "UI动画",
+       "声音产品",
+       "声纹球",
+       "音频波形",
+       "界面过渡",
+       "方形",
+       "参数化",
+       "可直接调用"
+      ],
+      "revision": "1353e4aeaded8639d17103fde3499fe0bedd274e9e5459da2bcdb0ba118ffc58"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ae-glass-dashboard": {
+     "item": {
+      "title": "AE工程复刻·玻璃拟态数据面板",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/AeProjectReferenceShots.tsx",
+      "example": "ae-glass-dashboard",
+      "tags": [
+       "AE工程参考",
+       "UI动画",
+       "玻璃拟态",
+       "数据面板",
+       "图表",
+       "参数化",
+       "横屏",
+       "可直接调用"
+      ],
+      "revision": "96cb11c3aa079cb953b47717f757807da92fa9b05396dae3d0e8fdcce7ead3a7"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ae-organic-gradient-field": {
+     "item": {
+      "title": "AE工程复刻·有机渐变氛围场",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/AeProjectReferenceShots.tsx",
+      "example": "ae-organic-gradient-field",
+      "tags": [
+       "AE工程参考",
+       "渐变背景",
+       "有机运动",
+       "氛围场",
+       "品牌色",
+       "参数化",
+       "横屏",
+       "可直接调用"
+      ],
+      "revision": "d81981054d3cfaa4efaee911d23fa9018d338ab634c21bdd98822b967b80de74"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ae-saas-kinetic-type": {
+     "item": {
+      "title": "AE工程复刻·SaaS动势短句",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/AeProjectReferenceShots.tsx",
+      "example": "ae-saas-kinetic-type",
+      "tags": [
+       "AE工程参考",
+       "SaaS",
+       "文字动画",
+       "动势排版",
+       "模糊聚焦",
+       "参数化",
+       "横屏",
+       "可直接调用"
+      ],
+      "revision": "c9de86b02343149ed67de84ad96a0b1c10752098f2333c334b02d9e9a547ea52"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "ae-website-perspective-showcase": {
+     "item": {
+      "title": "AE工程复刻·网站UI透视展示",
+      "url": "https://github.com/vibe-motion/remotion-code-motion-explainer/blob/main/assets/shot-library/src/AeProjectReferenceShots.tsx",
+      "example": "ae-website-perspective-showcase",
+      "tags": [
+       "AE工程参考",
+       "网站宣传",
+       "UI动画",
+       "摄影机",
+       "透视",
+       "功能轮播",
+       "参数化",
+       "横屏",
+       "可直接调用"
+      ],
+      "revision": "51c7626f0458cb83bfa630841484430981df14b2cbb2250f48e86d5bc9f41be3"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "talking-head-callout",
+    "data-counter",
+    "kinetic-statement",
+    "reference-card-stack",
+    "split-comparison",
+    "story-timeline",
+    "masked-media-reveal",
+    "karaoke-caption",
+    "before-after-wipe",
+    "whip-pan-transition",
+    "audio-pulse",
+    "metric-recap",
+    "notification-stack",
+    "lower-third",
+    "brand-hold-end-card",
+    "official-word-cascade",
+    "official-audiogram-card",
+    "official-music-visualizer",
+    "official-overlay-sticker",
+    "official-code-walkthrough",
+    "official-milestone-stream",
+    "official-caption-focus",
+    "official-prompt-story",
+    "official-device-showcase",
+    "wide-aroll-clean",
+    "wide-aroll-punch-in",
+    "wide-broll-full-cover",
+    "wide-broll-picture-in-picture",
+    "wide-evidence-stack",
+    "wide-screen-demo",
+    "wide-data-sidebar",
+    "wide-chapter-transition",
+    "wide-company-orbit",
+    "wide-industry-map",
+    "wide-relationship-focus",
+    "wide-source-document",
+    "wide-evidence-bridge",
+    "wide-presenter-pip-evidence",
+    "wide-knowledge-world",
+    "srt-driven-video",
+    "wide-elastic-key-point",
+    "wide-ruler-chapter-progress",
+    "wide-evidence-ticker",
+    "wide-spotlight-reveal",
+    "wide-timeline-preview-compare",
+    "wide-process-pill-builder",
+    "wide-hud-chapter-title",
+    "wide-exploded-workflow-board",
+    "wide-tutorial-spotlight",
+    "wide-presenter-media-cards",
+    "wide-causal-tag-map",
+    "wide-giant-keyword-backdrop",
+    "ui-ae-neon-path-system",
+    "ui-ae-neon-path-reconstruction-v8",
+    "ui-ae-neon-message-journey",
+    "ui-ae-prompt-agent-flow",
+    "ui-ae-card-swarm-timeline",
+    "ui-ae-product-grid-world",
+    "ui-ae-voice-persona-flow",
+    "ae-glass-dashboard",
+    "ae-organic-gradient-field",
+    "ae-saas-kinetic-type",
+    "ae-website-perspective-showcase"
+   ]
+  },
+  "onetake-cases": {
+   "source": {
+    "id": "onetake-cases",
+    "name": "OneTake · 连续镜头案例",
+    "topics": [
+     "分镜",
+     "运镜",
+     "物件跟随",
+     "同物换景",
+     "阅读停留"
+    ],
+    "url": "https://api.github.com/repos/feitangyuan/onetake/contents/cases?ref=main",
+    "home": "https://github.com/feitangyuan/onetake/tree/main/cases",
+    "format": "github-case-directories"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": "\"2cc734e974f18884889b99c26f837d25b57b0f43\"",
+   "modified": "Sat, 05 Dec 2026 02:18:44 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "clawd-desktop-19s": {
+     "item": {
+      "title": "clawd desktop · 19 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/clawd-desktop-19s",
+      "revision": "7ff43fe25e4a516bfc9371478b1391603eef63a9"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "clearing-15s": {
+     "item": {
+      "title": "clearing · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/clearing-15s",
+      "revision": "7a7176750134e26baf94c186c63bbb4cb1a81596"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "domino-25s": {
+     "item": {
+      "title": "domino · 25 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/domino-25s",
+      "revision": "51759067221c105aeca70f792184f8155ab0657c"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "ebb-15s": {
+     "item": {
+      "title": "ebb · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/ebb-15s",
+      "revision": "5cfdd37b9ebdf1236f8f57f99ab238fccd584e0b"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "infra-25s": {
+     "item": {
+      "title": "infra · 25 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/infra-25s",
+      "revision": "d1302ac8c79e0096d402fbc3fd553cdccc2a9b59"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "knockon-15s": {
+     "item": {
+      "title": "knockon · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/knockon-15s",
+      "revision": "c0f06ef3bdb4714ec58e533da2cd589eb3787fc7"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "motion-web-15s": {
+     "item": {
+      "title": "motion web · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/motion-web-15s",
+      "revision": "31e8aa09b378de05898107117968d911ad0b6c39"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "one-dot-15s": {
+     "item": {
+      "title": "one dot · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/one-dot-15s",
+      "revision": "f48fb8c731c03860b519bd51d160ee7c062af23d"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "onetake-2-launch-36s": {
+     "item": {
+      "title": "onetake 2 launch · 36 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/onetake-2-launch-36s",
+      "revision": "e8d7ccd6b278c7ddf9d5956886f976597dfa7d7e"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "onetake-launch-30s": {
+     "item": {
+      "title": "onetake launch · 30 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/onetake-launch-30s",
+      "revision": "dd34fe5e1fed2cf32304b29ee83df9e6d8aca552"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "overlap-15s": {
+     "item": {
+      "title": "overlap · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/overlap-15s",
+      "revision": "1ae044039e76041eb7d0f3ad3f7cbe7c11247403"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "pith-21s": {
+     "item": {
+      "title": "pith · 21 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/pith-21s",
+      "revision": "9b35936d8d2ab5f70a047dc808b84746d45865e0"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "skill-demo-15s": {
+     "item": {
+      "title": "skill demo · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/skill-demo-15s",
+      "revision": "301c1a865a658d3da4ff7def6b99eb6a7217ae6e"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    },
+    "unbroken-15s": {
+     "item": {
+      "title": "unbroken · 15 秒",
+      "url": "https://github.com/feitangyuan/onetake/tree/main/cases/unbroken-15s",
+      "revision": "f9693f60492f02d7ac221780863f1f66711157c5"
+     },
+     "first": "2026-12-05T03:52:42+00:00",
+     "changed": "2026-12-05T03:52:42+00:00"
+    }
+   },
+   "current": [
+    "clawd-desktop-19s",
+    "clearing-15s",
+    "domino-25s",
+    "ebb-15s",
+    "infra-25s",
+    "knockon-15s",
+    "motion-web-15s",
+    "one-dot-15s",
+    "onetake-2-launch-36s",
+    "onetake-launch-30s",
+    "overlap-15s",
+    "pith-21s",
+    "skill-demo-15s",
+    "unbroken-15s"
+   ]
+  },
+  "storyboards": {
+   "source": {
+    "id": "storyboards",
+    "name": "StudioBinder · 分镜案例",
+    "topics": [
+     "分镜"
+    ],
+    "url": "https://www.studiobinder.com/examples/storyboard-examples/",
+    "path": "/examples/storyboard-examples/[a-z0-9-]+/"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": "Sun, 29 Nov 2026 01:34:55 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://www.studiobinder.com/examples/storyboard-examples/movie-storyboard-examples/": {
+     "item": {
+      "title": "25+ Movie Storyboard Examples",
+      "url": "https://www.studiobinder.com/examples/storyboard-examples/movie-storyboard-examples/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/examples/storyboard-examples/animation-storyboard-examples/": {
+     "item": {
+      "title": "13+ Animation Storyboard Examples",
+      "url": "https://www.studiobinder.com/examples/storyboard-examples/animation-storyboard-examples/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/examples/storyboard-examples/tv-commercial-storyboard-examples/": {
+     "item": {
+      "title": "10+ TV Commercial & Advertising Examples",
+      "url": "https://www.studiobinder.com/examples/storyboard-examples/tv-commercial-storyboard-examples/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/examples/storyboard-examples/ux-storyboard-examples/": {
+     "item": {
+      "title": "UX Storyboard Examples",
+      "url": "https://www.studiobinder.com/examples/storyboard-examples/ux-storyboard-examples/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://www.studiobinder.com/examples/storyboard-examples/movie-storyboard-examples/",
+    "https://www.studiobinder.com/examples/storyboard-examples/animation-storyboard-examples/",
+    "https://www.studiobinder.com/examples/storyboard-examples/tv-commercial-storyboard-examples/",
+    "https://www.studiobinder.com/examples/storyboard-examples/ux-storyboard-examples/"
+   ]
+  },
+  "storyboard-practice": {
+   "source": {
+    "id": "storyboard-practice",
+    "name": "StoryboardArt · 分镜师手记",
+    "topics": [
+     "分镜",
+     "构图"
+    ],
+    "url": "https://storyboardart.org/feed/",
+    "home": "https://storyboardart.org/",
+    "format": "rss",
+    "path": "/[a-z0-9-]+/",
+    "include_title": "thumb|animatic|composition|framing|staging|shot|continuity|story structure"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": "Sat, 05 Dec 2026 02:37:35 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://storyboardart.org/working-big/": {
+     "item": {
+      "title": "Working BIG– thumbnailing at a larger scale",
+      "url": "https://storyboardart.org/working-big/"
+     },
+     "first": "2026-11-29T15:37:51+00:00",
+     "changed": "2026-11-29T15:37:51+00:00"
+    },
+    "https://storyboardart.org/storyboard-thumbnails/": {
+     "item": {
+      "title": "All thumbs is all good in storyboarding",
+      "url": "https://storyboardart.org/storyboard-thumbnails/"
+     },
+     "first": "2026-11-29T15:37:51+00:00",
+     "changed": "2026-11-29T15:37:51+00:00"
+    },
+    "https://storyboardart.org/writing-for-storyboards-p2/": {
+     "item": {
+      "title": "Tackling story structure in baby steps",
+      "url": "https://storyboardart.org/writing-for-storyboards-p2/"
+     },
+     "first": "2026-11-29T15:37:51+00:00",
+     "changed": "2026-11-29T15:37:51+00:00"
+    }
+   },
+   "current": [
+    "https://storyboardart.org/working-big/",
+    "https://storyboardart.org/storyboard-thumbnails/",
+    "https://storyboardart.org/writing-for-storyboards-p2/"
+   ]
+  },
+  "shot-sizes": {
+   "source": {
+    "id": "shot-sizes",
+    "name": "StudioBinder · 景别",
+    "topics": [
+     "镜头",
+     "景别"
+    ],
+    "url": "https://www.studiobinder.com/camera-shots/shot-size/",
+    "path": "/camera-shots/shot-size/[a-z0-9-]+/"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": "Sun, 29 Nov 2026 01:40:12 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://www.studiobinder.com/camera-shots/shot-size/extreme-close-up-shot/": {
+     "item": {
+      "title": "Extreme Close Up ECU",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/extreme-close-up-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/close-up-shot/": {
+     "item": {
+      "title": "Close Up CU",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/close-up-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-close-up-shot/": {
+     "item": {
+      "title": "Medium Close Up MCU",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/medium-close-up-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-shot/": {
+     "item": {
+      "title": "Medium Shot MS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/medium-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/cowboy-shot/": {
+     "item": {
+      "title": "Cowboy Shot CS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/cowboy-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-full-shot/": {
+     "item": {
+      "title": "Medium Full Shot MFS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/medium-full-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/full-shot/": {
+     "item": {
+      "title": "Full Shot FS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/full-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/wide-shot/": {
+     "item": {
+      "title": "Wide / Long Shot WS / LS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/wide-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/shot-size/extreme-wide-shot/": {
+     "item": {
+      "title": "Extreme Wide Shot EWS / ELS",
+      "url": "https://www.studiobinder.com/camera-shots/shot-size/extreme-wide-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://www.studiobinder.com/camera-shots/shot-size/extreme-close-up-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/close-up-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-close-up-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/cowboy-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/medium-full-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/full-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/wide-shot/",
+    "https://www.studiobinder.com/camera-shots/shot-size/extreme-wide-shot/"
+   ]
+  },
+  "camera": {
+   "source": {
+    "id": "camera",
+    "name": "StudioBinder · 摄影机运动",
+    "topics": [
+     "运镜",
+     "跟随"
+    ],
+    "url": "https://www.studiobinder.com/camera-shots/camera-movements/",
+    "path": "/camera-shots/camera-movements/[a-z0-9-]+/"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": "Sun, 29 Nov 2026 01:48:18 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://www.studiobinder.com/camera-shots/camera-movements/static-shot/": {
+     "item": {
+      "title": "Static Shot Maximize stillness",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/static-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/pan-shot/": {
+     "item": {
+      "title": "Pan Shot Horizontal reveals",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/pan-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/tilt-shot/": {
+     "item": {
+      "title": "Tilt Shot Vertical reveals",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/tilt-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/whip-pan-shot/": {
+     "item": {
+      "title": "Whip Pan Shot Energetic transitions",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/whip-pan-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/dolly-shot/": {
+     "item": {
+      "title": "Dolly Shot Controlled movement",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/dolly-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/zoom-shot/": {
+     "item": {
+      "title": "Zoom Shot Enhance and focus",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/zoom-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/dolly-zoom-shot/": {
+     "item": {
+      "title": "Dolly-Zoom Shot Reality bending",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/dolly-zoom-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/push-in-shot/": {
+     "item": {
+      "title": "Push-In Shot Emphasis and realization",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/push-in-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/tracking-shot/": {
+     "item": {
+      "title": "Tracking Shot Follow and engage",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/tracking-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/pedestal-shot/": {
+     "item": {
+      "title": "Pedestal Shot Heights and depths",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/pedestal-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/trucking-shot/": {
+     "item": {
+      "title": "Trucking Shot Parallel Movement",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/trucking-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/arc-shot/": {
+     "item": {
+      "title": "Arc Shot Circular movement",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/arc-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/boom-shot/": {
+     "item": {
+      "title": "Boom Shot Heights and depths",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/boom-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/crane-shot/": {
+     "item": {
+      "title": "Crane Shot Beyond in all directions",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/crane-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/drone-shot/": {
+     "item": {
+      "title": "Drone Shot Soaring movement",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/drone-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.studiobinder.com/camera-shots/camera-movements/snorricam-shot/": {
+     "item": {
+      "title": "Snorricam Shot Subjective & Claustrophobic",
+      "url": "https://www.studiobinder.com/camera-shots/camera-movements/snorricam-shot/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://www.studiobinder.com/camera-shots/camera-movements/static-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/pan-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/tilt-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/whip-pan-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/dolly-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/zoom-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/dolly-zoom-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/push-in-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/tracking-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/pedestal-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/trucking-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/arc-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/boom-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/crane-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/drone-shot/",
+    "https://www.studiobinder.com/camera-shots/camera-movements/snorricam-shot/"
+   ]
+  },
+  "motion": {
+   "source": {
+    "id": "motion",
+    "name": "Ordinary Folk · 可拆解的动效",
+    "topics": [
+     "动效"
+    ],
+    "url": "https://www.ordinaryfolk.co/play",
+    "path": "/play/[a-z0-9-]+"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": null,
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://www.ordinaryfolk.co/play/ordinary-folk-intro": {
+     "item": {
+      "title": "Ordinary Folk Intro",
+      "url": "https://www.ordinaryfolk.co/play/ordinary-folk-intro"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/flibbertigibbet": {
+     "item": {
+      "title": "Flibbertigibbet",
+      "url": "https://www.ordinaryfolk.co/play/flibbertigibbet"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/an-ordinary-christmas": {
+     "item": {
+      "title": "An Ordinary Christmas",
+      "url": "https://www.ordinaryfolk.co/play/an-ordinary-christmas"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/this-is-nouns": {
+     "item": {
+      "title": "This is Nouns",
+      "url": "https://www.ordinaryfolk.co/play/this-is-nouns"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/of-play-logo": {
+     "item": {
+      "title": "OF/Play Logo",
+      "url": "https://www.ordinaryfolk.co/play/of-play-logo"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/expressions-tunnel": {
+     "item": {
+      "title": "Expressions Tunnel",
+      "url": "https://www.ordinaryfolk.co/play/expressions-tunnel"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/webflow-tunnel": {
+     "item": {
+      "title": "Webflow Tunnel",
+      "url": "https://www.ordinaryfolk.co/play/webflow-tunnel"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/random-parent-rig": {
+     "item": {
+      "title": "Random Parent Rig",
+      "url": "https://www.ordinaryfolk.co/play/random-parent-rig"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/radial-delay-rig": {
+     "item": {
+      "title": "Radial Delay Rig",
+      "url": "https://www.ordinaryfolk.co/play/radial-delay-rig"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/som-manifesto-tunnel": {
+     "item": {
+      "title": "SOM Manifesto Tunnel",
+      "url": "https://www.ordinaryfolk.co/play/som-manifesto-tunnel"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/gridrig-v1": {
+     "item": {
+      "title": "gridRig V1",
+      "url": "https://www.ordinaryfolk.co/play/gridrig-v1"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/faux-3d-house": {
+     "item": {
+      "title": "Faux 3D House",
+      "url": "https://www.ordinaryfolk.co/play/faux-3d-house"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/spinny-ring": {
+     "item": {
+      "title": "Spinny Ring",
+      "url": "https://www.ordinaryfolk.co/play/spinny-ring"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/wave-rig": {
+     "item": {
+      "title": "Wave Rig",
+      "url": "https://www.ordinaryfolk.co/play/wave-rig"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/bezier-warp-rig": {
+     "item": {
+      "title": "Bezier Warp Rig",
+      "url": "https://www.ordinaryfolk.co/play/bezier-warp-rig"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/firstborn-loop": {
+     "item": {
+      "title": "Firstborn Loop",
+      "url": "https://www.ordinaryfolk.co/play/firstborn-loop"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/minima-spiral": {
+     "item": {
+      "title": "Minima Spiral",
+      "url": "https://www.ordinaryfolk.co/play/minima-spiral"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/cryptocubes-snippets": {
+     "item": {
+      "title": "CryptoCubes Snippets",
+      "url": "https://www.ordinaryfolk.co/play/cryptocubes-snippets"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/signals-patterns-and-waves-bits": {
+     "item": {
+      "title": "Signals, Patterns, & Waves",
+      "url": "https://www.ordinaryfolk.co/play/signals-patterns-and-waves-bits"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/cavalry-circles": {
+     "item": {
+      "title": "Cavalry Circles",
+      "url": "https://www.ordinaryfolk.co/play/cavalry-circles"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/3d-biker": {
+     "item": {
+      "title": "3D Biker",
+      "url": "https://www.ordinaryfolk.co/play/3d-biker"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/gridrig-v2": {
+     "item": {
+      "title": "gridRig",
+      "url": "https://www.ordinaryfolk.co/play/gridrig-v2"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/pathwiggler": {
+     "item": {
+      "title": "pathWiggler",
+      "url": "https://www.ordinaryfolk.co/play/pathwiggler"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.ordinaryfolk.co/play/shaperig": {
+     "item": {
+      "title": "shapeRig",
+      "url": "https://www.ordinaryfolk.co/play/shaperig"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://www.ordinaryfolk.co/play/ordinary-folk-intro",
+    "https://www.ordinaryfolk.co/play/flibbertigibbet",
+    "https://www.ordinaryfolk.co/play/an-ordinary-christmas",
+    "https://www.ordinaryfolk.co/play/this-is-nouns",
+    "https://www.ordinaryfolk.co/play/of-play-logo",
+    "https://www.ordinaryfolk.co/play/expressions-tunnel",
+    "https://www.ordinaryfolk.co/play/webflow-tunnel",
+    "https://www.ordinaryfolk.co/play/random-parent-rig",
+    "https://www.ordinaryfolk.co/play/radial-delay-rig",
+    "https://www.ordinaryfolk.co/play/som-manifesto-tunnel",
+    "https://www.ordinaryfolk.co/play/gridrig-v1",
+    "https://www.ordinaryfolk.co/play/faux-3d-house",
+    "https://www.ordinaryfolk.co/play/spinny-ring",
+    "https://www.ordinaryfolk.co/play/wave-rig",
+    "https://www.ordinaryfolk.co/play/bezier-warp-rig",
+    "https://www.ordinaryfolk.co/play/firstborn-loop",
+    "https://www.ordinaryfolk.co/play/minima-spiral",
+    "https://www.ordinaryfolk.co/play/cryptocubes-snippets",
+    "https://www.ordinaryfolk.co/play/signals-patterns-and-waves-bits",
+    "https://www.ordinaryfolk.co/play/cavalry-circles",
+    "https://www.ordinaryfolk.co/play/3d-biker",
+    "https://www.ordinaryfolk.co/play/gridrig-v2",
+    "https://www.ordinaryfolk.co/play/pathwiggler",
+    "https://www.ordinaryfolk.co/play/shaperig"
+   ]
+  },
+  "cuts": {
+   "source": {
+    "id": "cuts",
+    "name": "Eyecandy · 剪辑与切换",
+    "topics": [
+     "剪辑手法",
+     "转场"
+    ],
+    "url": "https://eyecannndy.com/technique/match-cut",
+    "path": "/technique/(?:[a-z0-9]+-)*(?:cuts?|transitions?|wipe|match|morph(?:ing)?|dissolve|whip|ramp)(?:-[a-z0-9]+)*"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": null,
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://eyecannndy.com/technique/crash-transition": {
+     "item": {
+      "title": "Crash cut",
+      "url": "https://eyecannndy.com/technique/crash-transition"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/cut-ins": {
+     "item": {
+      "title": "Cut-ins",
+      "url": "https://eyecannndy.com/technique/cut-ins"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/flash-cut": {
+     "item": {
+      "title": "Flash Cut",
+      "url": "https://eyecannndy.com/technique/flash-cut"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/jump-cut": {
+     "item": {
+      "title": "Jump cut",
+      "url": "https://eyecannndy.com/technique/jump-cut"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/match-cut": {
+     "item": {
+      "title": "Match Cut",
+      "url": "https://eyecannndy.com/technique/match-cut"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/match-motion": {
+     "item": {
+      "title": "Match motion",
+      "url": "https://eyecannndy.com/technique/match-motion"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/match-split": {
+     "item": {
+      "title": "Match Split",
+      "url": "https://eyecannndy.com/technique/match-split"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/morphing": {
+     "item": {
+      "title": "Morphing",
+      "url": "https://eyecannndy.com/technique/morphing"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/quick-cuts": {
+     "item": {
+      "title": "Quick Cuts",
+      "url": "https://eyecannndy.com/technique/quick-cuts"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/set-transition": {
+     "item": {
+      "title": "Set Transition",
+      "url": "https://eyecannndy.com/technique/set-transition"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/transition": {
+     "item": {
+      "title": "Transitions",
+      "url": "https://eyecannndy.com/technique/transition"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://eyecannndy.com/technique/whip-pan": {
+     "item": {
+      "title": "Whip Pan",
+      "url": "https://eyecannndy.com/technique/whip-pan"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://eyecannndy.com/technique/crash-transition",
+    "https://eyecannndy.com/technique/cut-ins",
+    "https://eyecannndy.com/technique/flash-cut",
+    "https://eyecannndy.com/technique/jump-cut",
+    "https://eyecannndy.com/technique/match-cut",
+    "https://eyecannndy.com/technique/match-motion",
+    "https://eyecannndy.com/technique/match-split",
+    "https://eyecannndy.com/technique/morphing",
+    "https://eyecannndy.com/technique/quick-cuts",
+    "https://eyecannndy.com/technique/set-transition",
+    "https://eyecannndy.com/technique/transition",
+    "https://eyecannndy.com/technique/whip-pan"
+   ]
+  },
+  "sfx": {
+   "source": {
+    "id": "sfx",
+    "name": "Kenney · 动作与界面音效",
+    "topics": [
+     "音效",
+     "拟音"
+    ],
+    "url": "https://kenney.nl/assets/category:Audio",
+    "path": "/assets/[a-z0-9]+(?:-[a-z0-9]+)+"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": null,
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://kenney.nl/assets/casino-audio": {
+     "item": {
+      "title": "Casino Audio",
+      "url": "https://kenney.nl/assets/casino-audio"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/sci-fi-sounds": {
+     "item": {
+      "title": "Sci-fi Sounds",
+      "url": "https://kenney.nl/assets/sci-fi-sounds"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/interface-sounds": {
+     "item": {
+      "title": "Interface Sounds",
+      "url": "https://kenney.nl/assets/interface-sounds"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/impact-sounds": {
+     "item": {
+      "title": "Impact Sounds",
+      "url": "https://kenney.nl/assets/impact-sounds"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/voiceover-pack-fighter": {
+     "item": {
+      "title": "Voiceover Pack (Fighter)",
+      "url": "https://kenney.nl/assets/voiceover-pack-fighter"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/voiceover-pack": {
+     "item": {
+      "title": "Voiceover Pack",
+      "url": "https://kenney.nl/assets/voiceover-pack"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/music-jingles": {
+     "item": {
+      "title": "Music Jingles",
+      "url": "https://kenney.nl/assets/music-jingles"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/rpg-audio": {
+     "item": {
+      "title": "RPG Audio",
+      "url": "https://kenney.nl/assets/rpg-audio"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/digital-audio": {
+     "item": {
+      "title": "Digital Audio",
+      "url": "https://kenney.nl/assets/digital-audio"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://kenney.nl/assets/ui-audio": {
+     "item": {
+      "title": "UI Audio",
+      "url": "https://kenney.nl/assets/ui-audio"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://kenney.nl/assets/casino-audio",
+    "https://kenney.nl/assets/sci-fi-sounds",
+    "https://kenney.nl/assets/interface-sounds",
+    "https://kenney.nl/assets/impact-sounds",
+    "https://kenney.nl/assets/voiceover-pack-fighter",
+    "https://kenney.nl/assets/voiceover-pack",
+    "https://kenney.nl/assets/music-jingles",
+    "https://kenney.nl/assets/rpg-audio",
+    "https://kenney.nl/assets/digital-audio",
+    "https://kenney.nl/assets/ui-audio"
+   ]
+  },
+  "ambience": {
+   "source": {
+    "id": "ambience",
+    "name": "Freesound · 新收录的空间底噪",
+    "topics": [
+     "背景音",
+     "环境声"
+    ],
+    "url": "https://freesound.org/search/?q=room+tone&s=Date+added+%28newest+first%29",
+    "path": "/people/[^/]+/sounds/[0-9]+/"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": null,
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://freesound.org/people/sdavega/sounds/881643/": {
+     "item": {
+      "title": "RoomTone Quiet Apartment",
+      "url": "https://freesound.org/people/sdavega/sounds/881643/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/cine_m_ania/sounds/881575/": {
+     "item": {
+      "title": "Industrial Space Throb - Deep Pulsing Machine Drone (Roland P-6)",
+      "url": "https://freesound.org/people/cine_m_ania/sounds/881575/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/richwise/sounds/881436/": {
+     "item": {
+      "title": "Kitchen Room Tone",
+      "url": "https://freesound.org/people/richwise/sounds/881436/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/SMKoski02/sounds/878759/": {
+     "item": {
+      "title": "Staircase_Hotel_Savoy_Ambiance_1.1",
+      "url": "https://freesound.org/people/SMKoski02/sounds/878759/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/zenosounds/sounds/877723/": {
+     "item": {
+      "title": "Warm Ventilation Noise",
+      "url": "https://freesound.org/people/zenosounds/sounds/877723/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/lamendoz57/sounds/877275/": {
+     "item": {
+      "title": "Downtown Milwaukee City Sidewalk Ambience",
+      "url": "https://freesound.org/people/lamendoz57/sounds/877275/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/lamendoz57/sounds/877273/": {
+     "item": {
+      "title": "City ambience from atop a parking garage",
+      "url": "https://freesound.org/people/lamendoz57/sounds/877273/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/tonu.muzic/sounds/877218/": {
+     "item": {
+      "title": "Car Repair Shop Room Tone",
+      "url": "https://freesound.org/people/tonu.muzic/sounds/877218/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/AmirSayyadi/sounds/876892/": {
+     "item": {
+      "title": "Firefly_audio_quiet_prison_interior_room_tone,_faint_muffled_ind_variation4",
+      "url": "https://freesound.org/people/AmirSayyadi/sounds/876892/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/macpator/sounds/876336/": {
+     "item": {
+      "title": "150327-000",
+      "url": "https://freesound.org/people/macpator/sounds/876336/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/klankbeeld/sounds/875713/": {
+     "item": {
+      "title": "room-tone storm wind rain 711 pm 231023_00057",
+      "url": "https://freesound.org/people/klankbeeld/sounds/875713/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/Knowbodi.Jae/sounds/875097/": {
+     "item": {
+      "title": "The Streets of DAAP",
+      "url": "https://freesound.org/people/Knowbodi.Jae/sounds/875097/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/Artiom_Constantinov/sounds/874895/": {
+     "item": {
+      "title": "ambience church people concert room tone",
+      "url": "https://freesound.org/people/Artiom_Constantinov/sounds/874895/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/klankbeeld/sounds/874337/": {
+     "item": {
+      "title": "man walking corridor 355 am 261011_00048",
+      "url": "https://freesound.org/people/klankbeeld/sounds/874337/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://freesound.org/people/SignatureSoundsOrg/sounds/872738/": {
+     "item": {
+      "title": "Walla_Wetherspoons_The_Justice_Mill_Aberdeen_Scotland_01",
+      "url": "https://freesound.org/people/SignatureSoundsOrg/sounds/872738/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://freesound.org/people/sdavega/sounds/881643/",
+    "https://freesound.org/people/cine_m_ania/sounds/881575/",
+    "https://freesound.org/people/richwise/sounds/881436/",
+    "https://freesound.org/people/SMKoski02/sounds/878759/",
+    "https://freesound.org/people/zenosounds/sounds/877723/",
+    "https://freesound.org/people/lamendoz57/sounds/877275/",
+    "https://freesound.org/people/lamendoz57/sounds/877273/",
+    "https://freesound.org/people/tonu.muzic/sounds/877218/",
+    "https://freesound.org/people/AmirSayyadi/sounds/876892/",
+    "https://freesound.org/people/macpator/sounds/876336/",
+    "https://freesound.org/people/klankbeeld/sounds/875713/",
+    "https://freesound.org/people/Knowbodi.Jae/sounds/875097/",
+    "https://freesound.org/people/Artiom_Constantinov/sounds/874895/",
+    "https://freesound.org/people/klankbeeld/sounds/874337/",
+    "https://freesound.org/people/SignatureSoundsOrg/sounds/872738/"
+   ]
+  },
+  "music": {
+   "source": {
+    "id": "music",
+    "name": "Scott Buckley · 器乐配乐",
+    "topics": [
+     "背景音",
+     "背景音乐",
+     "配乐"
+    ],
+    "url": "https://www.scottbuckley.com.au/library/feed/",
+    "home": "https://www.scottbuckley.com.au/library/",
+    "format": "rss",
+    "path": "/library/[a-z0-9-]+/"
+   },
+   "checked": "2026-12-05T03:53:21+00:00",
+   "last_ok": "2026-12-05T03:53:21+00:00",
+   "status": "已查",
+   "etag": null,
+   "modified": "Sun, 29 Nov 2026 06:02:55 GMT",
+   "added": [],
+   "updated": [],
+   "items": {
+    "https://www.scottbuckley.com.au/library/pumpkin-polka/": {
+     "item": {
+      "title": "Pumpkin Polka",
+      "url": "https://www.scottbuckley.com.au/library/pumpkin-polka/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/katabasis-ii/": {
+     "item": {
+      "title": "The Weight of Air – Katabasis II",
+      "url": "https://www.scottbuckley.com.au/library/katabasis-ii/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/katabasis-i/": {
+     "item": {
+      "title": "The Weight of Air – Katabasis I",
+      "url": "https://www.scottbuckley.com.au/library/katabasis-i/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/anabasis-ii/": {
+     "item": {
+      "title": "The Weight of Air – Anabasis II",
+      "url": "https://www.scottbuckley.com.au/library/anabasis-ii/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/anabasis-i/": {
+     "item": {
+      "title": "The Weight of Air – Anabasis I",
+      "url": "https://www.scottbuckley.com.au/library/anabasis-i/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/in-this-moment/": {
+     "item": {
+      "title": "In This Moment",
+      "url": "https://www.scottbuckley.com.au/library/in-this-moment/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/home-was-you/": {
+     "item": {
+      "title": "Home Was You",
+      "url": "https://www.scottbuckley.com.au/library/home-was-you/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/with-these-hands/": {
+     "item": {
+      "title": "With These Hands",
+      "url": "https://www.scottbuckley.com.au/library/with-these-hands/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/unraveling/": {
+     "item": {
+      "title": "Unraveling",
+      "url": "https://www.scottbuckley.com.au/library/unraveling/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    },
+    "https://www.scottbuckley.com.au/library/aphelion/": {
+     "item": {
+      "title": "Aphelion",
+      "url": "https://www.scottbuckley.com.au/library/aphelion/"
+     },
+     "first": "2026-11-29T15:34:33+00:00",
+     "changed": "2026-11-29T15:34:33+00:00"
+    }
+   },
+   "current": [
+    "https://www.scottbuckley.com.au/library/pumpkin-polka/",
+    "https://www.scottbuckley.com.au/library/katabasis-ii/",
+    "https://www.scottbuckley.com.au/library/katabasis-i/",
+    "https://www.scottbuckley.com.au/library/anabasis-ii/",
+    "https://www.scottbuckley.com.au/library/anabasis-i/",
+    "https://www.scottbuckley.com.au/library/in-this-moment/",
+    "https://www.scottbuckley.com.au/library/home-was-you/",
+    "https://www.scottbuckley.com.au/library/with-these-hands/",
+    "https://www.scottbuckley.com.au/library/unraveling/",
+    "https://www.scottbuckley.com.au/library/aphelion/"
+   ]
+  }
+ }
+}

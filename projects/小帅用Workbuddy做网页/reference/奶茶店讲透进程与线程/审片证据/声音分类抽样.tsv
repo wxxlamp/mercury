@@ -1,0 +1,17 @@
+起点秒	终点秒	CED-Tiny声音事件与分数（按排名）
+0	10	Speech 0.753 | Music 0.704 | Speech synthesizer 0.236 | Conversation 0.105 | Music for children 0.103
+24	34	Music 0.714 | Speech 0.698 | Music for children 0.113 | Speech synthesizer 0.096 | Child speech, kid speaking 0.089
+48	58	Music 0.613 | Speech 0.602 | Speech synthesizer 0.364 | Music for children 0.252 | Child speech, kid speaking 0.045
+224	234	Speech 0.634 | Music 0.613 | Speech synthesizer 0.397 | Conversation 0.143 | Female speech, woman speaking 0.034
+480	490	Speech 0.746 | Music 0.649 | Music for children 0.266 | Plop 0.094 | Conversation 0.086
+620	630	Speech 0.638 | Music 0.441 | Speech synthesizer 0.430 | Narration, monologue 0.122 | Female speech, woman speaking 0.066
+816	826	Speech 0.722 | Music 0.598 | Speech synthesizer 0.295 | Music for children 0.099 | Narration, monologue 0.052
+1019.8	1026.66	Music 0.813 | Musical instrument 0.144 | Piano 0.140 | Keyboard (musical) 0.136 | Electric piano 0.118
+1031	1041	Speech 0.694 | Music 0.630 | Music for children 0.204 | Speech synthesizer 0.200 | Narration, monologue 0.081
+1150	1160	Speech 0.679 | Music 0.637 | Speech synthesizer 0.313 | Music for children 0.102 | Narration, monologue 0.067
+1343.82	1349.52	Music 0.864 | Musical instrument 0.223 | Synthesizer 0.188 | Piano 0.148 | Keyboard (musical) 0.140
+1360	1370	Speech 0.664 | Music 0.650 | Speech synthesizer 0.298 | Music for children 0.085 | Piano 0.044
+1535.24	1545.24	Music 0.857 | Musical instrument 0.181 | Piano 0.140 | Keyboard (musical) 0.134 | Synthesizer 0.119
+1540	1549.54	Music 0.841 | Musical instrument 0.172 | Keyboard (musical) 0.125 | Piano 0.124 | Electric piano 0.114
+1554	1564	Speech 0.743 | Music 0.642 | Music for children 0.330 | Conversation 0.143 | Speech synthesizer 0.129
+1561	1570.75	Music 0.712 | Speech 0.699 | Conversation 0.170 | Music for children 0.134 | Speech synthesizer 0.118

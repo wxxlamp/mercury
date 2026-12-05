@@ -1,0 +1,35 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "d24bd870b65280db2773699d2985d73dfa294615f4d4f23b3391d97df979908c",
+    "references/capabilities/bridge-the-frame.md": "4f26a462cb6c37fa167a976a91bbbdfc814205793bc8adb70a1f2e6e1eb8c10e",
+    "references/capabilities/follow-the-person.md": "1342d893fa957843eabf0117f547b93fbba73b3de7a3ce7347ea13b997259a6d",
+    "references/capabilities/score-the-sequence.md": "ce9f4b26808f4c16143088dfd8fc948efacacbed2e14e31c28eaaaf49ffdac25",
+    "references/capabilities/stage-the-mechanism.md": "34aacf946b0633d23d4555f3e675a646c0c54c64778a050b0135ad07dbb5140d",
+    "references/capability-index.md": "9a9651a4672e5b4b5466b0d3d7a4d3180779bd93b08c2e008de2ca55690962ac",
+    "references/cheatsheet.md": "8cff45dc816ee38b65813893ce23b9b39becf77a7c130d31507bcd4c4af01483",
+    "references/glossary.md": "e7be7de388410d7814e55313e84331965ff5f832c886263374bceac8d9144019",
+    "references/overview.md": "56c23fe6c1a336a1c9fa42da6c83856bd027b12aaee650d8929841e53b451179",
+    "resources/storyboard.md": "04bd350baaa8b170cdf0e8845ea5d8dc58c44784d350faedec6e0d166a5e9468"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.xiaoshuai-case",
+  "bundle_sha256": "eb1cc56bffbfb8acc8410220bff2b8d22cdbb0f0d02bf4d01188dbcff260081b",
+  "variant": "single",
+  "run_id": "run-20261122-213721-e76f92",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 4,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

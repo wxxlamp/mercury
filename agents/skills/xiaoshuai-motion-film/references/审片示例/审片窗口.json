@@ -1,0 +1,7 @@
+{
+  "windows": [
+    {"label": "三月金额已经变为 15,000", "kind": "read", "start": 43.5, "end": 45.8, "roi": [400, 300, 225, 165]},
+    {"label": "穿过笔记本屏幕，模型和工具仍在原来的方向", "kind": "handoff", "start": 47.8, "end": 49.6},
+    {"label": "黄色读表请求从模型交给工具", "kind": "handoff", "start": 50.6, "end": 53.1}
+  ]
+}

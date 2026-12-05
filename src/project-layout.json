@@ -1,0 +1,38 @@
+{
+  "directories": [
+    "manuscript",
+    "reference",
+    "assets",
+    "storyboard",
+    "src",
+    "audio",
+    "review",
+    "exports",
+    "covers",
+    "skills",
+    "publish/douyin",
+    "publish/bilibili",
+    "publish/weixin-channels",
+    "publish/xiaohongshu"
+  ],
+  "state": {
+    "stage": "manuscript",
+    "files": {
+      "original": null,
+      "script": null,
+      "storyboard": null,
+      "narration": null,
+      "subtitles": null,
+      "preview": null,
+      "final": null,
+      "cover": null
+    },
+    "approvals": {
+      "manuscript": null,
+      "storyboard": null,
+      "preview": null
+    },
+    "models": {},
+    "latestReview": null
+  }
+}

@@ -1,5 +1,7 @@
 # OpenFilm · 让作者能指着画面提修改
 
+文中的 `reference/` 链接用于查阅本机归档。新克隆可按[参考资料来源](参考资料来源.md)找到对应技能版本或视频原页。
+
 OpenFilm 把备选素材放在画板，用时间线记录实际采用的镜头，还能把批注定位到某一秒的某个画面区域。Mercury 可以先借用这套审片方式，在 Remotion 工程中用镜号和时间定位；需要交互式剪辑时再接入 OpenFilm。[工具入口](../reference/sources/openfilm/skills/openfilm/SKILL.md) · [工程格式](../reference/sources/openfilm/packages/openfilm/SPEC.md)
 
 | 制作时刻 | OpenFilm 怎样做 | Mercury 怎样用 |

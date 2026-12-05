@@ -3,10 +3,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const repository = dirname(dirname(fileURLToPath(import.meta.url)));
-const directories = [
-  'src', 'skills', 'assets', 'reference', 'manuscript',
-  'storyboard', 'audio', 'review', 'exports',
-];
+const layout = JSON.parse(readFileSync(join(repository, 'src/project-layout.json'), 'utf8'));
 
 function reserveProject(projects, title, useSuffix) {
   for (let number = 1; ; number++) {
@@ -35,22 +32,14 @@ function createProject(name, manuscript, pasted) {
   }
   const project = reserveProject(projects, name, pasted !== undefined);
   try {
-    for (const dir of directories) {
-      mkdirSync(join(project, dir));
+    for (const dir of layout.directories) {
+      mkdirSync(join(project, dir), { recursive: true });
       writeFileSync(join(project, dir, '.gitkeep'), '');
     }
     if (manuscript) copyFileSync(manuscript, join(project, 'manuscript/original.md'));
     if (pasted) writeFileSync(join(project, 'manuscript/original.md'), pasted);
-    const state = {
-      title: basename(project),
-      stage: 'manuscript',
-      files: {
-        original: manuscript || pasted ? 'manuscript/original.md' : null,
-        script: null, storyboard: null, narration: null,
-        subtitles: null, preview: null, final: null,
-      },
-      approvals: { manuscript: null, storyboard: null, preview: null },
-    };
+    const state = { title: basename(project), ...structuredClone(layout.state) };
+    if (manuscript || pasted) state.files.original = 'manuscript/original.md';
     writeFileSync(join(project, 'project.json'), JSON.stringify(state, null, 2) + '\n');
   } catch (error) {
     rmSync(project, { recursive: true, force: true });

@@ -1,0 +1,21 @@
+{
+  "stage": "reference",
+  "files": {
+    "original": "manuscript/manuscript.md",
+    "script": null,
+    "storyboard": null,
+    "narration": null,
+    "subtitles": null,
+    "preview": null,
+    "final": null,
+    "cover": null
+  },
+  "approvals": {
+    "manuscript": null,
+    "storyboard": null,
+    "preview": null
+  },
+  "title": "奶茶店讲透进程与线程_参考片蒸馏",
+  "models": {},
+  "latestReview": null
+}

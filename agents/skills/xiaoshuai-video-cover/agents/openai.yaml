@@ -1,0 +1,4 @@
+interface:
+  display_name: "小帅技术视频封面"
+  short_description: "从技术讲解的一个瞬间设计有现场感的横竖双版抖音封面，沿用小帅形象与得意黑"
+  default_prompt: "用 $xiaoshuai-video-cover 根据本期视频和指定片名制作抖音横竖封面，参考两位博主最近的原封面。"

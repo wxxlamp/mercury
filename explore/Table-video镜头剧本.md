@@ -1,5 +1,7 @@
 # Table-video · 从一段口播写出能交接的镜头剧本
 
+文中的 `reference/` 链接用于查阅本机归档。新克隆可按[参考资料来源](参考资料来源.md)找到对应技能版本或视频原页。
+
 一只桌子的 42 秒宣传片用同一句话“把任务交给子 Agent”做了对照。00:10 时任务块正在跨过两个工作区的边界，00:12 时它已经停在子 Agent 一侧。即使遮住字幕，观众仍然能看见谁接走了任务。00:25 再用胶片串起制作阶段，让人明白接下来怎样完成整期。[本地样片](../reference/sources/Table-VideoSOP/official-promo.mp4) · [九帧对照](../reference/sources/Table-VideoSOP/table-promo-frames.jpg)
 
 ## 从大段到镜头

@@ -1,0 +1,21 @@
+{
+  "stage": "manuscript",
+  "files": {
+    "original": null,
+    "script": "manuscript/口播稿.md",
+    "storyboard": null,
+    "narration": null,
+    "subtitles": null,
+    "preview": null,
+    "final": null,
+    "cover": null
+  },
+  "approvals": {
+    "manuscript": null,
+    "storyboard": null,
+    "preview": null
+  },
+  "title": "01_小帅讲CPU与GPU",
+  "models": {},
+  "latestReview": null
+}

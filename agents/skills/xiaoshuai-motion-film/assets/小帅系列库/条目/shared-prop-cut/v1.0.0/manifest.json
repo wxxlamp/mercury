@@ -1,0 +1,36 @@
+{
+  "evidence": "旧片三次交接实帧随包；新模块短测试逐帧核对 121 帧均只绘制一份前景。",
+  "files": [
+    {
+      "path": "motion-path.mjs",
+      "sha256": "7abe6e6ba9cdd1c95de57be38c3f7fe3e4483e39b5926ab54a1399651ca085a6"
+    },
+    {
+      "path": "导出核对_三次跨场接力.jpg",
+      "sha256": "89bafac9d75320f8850b3994d25e342d65afb17b38ba76e08c1320366984b32f"
+    },
+    {
+      "path": "手法卡.md",
+      "sha256": "ea7db5cd8cf934b9e943591a2b3727166315a7719c3b3d63143183a6af638441"
+    }
+  ],
+  "id": "shared-prop-cut",
+  "kind": "transition",
+  "rights": {
+    "note": "本项目自制的实现、实帧与手法卡。",
+    "scope": "project"
+  },
+  "source": "小帅原稿版/工程/render.mjs 的共享前景和三次接缝实帧。本项目抽出独立 createHandoff。",
+  "tags": [
+    "交接",
+    "共享物件",
+    "切换",
+    "同物换景",
+    "跟随",
+    "转场",
+    "连贯"
+  ],
+  "title": "换场时沿着唯一一件前景物继续跟拍",
+  "usage": "适合跟一份文件或单据越过两个环境。双方场景只画环境，共享物单绘。转场两端承接它的位置、大小、方向和倾角。",
+  "version": "1.0.0"
+}

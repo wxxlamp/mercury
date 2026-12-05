@@ -1,0 +1,73 @@
+[
+  {
+    "id": "vibe-shots", "name": "Vibe Motion · 技术讲解镜头",
+    "topics": ["镜头", "动效", "运镜", "跟随"],
+    "url": "https://raw.githubusercontent.com/vibe-motion/remotion-code-motion-explainer/main/assets/shot-library/shot-library.json",
+    "home": "https://github.com/vibe-motion/remotion-code-motion-explainer/tree/main/assets/shot-library",
+    "format": "vibe-shots"
+  },
+  {
+    "id": "onetake-cases", "name": "OneTake · 连续镜头案例",
+    "topics": ["分镜", "运镜", "物件跟随", "同物换景", "阅读停留"],
+    "url": "https://api.github.com/repos/feitangyuan/onetake/contents/cases?ref=main",
+    "home": "https://github.com/feitangyuan/onetake/tree/main/cases",
+    "format": "github-case-directories"
+  },
+  {
+    "id": "storyboards", "name": "StudioBinder · 分镜案例",
+    "topics": ["分镜"],
+    "url": "https://www.studiobinder.com/examples/storyboard-examples/",
+    "path": "/examples/storyboard-examples/[a-z0-9-]+/"
+  },
+  {
+    "id": "storyboard-practice", "name": "StoryboardArt · 分镜师手记",
+    "topics": ["分镜", "构图"],
+    "url": "https://storyboardart.org/feed/", "home": "https://storyboardart.org/",
+    "format": "rss", "path": "/[a-z0-9-]+/",
+    "include_title": "thumb|animatic|composition|framing|staging|shot|continuity|story structure"
+  },
+  {
+    "id": "shot-sizes", "name": "StudioBinder · 景别",
+    "topics": ["镜头", "景别"],
+    "url": "https://www.studiobinder.com/camera-shots/shot-size/",
+    "path": "/camera-shots/shot-size/[a-z0-9-]+/"
+  },
+  {
+    "id": "camera", "name": "StudioBinder · 摄影机运动",
+    "topics": ["运镜", "跟随"],
+    "url": "https://www.studiobinder.com/camera-shots/camera-movements/",
+    "path": "/camera-shots/camera-movements/[a-z0-9-]+/"
+  },
+  {
+    "id": "motion", "name": "Ordinary Folk · 可拆解的动效",
+    "topics": ["动效"],
+    "url": "https://www.ordinaryfolk.co/play",
+    "path": "/play/[a-z0-9-]+"
+  },
+  {
+    "id": "cuts", "name": "Eyecandy · 剪辑与切换",
+    "topics": ["剪辑手法", "转场"],
+    "url": "https://eyecannndy.com/technique/match-cut",
+    "path": "/technique/(?:[a-z0-9]+-)*(?:cuts?|transitions?|wipe|match|morph(?:ing)?|dissolve|whip|ramp)(?:-[a-z0-9]+)*"
+  },
+  {
+    "id": "sfx", "name": "Kenney · 动作与界面音效",
+    "topics": ["音效", "拟音"],
+    "url": "https://kenney.nl/assets/category:Audio",
+    "path": "/assets/[a-z0-9]+(?:-[a-z0-9]+)+"
+  },
+  {
+    "id": "ambience", "name": "Freesound · 新收录的空间底噪",
+    "topics": ["背景音", "环境声"],
+    "url": "https://freesound.org/search/?q=room+tone&s=Date+added+%28newest+first%29",
+    "path": "/people/[^/]+/sounds/[0-9]+/"
+  },
+  {
+    "id": "music", "name": "Scott Buckley · 器乐配乐",
+    "topics": ["背景音", "背景音乐", "配乐"],
+    "url": "https://www.scottbuckley.com.au/library/feed/",
+    "home": "https://www.scottbuckley.com.au/library/",
+    "format": "rss",
+    "path": "/library/[a-z0-9-]+/"
+  }
+]

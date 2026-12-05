@@ -1,0 +1,32 @@
+{
+  "evidence": "已用于小帅系列的传输路径。调用时检查起点、转角、终点三帧，进度到 1 时才让接收端反馈。",
+  "files": [
+    {
+      "path": "route.mjs",
+      "sha256": "2a2f57369d8e35fe7ce4a0026725ba276e04cc4f991608c2bfa7ff25e25c0739"
+    },
+    {
+      "path": "手法卡.md",
+      "sha256": "773ea83252a0c0407eef6b572216a93fa3ebd65aac8ed653e9097d8e07b5c2ec"
+    }
+  ],
+  "id": "route-tip",
+  "kind": "follow",
+  "rights": {
+    "note": "本项目自制的无依赖 Canvas 模块。",
+    "scope": "project"
+  },
+  "source": "本项目 ink.mjs 的 strokeRoute，现抽取为独立的 route.mjs，旧入口仍可用。",
+  "tags": [
+    "圆弧",
+    "线头",
+    "线条",
+    "跟丢",
+    "跟随",
+    "路径",
+    "转弯"
+  ],
+  "title": "沿同一条圆弧跟随移动物",
+  "usage": "折线拐弯时，线路显现的末端和被跟随的小物件读取同一段真实路程。可把返回端点让给摄影机或接收端。",
+  "version": "1.0.0"
+}

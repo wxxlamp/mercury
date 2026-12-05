@@ -1,0 +1,53 @@
+{
+ "portrait_opaque_pixels": 109207,
+ "portrait_mean_pixel_difference": 3.76,
+ "portrait_frame_y": [
+  114,
+  957
+ ],
+ "format": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "50/1",
+    "start_time": "0.000000",
+    "duration": "324.540000",
+    "nb_frames": "16227"
+   },
+   {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "start_time": "0.000000",
+    "duration": "324.540000",
+    "nb_frames": "15214"
+   }
+  ],
+  "format": {
+   "duration": "324.540000",
+   "size": "47976020"
+  }
+ },
+ "decoded_frames": 16227,
+ "mix": {
+  "LUFS_I": -16.0,
+  "peak_dBTP": -1.3
+ },
+ "dry": {
+  "LUFS_I": -19.9,
+  "peak_dBTP": -2.1
+ },
+ "background": {
+  "LUFS_I": -31.0,
+  "peak_dBTP": -9.1
+ },
+ "events": 118,
+ "caption_frames_checked": 111,
+ "max_caption_MAE": 1.23,
+ "max_caption_edge_MAE": 3.87
+}

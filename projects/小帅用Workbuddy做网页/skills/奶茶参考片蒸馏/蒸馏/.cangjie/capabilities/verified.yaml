@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.xiaoshuai-case",
+  "book": {
+    "title": "从奶茶店讲透进程与线程到小帅技术片",
+    "author": "摆烂的小松薯（参考片）",
+    "source_pack": "BV1y8sA62Ehm"
+  },
+  "entry": {
+    "name": "xiaoshuai-case-explainer",
+    "description": "拿到技术口播稿后，将其制成以小帅为固定男主的案例驱动讲解分镜。适用于设计真实感开场、从日常物件进入技术机制、编排镜头动画素材及声音、在片尾用同一操作复验。",
+    "core_principles": [
+      "每期开场第一句逐字使用「这个男生叫小帅」。首镜让小帅做一件与本稿技术直接相关的事。",
+      "同一位小帅从发现异常、进入系统一直参与到复测。题材决定场景、物件、配角和指标。",
+      "现场切系统时留一件认得出的东西。画技术动作时保留参照，分清整组推近、画内移动和状态更新。",
+      "先让观众看见机制，再用术语压缩刚才的过程。比较方案时保留相同输入、观察尺度和结果指标。",
+      "整稿制作按叙事、构图、动作、声音分次完成。交稿用 resources/storyboard.md，逐镜写口播、运镜、素材、动画和声画落点。"
+    ],
+    "out_of_scope": [
+      "只需技术问答、事实检索、人物画稿生成或音色识别时，分别按题目处理。"
+    ],
+    "stop_conditions": [
+      "没有证据的数字和经历标成片内演示或待验证，保留已有文案的技术条件。",
+      "录音、视觉定稿和分轨缺失时，交付可修改的试排并标待定项。"
+    ]
+  },
+  "router_entry": {
+    "name": "xiaoshuai-case-explainer",
+    "description": "拿到技术口播稿后，将其制成以小帅为固定男主的案例驱动讲解分镜。适用于设计真实感开场、从日常物件进入技术机制、编排镜头动画素材及声音、在片尾用同一操作复验。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.xiaoshuai-case.follow-the-person",
+      "revision": 1,
+      "status": "active",
+      "slug": "follow-the-person",
+      "title": "让小帅提出一个能在结尾复验的问题",
+      "importance": "high",
+      "importance_rationale": "稿件从术语开头，或主人公讲完开头就消失时，下一份分镜的可执行性依赖这一部分。",
+      "one_liner": "先拍小帅完成一件具体任务时遇到的异常，以同一次操作和可观察结果收尾。",
+      "intents": [
+        "稿件从术语开头，或主人公讲完开头就消失"
+      ],
+      "keywords": [
+        "小帅开场",
+        "真实情境",
+        "下一章的悬念",
+        "首尾呼应"
+      ],
+      "also_read": [
+        "bridge-the-frame"
+      ],
+      "card": "cards/follow-the-person.md",
+      "frontmatter": {
+        "description": "稿件从术语开头，或主人公讲完开头就消失时调用。先拍小帅完成一件具体任务时遇到的异常，以同一次操作和可观察结果收尾。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "BV1y8sA62Ehm",
+          "version_id": "2026-11-16",
+          "location": "00:00–00:48、25:54–26:10"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "notes": "同一份文案的制作工序，按项目单入口调用，保持小帅与案例连续。"
+      }
+    },
+    {
+      "capability_id": "cap.xiaoshuai-case.bridge-the-frame",
+      "revision": 1,
+      "status": "active",
+      "slug": "bridge-the-frame",
+      "title": "让一个道具把现场带进系统",
+      "importance": "high",
+      "importance_rationale": "门店或现实现场切进技术图后观众失去方向时，下一份分镜的可执行性依赖这一部分。",
+      "one_liner": "保留读者认识的对象，先让他看清全局，再推近一处；对象内部的变化交给固定机位。",
+      "intents": [
+        "门店或现实现场切进技术图后观众失去方向"
+      ],
+      "keywords": [
+        "分镜",
+        "运镜",
+        "图层",
+        "素材",
+        "场景转换"
+      ],
+      "also_read": [
+        "stage-the-mechanism"
+      ],
+      "card": "cards/bridge-the-frame.md",
+      "frontmatter": {
+        "description": "门店或现实现场切进技术图后观众失去方向时调用。保留读者认识的对象，先让他看清全局，再推近一处；对象内部的变化交给固定机位。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "BV1y8sA62Ehm",
+          "version_id": "2026-11-16",
+          "location": "00:06–00:48、08:28–08:54、19:08–19:42"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "notes": "同一份文案的制作工序，按项目单入口调用，保持小帅与案例连续。"
+      }
+    },
+    {
+      "capability_id": "cap.xiaoshuai-case.stage-the-mechanism",
+      "revision": 1,
+      "status": "active",
+      "slug": "stage-the-mechanism",
+      "title": "让技术名词晚于观众能复演的动作",
+      "importance": "high",
+      "importance_rationale": "需要把看不见的机制变成连续动作，或几个方案的区别讲不清时，下一份分镜的可执行性依赖这一部分。",
+      "one_liner": "固定参照物，演一次最小状态变化，回放出错的那一步，再命名和比较。",
+      "intents": [
+        "需要把看不见的机制变成连续动作，或几个方案的区别讲不清"
+      ],
+      "keywords": [
+        "动画",
+        "技术机制",
+        "状态",
+        "实验对照"
+      ],
+      "also_read": [
+        "score-the-sequence"
+      ],
+      "card": "cards/stage-the-mechanism.md",
+      "frontmatter": {
+        "description": "需要把看不见的机制变成连续动作，或几个方案的区别讲不清时调用。固定参照物，演一次最小状态变化，回放出错的那一步，再命名和比较。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "BV1y8sA62Ehm",
+          "version_id": "2026-11-16",
+          "location": "08:28–08:54、11:14–11:46、19:08–19:46"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "notes": "同一份文案的制作工序，按项目单入口调用，保持小帅与案例连续。"
+      }
+    },
+    {
+      "capability_id": "cap.xiaoshuai-case.score-the-sequence",
+      "revision": 1,
+      "status": "active",
+      "slug": "score-the-sequence",
+      "title": "用对白、讲解和留读编排声画",
+      "importance": "high",
+      "importance_rationale": "已有文案或分镜，需让说话、演示、读数和复测对齐时，下一份分镜的可执行性依赖这一部分。",
+      "one_liner": "用对白交代谁遇到什么，再给技术解释；让重要读数先可见，密集表格留出阅读时间。",
+      "intents": [
+        "已有文案或分镜，需让说话、演示、读数和复测对齐"
+      ],
+      "keywords": [
+        "声音",
+        "字幕",
+        "口播",
+        "音效",
+        "剪辑",
+        "留读"
+      ],
+      "also_read": [
+        "follow-the-person"
+      ],
+      "card": "cards/score-the-sequence.md",
+      "resources": [
+        "resources/storyboard.md"
+      ],
+      "frontmatter": {
+        "description": "已有文案或分镜，需让说话、演示、读数和复测对齐时调用。用对白交代谁遇到什么，再给技术解释；让重要读数先可见，密集表格留出阅读时间。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "BV1y8sA62Ehm",
+          "version_id": "2026-11-16",
+          "location": "00:00–00:48、16:59–17:07、25:35–26:10"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "notes": "同一份文案的制作工序，按项目单入口调用，保持小帅与案例连续。"
+      }
+    }
+  ]
+}

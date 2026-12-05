@@ -1,0 +1,710 @@
+[
+ {
+  "time": 0.49,
+  "original": 0.49,
+  "sound": "pin",
+  "action": "鼠标落到静止立绘的外套肩部"
+ },
+ {
+  "time": 1.84,
+  "original": 1.84,
+  "sound": "pan",
+  "action": "视线离开小帅，镜头向右寻找电脑"
+ },
+ {
+  "time": 4.1,
+  "original": 4.1,
+  "sound": "settle",
+  "action": "笔记本屏幕占满画幅"
+ },
+ {
+  "time": 4.94,
+  "original": 4.94,
+  "sound": "tap",
+  "action": "拾起销售表文件"
+ },
+ {
+  "time": 6.24,
+  "original": 6.24,
+  "sound": "paper",
+  "action": "销售表拖进输入框"
+ },
+ {
+  "time": 6.86,
+  "original": 6.86,
+  "sound": "type",
+  "action": "输入切换月份的要求"
+ },
+ {
+  "time": 9.65,
+  "original": 9.65,
+  "sound": "touch",
+  "action": "三月销售额需求出现"
+ },
+ {
+  "time": 11.84,
+  "original": 11.84,
+  "sound": "tap",
+  "action": "发送请求"
+ },
+ {
+  "time": 13.72,
+  "original": 13.72,
+  "sound": "fold",
+  "action": "开始合笔记本盖"
+ },
+ {
+  "time": 15.89,
+  "original": 15.89,
+  "sound": "latch",
+  "action": "电脑合到一半停下"
+ },
+ {
+  "time": 19.82,
+  "original": 19.82,
+  "sound": "release",
+  "action": "转开屏幕继续查看"
+ },
+ {
+  "time": 21.59,
+  "original": 21.59,
+  "sound": "in",
+  "action": "切入同一台电脑的执行路径"
+ },
+ {
+  "time": 24.53,
+  "original": 24.53,
+  "sound": "flow",
+  "action": "模型将读表指令送出"
+ },
+ {
+  "time": 27.02,
+  "original": 27.02,
+  "sound": "tap",
+  "action": "执行工具收到读表指令"
+ },
+ {
+  "time": 27.72,
+  "original": 27.72,
+  "sound": "paper",
+  "action": "顺着工具打开销售表"
+ },
+ {
+  "time": 30.45,
+  "original": 30.45,
+  "sound": "settle",
+  "action": "镜头在源表停下"
+ },
+ {
+  "time": 31.62,
+  "original": 31.62,
+  "sound": "touch",
+  "action": "三月原值一万五高亮"
+ },
+ {
+  "time": 33.73,
+  "original": 33.73,
+  "sound": "scan",
+  "action": "认出销售额表头"
+ },
+ {
+  "time": 35.79,
+  "original": 35.79,
+  "sound": "flow",
+  "action": "视线沿曲线进入网页"
+ },
+ {
+  "time": 37.77,
+  "original": 37.77,
+  "sound": "error",
+  "action": "取值失败，图上没有数"
+ },
+ {
+  "time": 38.45,
+  "original": 38.45,
+  "sound": "pin",
+  "action": "从空结果循线看见金额字段"
+ },
+ {
+  "time": 41.22,
+  "original": 41.22,
+  "sound": "scan",
+  "action": "模型收到空的预览结果"
+ },
+ {
+  "time": 42.53,
+  "original": 42.53,
+  "sound": "type",
+  "action": "改回销售额"
+ },
+ {
+  "time": 43.75,
+  "original": 43.75,
+  "sound": "flow",
+  "action": "重新预览，柱图恢复"
+ },
+ {
+  "time": 45.16,
+  "original": 45.16,
+  "sound": "tap",
+  "action": "选择三月"
+ },
+ {
+  "time": 46.74,
+  "original": 46.74,
+  "sound": "ok",
+  "action": "与原表三月一万五核对"
+ },
+ {
+  "time": 48.14,
+  "original": 48.14,
+  "sound": "paper",
+  "action": "任务单接回循环画面"
+ },
+ {
+  "time": 49.468,
+  "original": 49.54,
+  "sound": "pan",
+  "action": "拉开看到整圈"
+ },
+ {
+  "time": 52.286,
+  "original": 51.88,
+  "sound": "focus",
+  "action": "查看当前结果"
+ },
+ {
+  "time": 54.833,
+  "original": 53.94,
+  "sound": "flow",
+  "action": "决策交给工具"
+ },
+ {
+  "time": 57.302,
+  "original": 55.9,
+  "sound": "scan",
+  "action": "完整一圈"
+ },
+ {
+  "time": 59.861,
+  "original": 58.16,
+  "sound": "pin",
+  "action": "ReAct 名称落在动作之后"
+ },
+ {
+  "time": 65.215,
+  "original": 62.9,
+  "sound": "in",
+  "action": "找到本地执行地址"
+ },
+ {
+  "time": 72.841,
+  "original": 67.95,
+  "sound": "whoosh",
+  "action": "本机向模型请求"
+ },
+ {
+  "time": 75.459,
+  "original": 69.46,
+  "sound": "release",
+  "action": "从远端模型返回"
+ },
+ {
+  "time": 79.073,
+  "original": 74.66,
+  "sound": "latch",
+  "action": "屏幕铰链"
+ },
+ {
+  "time": 86.894,
+  "original": 79.83,
+  "sound": "tap",
+  "action": "手机首次发远程指令"
+ },
+ {
+  "time": 89.531,
+  "original": 83.64,
+  "sound": "power",
+  "action": "本地停止"
+ },
+ {
+  "time": 93.896,
+  "original": 86.55,
+  "sound": "pan",
+  "action": "转向远端执行方案"
+ },
+ {
+  "time": 96.906,
+  "original": 89.65,
+  "sound": "tap",
+  "action": "远端接单"
+ },
+ {
+  "time": 99.233,
+  "original": 92.12,
+  "sound": "wakefan",
+  "action": "服务端风扇仍在转"
+ },
+ {
+  "time": 101.295,
+  "original": 94.13,
+  "sound": "lid",
+  "action": "笔记本合上"
+ },
+ {
+  "time": 104.301,
+  "original": 97.17,
+  "sound": "paper",
+  "action": "任务送入服务端"
+ },
+ {
+  "time": 109.715,
+  "original": 102.47,
+  "sound": "release",
+  "action": "拉开看见两名用户"
+ },
+ {
+  "time": 112.873,
+  "original": 106,
+  "sound": "write",
+  "action": "小帅写入网页"
+ },
+ {
+  "time": 115.162,
+  "original": 108,
+  "sound": "flow",
+  "action": "第二个文件进入"
+ },
+ {
+  "time": 117.093,
+  "original": 109.78,
+  "sound": "write",
+  "action": "另一用户覆盖"
+ },
+ {
+  "time": 121.053,
+  "original": 113.46,
+  "sound": "pan",
+  "action": "两份目录分离"
+ },
+ {
+  "time": 122.889,
+  "original": 114.7,
+  "sound": "dock",
+  "action": "两目录分开"
+ },
+ {
+  "time": 127.981,
+  "original": 118.9,
+  "sound": "focus",
+  "action": "确认目录内的网页"
+ },
+ {
+  "time": 132.471,
+  "original": 123.05,
+  "sound": "latch",
+  "action": "工作区边界闭合"
+ },
+ {
+  "time": 136.074,
+  "original": 125.69,
+  "sound": "in",
+  "action": "靠近边界和终端"
+ },
+ {
+  "time": 142.446,
+  "original": 130.32,
+  "sound": "deny",
+  "action": "错误碰壁"
+ },
+ {
+  "time": 145.3,
+  "original": 132.37,
+  "sound": "release",
+  "action": "看隔壁文件仍在"
+ },
+ {
+  "time": 148.512,
+  "original": 135.18,
+  "sound": "dock",
+  "action": "轻量虚拟机到位"
+ },
+ {
+  "time": 157.916,
+  "original": 143.3,
+  "sound": "flow",
+  "action": "把视线交给循环"
+ },
+ {
+  "time": 161.59,
+  "original": 146.06,
+  "sound": "in",
+  "action": "查看外部转轮"
+ },
+ {
+  "time": 165.112,
+  "original": 149.18,
+  "sound": "tap",
+  "action": "命令到工具"
+ },
+ {
+  "time": 168.105,
+  "original": 152.47,
+  "sound": "tap",
+  "action": "结果到转轮"
+ },
+ {
+  "time": 170.755,
+  "original": 155.31,
+  "sound": "pan",
+  "action": "转轮移动穿过边界"
+ },
+ {
+  "time": 172.993,
+  "original": 156.9,
+  "sound": "dock",
+  "action": "循环落入沙箱"
+ },
+ {
+  "time": 179.46,
+  "original": 162.83,
+  "sound": "flow",
+  "action": "通向远端模型"
+ },
+ {
+  "time": 184.38,
+  "original": 166.99,
+  "sound": "paper",
+  "action": "翻过日历页"
+ },
+ {
+  "time": 188.146,
+  "original": 169.75,
+  "sound": "pan",
+  "action": "镜头蹲到底座"
+ },
+ {
+  "time": 195.592,
+  "original": 175.63,
+  "sound": "focus",
+  "action": "持久文件落在目录"
+ },
+ {
+  "time": 200.249,
+  "original": 179.75,
+  "sound": "fold",
+  "action": "旧机脱离"
+ },
+ {
+  "time": 201.301,
+  "original": 180.66,
+  "sound": "focus",
+  "action": "辨认空插槽"
+ },
+ {
+  "time": 202.329,
+  "original": 181.55,
+  "sound": "dock",
+  "action": "新机接合"
+ },
+ {
+  "time": 203.391,
+  "original": 182.47,
+  "sound": "pin",
+  "action": "认出保留下来的数字"
+ },
+ {
+  "time": 204.693,
+  "original": 183.8,
+  "sound": "power",
+  "action": "旧预览停止"
+ },
+ {
+  "time": 210.836,
+  "original": 188.98,
+  "sound": "in",
+  "action": "镜头找到快照"
+ },
+ {
+  "time": 213.717,
+  "original": 191.47,
+  "sound": "wake",
+  "action": "快照复位"
+ },
+ {
+  "time": 215.947,
+  "original": 193.63,
+  "sound": "release",
+  "action": "退出到平台记录"
+ },
+ {
+  "time": 218.156,
+  "original": 195.6,
+  "sound": "type",
+  "action": "平台记下任务进度"
+ },
+ {
+  "time": 222.142,
+  "original": 199.39,
+  "sound": "tap",
+  "action": "刷新"
+ },
+ {
+  "time": 222.249,
+  "original": 199.48,
+  "sound": "flow",
+  "action": "查询开始描线"
+ },
+ {
+  "time": 226.829,
+  "original": 203.31,
+  "sound": "pin",
+  "action": "查询抵达销售系统"
+ },
+ {
+  "time": 230.044,
+  "original": 206.22,
+  "sound": "in",
+  "action": "凭证的有效期特写"
+ },
+ {
+  "time": 231.582,
+  "original": 207.78,
+  "sound": "write",
+  "action": "凭证盖章"
+ },
+ {
+  "time": 236.252,
+  "original": 212.47,
+  "sound": "focus",
+  "action": "外部钥匙就位"
+ },
+ {
+  "time": 238.664,
+  "original": 214.61,
+  "sound": "release",
+  "action": "从钥匙拉开到网关"
+ },
+ {
+  "time": 239.443,
+  "original": 215.55,
+  "sound": "scan",
+  "action": "查身份"
+ },
+ {
+  "time": 240.774,
+  "original": 216.94,
+  "sound": "scan",
+  "action": "查目标"
+ },
+ {
+  "time": 242.268,
+  "original": 218.5,
+  "sound": "scan",
+  "action": "查操作"
+ },
+ {
+  "time": 244.023,
+  "original": 220.23,
+  "sound": "latch",
+  "action": "开闸"
+ },
+ {
+  "time": 245.208,
+  "original": 221.32,
+  "sound": "write",
+  "action": "通过后附认证"
+ },
+ {
+  "time": 247.58,
+  "original": 223.86,
+  "sound": "pan",
+  "action": "回到同一个请求起点"
+ },
+ {
+  "time": 249.577,
+  "original": 226.18,
+  "sound": "flow",
+  "action": "读请求滑向闸口"
+ },
+ {
+  "time": 250.52,
+  "original": 227.18,
+  "sound": "latch",
+  "action": "读闸开启"
+ },
+ {
+  "time": 251.51,
+  "original": 228.34,
+  "sound": "ok",
+  "action": "读回销售额"
+ },
+ {
+  "time": 253.276,
+  "original": 230.41,
+  "sound": "flow",
+  "action": "写请求沿同一轨道前进"
+ },
+ {
+  "time": 253.882,
+  "original": 231.12,
+  "sound": "deny",
+  "action": "写请求撞闸"
+ },
+ {
+  "time": 257.101,
+  "original": 234.92,
+  "sound": "tap",
+  "action": "变更授权条件"
+ },
+ {
+  "time": 258.684,
+  "original": 236.67,
+  "sound": "write",
+  "action": "有写权时改动数据"
+ },
+ {
+  "time": 260.584,
+  "original": 238.77,
+  "sound": "release",
+  "action": "拉回看假设的条件"
+ },
+ {
+  "time": 266.668,
+  "original": 245.98,
+  "sound": "tap",
+  "action": "小帅点网页"
+ },
+ {
+  "time": 269.908,
+  "original": 249.58,
+  "sound": "in",
+  "action": "靠近分层镜像"
+ },
+ {
+  "time": 270.686,
+  "original": 250.31,
+  "sound": "dock",
+  "action": "系统层扣合"
+ },
+ {
+  "time": 271.657,
+  "original": 251.22,
+  "sound": "dock",
+  "action": "浏览器层扣合"
+ },
+ {
+  "time": 272.649,
+  "original": 252.15,
+  "sound": "dock",
+  "action": "稳定依赖层扣合"
+ },
+ {
+  "time": 274.339,
+  "original": 253.84,
+  "sound": "release",
+  "action": "展开空闲机位"
+ },
+ {
+  "time": 276.278,
+  "original": 255.83,
+  "sound": "wakefan",
+  "action": "预热实例先就绪"
+ },
+ {
+  "time": 276.686,
+  "original": 256.24,
+  "sound": "ok",
+  "action": "热实例接单"
+ },
+ {
+  "time": 280.753,
+  "original": 260.08,
+  "sound": "wake",
+  "action": "休眠实例唤醒"
+ },
+ {
+  "time": 284.651,
+  "original": 263.81,
+  "sound": "touch",
+  "action": "对照较早的就绪刻度"
+ },
+ {
+  "time": 286.22,
+  "original": 265.28,
+  "sound": "pin",
+  "action": "随后才点击"
+ },
+ {
+  "time": 288.817,
+  "original": 267.86,
+  "sound": "power",
+  "action": "风扇停转"
+ },
+ {
+  "time": 291.07,
+  "original": 270.31,
+  "sound": "fold",
+  "action": "空位弹出"
+ },
+ {
+  "time": 292.367,
+  "original": 271.72,
+  "sound": "release",
+  "action": "机位解除占用"
+ },
+ {
+  "time": 294.102,
+  "original": 273.44,
+  "sound": "pan",
+  "action": "回到最初的网页"
+ },
+ {
+  "time": 296.814,
+  "original": 275.36,
+  "sound": "tap",
+  "action": "片尾重测三月"
+ },
+ {
+  "time": 297.778,
+  "original": 276.49,
+  "sound": "ok",
+  "action": "原表同值"
+ },
+ {
+  "time": 304.982,
+  "original": 283.18,
+  "sound": "flow",
+  "action": "循环交给工具"
+ },
+ {
+  "time": 311.179,
+  "original": 287.9,
+  "sound": "touch",
+  "action": "保留文件"
+ },
+ {
+  "time": 313.503,
+  "original": 289.17,
+  "sound": "touch",
+  "action": "核对权限"
+ },
+ {
+  "time": 316.504,
+  "original": 290.81,
+  "sound": "touch",
+  "action": "回收闲置机器"
+ },
+ {
+  "time": 322.083,
+  "original": 295.84,
+  "sound": "lid",
+  "action": "最后合盖"
+ },
+ {
+  "time": 322.681,
+  "original": 296.53,
+  "sound": "settle",
+  "action": "片尾停稳"
+ }
+]

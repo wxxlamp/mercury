@@ -1,0 +1,30 @@
+{
+  "evidence": "小帅原稿版/工程/核对字体.py，模板 工程/type.mjs 的注册失败会中止渲染。",
+  "files": [
+    {
+      "path": "OFL.txt",
+      "sha256": "9401f4050f1b66c26b6ccdc8b0e14a3c1cc37aac122eda84386f25854a9bec72"
+    },
+    {
+      "path": "SmileySans-Oblique.ttf",
+      "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+    }
+  ],
+  "id": "smiley-sans",
+  "kind": "font",
+  "rights": {
+    "note": "SIL OFL 1.1，保留字体名及许可，使用范围见 OFL.txt。",
+    "scope": "redistributable"
+  },
+  "source": "atelierAnchor，得意黑 Smiley Sans。原始 OFL 内含作者及保留字体名。",
+  "tags": [
+    "品牌",
+    "字体",
+    "字幕",
+    "得意黑",
+    "数字"
+  ],
+  "title": "全片得意黑",
+  "usage": "用于字幕、网页控件、读数与片尾。工程用 registerFromPath 加载，片内首次出现的生僻字和中英混排需实看。",
+  "version": "1.0.0"
+}

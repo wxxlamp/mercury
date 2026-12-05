@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小帅的月度销售额</title>
+<style>
+*{box-sizing:border-box}body{min-height:100vh;margin:0;padding:22px;display:grid;place-items:center;background:#f6f1e5;color:#28303a;font-family:system-ui,sans-serif}main{width:min(610px,100%);background:#fffcf2;border:2px solid #28303a;border-radius:16px;overflow:hidden;box-shadow:6px 7px 0 #dbd3c1}header{background:#dde7f2;border-bottom:2px solid;padding:14px 20px;font-weight:650}section{padding:28px}h1{font-size:clamp(24px,6vw,34px);margin:0}p{color:#57675f}.sum{font-size:32px;color:#327769;font-variant-numeric:tabular-nums}.chart{height:200px;display:flex;align-items:end;gap:14px;border-bottom:2px solid #28303a;padding:0 10px}button{font:inherit;cursor:pointer}.bar{background:#9dc5b5;border:1.5px solid #28303a;border-radius:6px 6px 0 0;flex:1;color:#28303a;display:grid;place-items:start center;padding-top:10px}.bar[aria-pressed=true]{background:#f4bb4d}.period{border:1px solid #586960;border-radius:6px;background:#eef4ea;padding:7px 12px}.period[aria-pressed=true]{background:#f4bb4d}footer{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}small{color:#59615a}
+</style><main><header>●　index.html</header><section><h1>月度销售额</h1><p aria-live="polite"><span id="label">三月</span>　<strong class="sum" id="amount">15,000</strong> 元</p><div class="chart" aria-label="按月份查看销售额"></div><footer><button class="period" type="button" aria-pressed="false">查看第一季度</button><small>片中演示数据</small></footer></section></main>
+<script>
+const rows=[['一月',12000],['二月',18000],['三月',15000]];
+const chart=document.querySelector('.chart'),period=document.querySelector('.period');
+function selectMonth(index){
+ const quarter=index===null;
+ document.getElementById('label').textContent=quarter?'第一季度合计':rows[index][0];
+ const value=quarter?rows.reduce((total,row)=>total+row[1],0):rows[index][1];
+ document.getElementById('amount').textContent=value.toLocaleString('en-US');
+ chart.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+ period.setAttribute('aria-pressed',String(quarter));
+}
+rows.forEach(([name,value],index)=>{const button=document.createElement('button');button.type='button';button.className='bar';button.textContent=name;button.style.height=(value/200)+'%';button.onclick=()=>selectMonth(index);chart.appendChild(button)});
+period.onclick=()=>selectMonth(null);selectMonth(2);
+</script></html>

@@ -1,0 +1,274 @@
+{
+ "source": "全片37组本机Qwen3-TTS生成",
+ "refFrom": 248.7,
+ "refTo": 255.15,
+ "refHash": "4cdefb5c1624470efe3d9a0166d586362a3edd7c97de3b3b69f9f0c1cd7f9b6d",
+ "refText": "这个时候呢小帅又问明天的数字它能自动更新吗这个时候我们就要从销售系统取数",
+ "referenceUnitsPerSecond": 5.5813953488372094,
+ "unadjustedUnitsPerSecond": 4.301314555483143,
+ "tempo": 1.24,
+ "finalUnitsPerSecond": 5.097564664952352,
+ "generatedTakes": [
+  {
+   "id": 1,
+   "source": "01_1c2d35d14f.wav",
+   "start": 0.18,
+   "end": 3.0038,
+   "similarity": 0.936
+  },
+  {
+   "id": 2,
+   "source": "02_48b550533d.wav",
+   "start": 3.2938,
+   "end": 10.1157,
+   "similarity": 1.0
+  },
+  {
+   "id": 3,
+   "source": "03_fee6bce6d8.wav",
+   "start": 10.3257,
+   "end": 15.9503,
+   "similarity": 1.0
+  },
+  {
+   "id": 4,
+   "source": "04_4c4aa3af08.wav",
+   "start": 16.3103,
+   "end": 25.7385,
+   "similarity": 1.0
+  },
+  {
+   "id": 5,
+   "source": "05_caa2c66ab7.wav",
+   "start": 25.9585,
+   "end": 31.5846,
+   "similarity": 1.0
+  },
+  {
+   "id": 6,
+   "source": "06_db42c94a3d.wav",
+   "start": 31.7946,
+   "end": 35.795,
+   "similarity": 1.0
+  },
+  {
+   "id": 7,
+   "source": "07_9e041ae08d.wav",
+   "start": 36.005,
+   "end": 45.6935,
+   "similarity": 0.977
+  },
+  {
+   "id": 8,
+   "source": "08_4105bae08e.wav",
+   "start": 46.0835,
+   "end": 51.7544,
+   "similarity": 1.0
+  },
+  {
+   "id": 9,
+   "source": "09_6649f89090.wav",
+   "start": 51.9644,
+   "end": 58.4071,
+   "similarity": 1.0
+  },
+  {
+   "id": 10,
+   "source": "10_7151907457.wav",
+   "start": 58.6571,
+   "end": 65.673,
+   "similarity": 0.989
+  },
+  {
+   "id": 11,
+   "source": "11_035a349295.wav",
+   "start": 65.883,
+   "end": 71.2765,
+   "similarity": 0.964
+  },
+  {
+   "id": 12,
+   "source": "12_ccb5be9c42.wav",
+   "start": 71.6165,
+   "end": 79.892,
+   "similarity": 0.979
+  },
+  {
+   "id": 13,
+   "source": "13_6e2cb2892c.wav",
+   "start": 80.212,
+   "end": 89.3613,
+   "similarity": 1.0
+  },
+  {
+   "id": 14,
+   "source": "14_186ebd2522.wav",
+   "start": 89.7513,
+   "end": 94.1431,
+   "similarity": 1.0
+  },
+  {
+   "id": 15,
+   "source": "15_c2fc63c0f8.wav",
+   "start": 94.3531,
+   "end": 102.0008,
+   "similarity": 1.0
+  },
+  {
+   "id": 16,
+   "source": "16_2a3ab13d18.wav",
+   "start": 102.2708,
+   "end": 111.8866,
+   "similarity": 1.0
+  },
+  {
+   "id": 17,
+   "source": "17_6a2d78d6aa.wav",
+   "start": 112.0966,
+   "end": 121.5968,
+   "similarity": 0.983
+  },
+  {
+   "id": 18,
+   "source": "18_9883429cc6.wav",
+   "start": 121.8468,
+   "end": 128.3007,
+   "similarity": 1.0
+  },
+  {
+   "id": 19,
+   "source": "19_5ee87f3b6b.wav",
+   "start": 128.6107,
+   "end": 134.8049,
+   "similarity": 1.0
+  },
+  {
+   "id": 20,
+   "source": "20_e6e93726e8.wav",
+   "start": 134.9949,
+   "end": 142.5093,
+   "similarity": 1.0
+  },
+  {
+   "id": 21,
+   "source": "21_99d65e829c.wav",
+   "start": 142.7193,
+   "end": 150.2602,
+   "similarity": 1.0
+  },
+  {
+   "id": 22,
+   "source": "22_e54e45a665.wav",
+   "start": 150.4702,
+   "end": 153.002,
+   "similarity": 1.0
+  },
+  {
+   "id": 23,
+   "source": "23_20d87f8da6.wav",
+   "start": 153.422,
+   "end": 159.8132,
+   "similarity": 1.0
+  },
+  {
+   "id": 24,
+   "source": "24_c68c44030a.wav",
+   "start": 160.0932,
+   "end": 169.7924,
+   "similarity": 1.0
+  },
+  {
+   "id": 25,
+   "source": "25_49bed98516.wav",
+   "start": 170.1024,
+   "end": 178.8695,
+   "similarity": 1.0
+  },
+  {
+   "id": 26,
+   "source": "26_fb805ac0d7.wav",
+   "start": 179.0795,
+   "end": 183.2236,
+   "similarity": 1.0
+  },
+  {
+   "id": 27,
+   "source": "27_23ee1256f4.wav",
+   "start": 183.6236,
+   "end": 189.8634,
+   "similarity": 1.0
+  },
+  {
+   "id": 28,
+   "source": "28_c9e85b1ba7.wav",
+   "start": 190.0734,
+   "end": 194.6582,
+   "similarity": 0.962
+  },
+  {
+   "id": 29,
+   "source": "29_db41179310.wav",
+   "start": 194.9082,
+   "end": 205.3147,
+   "similarity": 1.0
+  },
+  {
+   "id": 30,
+   "source": "30_d36abe07a8.wav",
+   "start": 205.6347,
+   "end": 213.003,
+   "similarity": 1.0
+  },
+  {
+   "id": 31,
+   "source": "31_989e8c390f.wav",
+   "start": 213.213,
+   "end": 220.5335,
+   "similarity": 0.976
+  },
+  {
+   "id": 32,
+   "source": "32_bdb3eb9e1b.wav",
+   "start": 220.9135,
+   "end": 228.4986,
+   "similarity": 1.0
+  },
+  {
+   "id": 33,
+   "source": "33_6c8fcfca3f.wav",
+   "start": 228.7086,
+   "end": 234.6687,
+   "similarity": 0.972
+  },
+  {
+   "id": 34,
+   "source": "34_6f8daae0a6.wav",
+   "start": 234.8787,
+   "end": 242.8377,
+   "similarity": 1.0
+  },
+  {
+   "id": 35,
+   "source": "35_5e7c21dd2f.wav",
+   "start": 243.2377,
+   "end": 249.1725,
+   "similarity": 1.0
+  },
+  {
+   "id": 36,
+   "source": "36_cdbf49ffac.wav",
+   "start": 249.5225,
+   "end": 255.1205,
+   "similarity": 1.0
+  },
+  {
+   "id": 37,
+   "source": "37_3d384f10ef.wav",
+   "start": 255.2805,
+   "end": 263.7251,
+   "similarity": 1.0
+  }
+ ],
+ "seconds": 264.44,
+ "noRecordedSamplesInMaster": true
+}

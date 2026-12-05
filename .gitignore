@@ -224,6 +224,7 @@ __marimo__/
 # Node.js dependencies and package manager caches
 node_modules/
 .npm/
+.npm-cache/
 .pnpm-store/
 .pnp.*
 .yarn/cache/
@@ -256,5 +257,17 @@ coverage/
 
 # Track this repository's Codex configuration.
 !/.codex/
+!/.agents/
+/.agents/*
+!/.agents/skills
+!/.agents/agents
 
 /reference/
+
+# Keep reference videos, previews and final MP4 exports on the local machine.
+*.[mM][pP]4
+
+# Downloaded project references. Record the upstream in the film's reference README.
+/projects/*/reference/upstream/
+/projects/小帅用Workbuddy做网页/reference/奶茶店讲透进程与线程/原片/player.json
+/projects/小帅用Workbuddy做网页/reference/奶茶店讲透进程与线程/原片/source.json

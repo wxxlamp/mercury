@@ -1,0 +1,27 @@
+{
+  "stage": "review",
+  "files": {
+    "original": "manuscript/小帅原稿版/用户原稿.md",
+    "script": "manuscript/小帅原稿版/口播稿.md",
+    "storyboard": "storyboard/小帅原稿版/分镜与声音.md",
+    "narration": null,
+    "subtitles": "exports/小帅原稿版/1.25倍速版/字幕_1.25倍速.srt",
+    "preview": null,
+    "final": "exports/小帅原稿版/1.25倍速版/小帅用WorkBuddy做网页_1.25倍速.mp4",
+    "cover": null
+  },
+  "approvals": {
+    "manuscript": null,
+    "storyboard": null,
+    "preview": null
+  },
+  "title": "小帅用Workbuddy做网页",
+  "models": {},
+  "latestReview": null,
+  "referenceDistillation": {
+    "source": "reference/奶茶店讲透进程与线程/README.md",
+    "digest": "skills/奶茶参考片蒸馏/蒸馏/DIGEST.md",
+    "skill": "skills/奶茶参考片蒸馏/xiaoshuai-case-explainer/SKILL.md",
+    "application": "src/历史工程/连续运镜全配音版/工程/运镜参考.md"
+  }
+}

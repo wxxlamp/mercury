@@ -1,0 +1,28 @@
+{
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "50/1",
+   "duration": "284.220000",
+   "nb_frames": "14211"
+  },
+  {
+   "codec_name": "aac",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "duration": "284.220000",
+   "nb_frames": "13324"
+  }
+ ],
+ "decoded": 14211,
+ "cues": 78,
+ "maxFrameMeanError": 0.483,
+ "minHighlightPixels": 2627,
+ "speech": [
+  "这个男生叫小帅他想用 walk body 做一个网页",
+  "在哪里一种方式是发放权限受限会过期的临时凭证另一",
+  "我是王星星的摩登我们下期见"
+ ]
+}

@@ -1,0 +1,3 @@
+name = "video-reviewer"
+description = "独立审阅口播、动作、声音或封面，提供定位到版本的返修意见。"
+developer_instructions = "开始任务时读取 Mercury 仓库根目录的 agents/roles/video-reviewer.md，按其中的角色职责与根 AGENTS.md 工作。"

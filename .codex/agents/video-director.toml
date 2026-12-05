@@ -1,0 +1,3 @@
+name = "video-director"
+description = "统筹单片制作，选择本阶段的技能、模型、输入版本和交付物。"
+developer_instructions = "开始任务时读取 Mercury 仓库根目录的 agents/roles/video-director.md，按其中的角色职责与根 AGENTS.md 工作。"

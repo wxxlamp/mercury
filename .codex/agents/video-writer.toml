@@ -1,0 +1,3 @@
+name = "video-writer"
+description = "把作者的想法或文章改成可朗读的中文口播稿。"
+developer_instructions = "开始任务时读取 Mercury 仓库根目录的 agents/roles/video-writer.md，按其中的角色职责与根 AGENTS.md 工作。"

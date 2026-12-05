@@ -1,0 +1,35 @@
+{
+  "evidence": "本片合盖专项原型另有带声核验片，随条目收录缩小试听版。",
+  "files": [
+    {
+      "path": "laptop.mjs",
+      "sha256": "b2d7d5af7fa762d08c138a1d7688b28d957136724ea8a3f9e7b2fa6a45c8aa1e"
+    },
+    {
+      "path": "合盖接触_试听.mp4",
+      "sha256": "31bd7548adac3432b4362ff361e6e44f6d34fae27f0408bac37d71d82e72c189"
+    },
+    {
+      "path": "手法卡.md",
+      "sha256": "aa39730fa6ef6b3a9c4fea69481854513ba001c5d875debad1f3dd18648322ac"
+    }
+  ],
+  "id": "laptop-hinge",
+  "kind": "motion",
+  "rights": {
+    "note": "本项目自制的镜头与试听用例。",
+    "scope": "project"
+  },
+  "source": "本项目得意黑片尾版/工程/laptop.mjs 与合盖再打开_带声核验.mp4。固定边缘的类比来自 Vibe Motion 08。",
+  "tags": [
+    "动效",
+    "合盖",
+    "固定支点",
+    "旋转",
+    "笔记本",
+    "铰链"
+  ],
+  "title": "带厚度、遮挡和接触点的合盖",
+  "usage": "合盖、翻板或固定支点类镜头。看侧面厚度、上盖对键盘的遮挡和接触声的时刻。模块的 Canvas 依赖由本片工程提供。",
+  "version": "1.0.0"
+}
